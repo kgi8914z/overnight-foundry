@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-11-28T03:01:45.199237+00:00",
+  "updated_at": "2026-11-29T01:48:33.580795+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 15,
   "title": "제국 회계관",
-  "xp": 17398,
-  "xp_into_level": 1648,
+  "xp": 17618,
+  "xp_into_level": 1868,
   "xp_for_level": 2250,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 15758,
+    "dataset_records": 15958,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1460
+    "nights": 1480
   },
   "row_gain": 100,
-  "nights": 73,
+  "nights": 74,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 7879,
+      "stack": 7979,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "af53995d267ed308",
-      "title": "odoo-addon-barcode-stock 18.0.1.0.6.2",
-      "link": "https://pypi.org/project/odoo-addon-barcode-stock/18.0.1.0.6.2/",
-      "published": "Sat, 28 Nov 2026 02:43:30 GMT",
-      "collected_at": "2026-11-28T03:01:44.105622+00:00"
+      "id": "605bcec3adc89fa4",
+      "title": "govrule 1.31.4",
+      "link": "https://pypi.org/project/govrule/1.31.4/",
+      "published": "Sun, 29 Nov 2026 01:31:48 GMT",
+      "collected_at": "2026-11-29T01:48:32.597781+00:00"
     },
     {
-      "id": "6af6914926c2eda7",
-      "title": "layer 1.0.137",
-      "link": "https://pypi.org/project/layer/1.0.137/",
-      "published": "Sat, 28 Nov 2026 02:43:42 GMT",
-      "collected_at": "2026-11-28T03:01:44.105620+00:00"
+      "id": "5b00f6ff5874e6fa",
+      "title": "marcarr 0.3.1",
+      "link": "https://pypi.org/project/marcarr/0.3.1/",
+      "published": "Sun, 29 Nov 2026 01:32:13 GMT",
+      "collected_at": "2026-11-29T01:48:32.597778+00:00"
     },
     {
-      "id": "200cea87257f2827",
-      "title": "py-tjbrhk-sdk 1.0.0",
-      "link": "https://pypi.org/project/py-tjbrhk-sdk/1.0.0/",
-      "published": "Sat, 28 Nov 2026 02:44:17 GMT",
-      "collected_at": "2026-11-28T03:01:44.105618+00:00"
+      "id": "65f8bf5401273156",
+      "title": "ymprint 0.16.2",
+      "link": "https://pypi.org/project/ymprint/0.16.2/",
+      "published": "Sun, 29 Nov 2026 01:32:23 GMT",
+      "collected_at": "2026-11-29T01:48:32.597775+00:00"
     },
     {
-      "id": "58e8505052a970b8",
-      "title": "hatch-rest-api 1.42.0",
-      "link": "https://pypi.org/project/hatch-rest-api/1.42.0/",
-      "published": "Sat, 28 Nov 2026 02:44:31 GMT",
-      "collected_at": "2026-11-28T03:01:44.105616+00:00"
+      "id": "29937ac85ae361ca",
+      "title": "ghostty-for-windows 20261128.4",
+      "link": "https://pypi.org/project/ghostty-for-windows/20261128.4/",
+      "published": "Sun, 29 Nov 2026 01:32:27 GMT",
+      "collected_at": "2026-11-29T01:48:32.597772+00:00"
     },
     {
-      "id": "b3c87361f3414188",
-      "title": "exuvia 0.3.146",
-      "link": "https://pypi.org/project/exuvia/0.3.146/",
-      "published": "Sat, 28 Nov 2026 02:44:47 GMT",
-      "collected_at": "2026-11-28T03:01:44.105613+00:00"
+      "id": "0fb8f4fb33266826",
+      "title": "hegemony-inventory-git 0.6.1",
+      "link": "https://pypi.org/project/hegemony-inventory-git/0.6.1/",
+      "published": "Sun, 29 Nov 2026 01:32:36 GMT",
+      "collected_at": "2026-11-29T01:48:32.597770+00:00"
     },
     {
-      "id": "0cd670b6d01d47a3",
-      "title": "constraint-runtime 0.2.0",
-      "link": "https://pypi.org/project/constraint-runtime/0.2.0/",
-      "published": "Sat, 28 Nov 2026 02:44:48 GMT",
-      "collected_at": "2026-11-28T03:01:44.105611+00:00"
+      "id": "d61015733a515fa0",
+      "title": "hegemony-inventory-netbox 0.6.1",
+      "link": "https://pypi.org/project/hegemony-inventory-netbox/0.6.1/",
+      "published": "Sun, 29 Nov 2026 01:32:38 GMT",
+      "collected_at": "2026-11-29T01:48:32.597767+00:00"
     },
     {
-      "id": "4ab45e9539333cdf",
-      "title": "attar 1.0.9",
-      "link": "https://pypi.org/project/attar/1.0.9/",
-      "published": "Sat, 28 Nov 2026 02:45:10 GMT",
-      "collected_at": "2026-11-28T03:01:44.105609+00:00"
+      "id": "91b9f2e8e7960034",
+      "title": "hegemony-inventory-sdk 0.6.1",
+      "link": "https://pypi.org/project/hegemony-inventory-sdk/0.6.1/",
+      "published": "Sun, 29 Nov 2026 01:32:40 GMT",
+      "collected_at": "2026-11-29T01:48:32.597764+00:00"
     },
     {
-      "id": "b48fa3297b2a7ca5",
-      "title": "probe-research-cli 0.676.0",
-      "link": "https://pypi.org/project/probe-research-cli/0.676.0/",
-      "published": "Sat, 28 Nov 2026 02:45:33 GMT",
-      "collected_at": "2026-11-28T03:01:44.105606+00:00"
+      "id": "04b1b6cbedffc472",
+      "title": "fusion-artifacts-engine 0.7.25",
+      "link": "https://pypi.org/project/fusion-artifacts-engine/0.7.25/",
+      "published": "Sun, 29 Nov 2026 01:32:53 GMT",
+      "collected_at": "2026-11-29T01:48:32.597761+00:00"
     },
     {
-      "id": "9cbd4002b2ba0718",
-      "title": "probe-research 0.676.0",
-      "link": "https://pypi.org/project/probe-research/0.676.0/",
-      "published": "Sat, 28 Nov 2026 02:45:57 GMT",
-      "collected_at": "2026-11-28T03:01:44.105604+00:00"
+      "id": "05d75ad5de3eeefd",
+      "title": "lumesof-actgraph 1.1.23",
+      "link": "https://pypi.org/project/lumesof-actgraph/1.1.23/",
+      "published": "Sun, 29 Nov 2026 01:32:59 GMT",
+      "collected_at": "2026-11-29T01:48:32.597758+00:00"
     },
     {
-      "id": "89bc8fc9197da4bb",
-      "title": "opentine 0.88.0",
-      "link": "https://pypi.org/project/opentine/0.88.0/",
-      "published": "Sat, 28 Nov 2026 02:46:07 GMT",
-      "collected_at": "2026-11-28T03:01:44.105602+00:00"
+      "id": "2dad1b9b53ff27c0",
+      "title": "acppool 0.2.0",
+      "link": "https://pypi.org/project/acppool/0.2.0/",
+      "published": "Sun, 29 Nov 2026 01:33:02 GMT",
+      "collected_at": "2026-11-29T01:48:32.597755+00:00"
     },
     {
-      "id": "1d8bb1ac1d70e101",
-      "title": "ntf-ai 0.5.1",
-      "link": "https://pypi.org/project/ntf-ai/0.5.1/",
-      "published": "Sat, 28 Nov 2026 02:46:13 GMT",
-      "collected_at": "2026-11-28T03:01:44.105600+00:00"
+      "id": "3865830be53ebb42",
+      "title": "kaimei 0.17.0",
+      "link": "https://pypi.org/project/kaimei/0.17.0/",
+      "published": "Sun, 29 Nov 2026 01:33:03 GMT",
+      "collected_at": "2026-11-29T01:48:32.597752+00:00"
     },
     {
-      "id": "52dbaa23ed4d9f77",
-      "title": "crisol-workbench 1.0.0",
-      "link": "https://pypi.org/project/crisol-workbench/1.0.0/",
-      "published": "Sat, 28 Nov 2026 02:46:23 GMT",
-      "collected_at": "2026-11-28T03:01:44.105598+00:00"
+      "id": "88111c58d8ecbdfe",
+      "title": "goalt 0.0.1.post1",
+      "link": "https://pypi.org/project/goalt/0.0.1.post1/",
+      "published": "Sun, 29 Nov 2026 01:33:15 GMT",
+      "collected_at": "2026-11-29T01:48:32.597749+00:00"
     }
   ]
 }
