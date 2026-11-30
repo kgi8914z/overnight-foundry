@@ -1,10 +1,10 @@
-# OVERNIGHT REPORT 2026-11-29
+# OVERNIGHT REPORT 2026-11-30
 
-제국 회계관 Lv 15 · XP 17618 · 다음 레벨까지 382
+제국 회계관 Lv 15 · XP 17838 · 다음 레벨까지 162
 
 ## Completed
 - foundry: lifecycle=incubator records=0
-- watch-pypi-updates: lifecycle=incubator records=7979
+- watch-pypi-updates: lifecycle=incubator records=8079
 
 ## Waiting for approval
 - Merge PR #4: feat: guild hall dashboard and delta XP — https://github.com/kgi8914z/overnight-foundry/pull/4
@@ -14,10 +14,10 @@
 - Slots incubator/growing/maintenance: {'incubator': 1, 'growing': 0, 'maintenance': 0}
 - Unique users: 1
 - Repeat users: 0
-- Dataset records: 7979 (+100)
+- Dataset records: 8079 (+100)
 - Stars (vanity): 0
 - MRR: $0
-- XP: 17618
+- XP: 17838
 - Level: 15
 
 ## Scout seeds
