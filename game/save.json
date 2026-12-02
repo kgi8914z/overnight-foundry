@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-01T09:41:11.734275+00:00",
+  "updated_at": "2026-12-02T16:32:26.335195+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 16,
   "title": "사용량의 대마법사",
-  "xp": 18058,
-  "xp_into_level": 58,
+  "xp": 18278,
+  "xp_into_level": 278,
   "xp_for_level": 2400,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 16358,
+    "dataset_records": 16558,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1520
+    "nights": 1540
   },
   "row_gain": 100,
-  "nights": 76,
+  "nights": 77,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 8179,
+      "stack": 8279,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "07c24731d574f19f",
-      "title": "bma-executor-sdk 1.32.0",
-      "link": "https://pypi.org/project/bma-executor-sdk/1.32.0/",
-      "published": "Tue, 01 Dec 2026 09:30:38 GMT",
-      "collected_at": "2026-12-01T09:41:10.572617+00:00"
+      "id": "7eb74ca7962ae16b",
+      "title": "linguatag 0.23.2a1",
+      "link": "https://pypi.org/project/linguatag/0.23.2a1/",
+      "published": "Wed, 02 Dec 2026 16:23:14 GMT",
+      "collected_at": "2026-12-02T16:32:22.181239+00:00"
     },
     {
-      "id": "312130bc2db135e0",
-      "title": "elitea-sdk 0.13.3",
-      "link": "https://pypi.org/project/elitea-sdk/0.13.3/",
-      "published": "Tue, 01 Dec 2026 09:30:41 GMT",
-      "collected_at": "2026-12-01T09:41:10.572615+00:00"
+      "id": "be169821d35ea279",
+      "title": "tesmin 0.0.0",
+      "link": "https://pypi.org/project/tesmin/0.0.0/",
+      "published": "Wed, 02 Dec 2026 16:23:22 GMT",
+      "collected_at": "2026-12-02T16:32:22.181237+00:00"
     },
     {
-      "id": "c357a1be36a0517d",
-      "title": "anbor-types 0.0.285",
-      "link": "https://pypi.org/project/anbor-types/0.0.285/",
-      "published": "Tue, 01 Dec 2026 09:30:57 GMT",
-      "collected_at": "2026-12-01T09:41:10.572613+00:00"
+      "id": "2354dbd33909e9b5",
+      "title": "pyrig-pypi 4.2.11",
+      "link": "https://pypi.org/project/pyrig-pypi/4.2.11/",
+      "published": "Wed, 02 Dec 2026 16:23:36 GMT",
+      "collected_at": "2026-12-02T16:32:22.181235+00:00"
     },
     {
-      "id": "6d049fb5f854b86d",
-      "title": "invinite-data-api 15.2.0",
-      "link": "https://pypi.org/project/invinite-data-api/15.2.0/",
-      "published": "Tue, 01 Dec 2026 09:31:01 GMT",
-      "collected_at": "2026-12-01T09:41:10.572612+00:00"
+      "id": "35fcf20a6f7049a0",
+      "title": "unifi-controller-api 0.4.0",
+      "link": "https://pypi.org/project/unifi-controller-api/0.4.0/",
+      "published": "Wed, 02 Dec 2026 16:23:37 GMT",
+      "collected_at": "2026-12-02T16:32:22.181233+00:00"
     },
     {
-      "id": "5acb6ba4ad0abac9",
-      "title": "haco 0.4.7a0",
-      "link": "https://pypi.org/project/haco/0.4.7a0/",
-      "published": "Tue, 01 Dec 2026 09:31:02 GMT",
-      "collected_at": "2026-12-01T09:41:10.572610+00:00"
+      "id": "3468ff6f7d3b2383",
+      "title": "cerbia 0.8.0",
+      "link": "https://pypi.org/project/cerbia/0.8.0/",
+      "published": "Wed, 02 Dec 2026 16:23:39 GMT",
+      "collected_at": "2026-12-02T16:32:22.181231+00:00"
     },
     {
-      "id": "8a892eb5a52fb9ca",
-      "title": "serial-com 1.0.0",
-      "link": "https://pypi.org/project/serial-com/1.0.0/",
-      "published": "Tue, 01 Dec 2026 09:31:25 GMT",
-      "collected_at": "2026-12-01T09:41:10.572609+00:00"
+      "id": "0ab64d94f2c04a1e",
+      "title": "hip-cargo 0.5.0",
+      "link": "https://pypi.org/project/hip-cargo/0.5.0/",
+      "published": "Wed, 02 Dec 2026 16:23:40 GMT",
+      "collected_at": "2026-12-02T16:32:22.181229+00:00"
     },
     {
-      "id": "0bc1d1d6d0ef471c",
-      "title": "biobb-structure-checking 3.16.5",
-      "link": "https://pypi.org/project/biobb-structure-checking/3.16.5/",
-      "published": "Tue, 01 Dec 2026 09:31:29 GMT",
-      "collected_at": "2026-12-01T09:41:10.572607+00:00"
+      "id": "581cde26ecd8ce54",
+      "title": "cerbia-cli 0.8.0",
+      "link": "https://pypi.org/project/cerbia-cli/0.8.0/",
+      "published": "Wed, 02 Dec 2026 16:23:40 GMT",
+      "collected_at": "2026-12-02T16:32:22.181228+00:00"
     },
     {
-      "id": "ce949220ddcf160c",
-      "title": "socialapihq 0.1.9",
-      "link": "https://pypi.org/project/socialapihq/0.1.9/",
-      "published": "Tue, 01 Dec 2026 09:31:50 GMT",
-      "collected_at": "2026-12-01T09:41:10.572605+00:00"
+      "id": "97b8ce02848ff1f5",
+      "title": "cerbia-core 0.8.0",
+      "link": "https://pypi.org/project/cerbia-core/0.8.0/",
+      "published": "Wed, 02 Dec 2026 16:23:41 GMT",
+      "collected_at": "2026-12-02T16:32:22.181226+00:00"
     },
     {
-      "id": "037a817093e1f266",
-      "title": "aisim 0.15.0.dev202612010000000115",
-      "link": "https://pypi.org/project/aisim/0.15.0.dev202612010000000115/",
-      "published": "Tue, 01 Dec 2026 09:31:52 GMT",
-      "collected_at": "2026-12-01T09:41:10.572604+00:00"
+      "id": "54de9b5ba049ea37",
+      "title": "cerbia-ml 0.8.0",
+      "link": "https://pypi.org/project/cerbia-ml/0.8.0/",
+      "published": "Wed, 02 Dec 2026 16:23:43 GMT",
+      "collected_at": "2026-12-02T16:32:22.181223+00:00"
     },
     {
-      "id": "4c00cda826b1aa1e",
-      "title": "probe-research-cli 0.706.0",
-      "link": "https://pypi.org/project/probe-research-cli/0.706.0/",
-      "published": "Tue, 01 Dec 2026 09:32:08 GMT",
-      "collected_at": "2026-12-01T09:41:10.572602+00:00"
+      "id": "3ac7ab327038100f",
+      "title": "cerbia-presidio 0.8.0",
+      "link": "https://pypi.org/project/cerbia-presidio/0.8.0/",
+      "published": "Wed, 02 Dec 2026 16:23:44 GMT",
+      "collected_at": "2026-12-02T16:32:22.181222+00:00"
     },
     {
-      "id": "3b9a044571e44615",
-      "title": "easyfea 8.1.0",
-      "link": "https://pypi.org/project/easyfea/8.1.0/",
-      "published": "Tue, 01 Dec 2026 09:32:15 GMT",
-      "collected_at": "2026-12-01T09:41:10.572600+00:00"
+      "id": "498c1e4837b6cea2",
+      "title": "cerbia-protectai 0.8.0",
+      "link": "https://pypi.org/project/cerbia-protectai/0.8.0/",
+      "published": "Wed, 02 Dec 2026 16:23:45 GMT",
+      "collected_at": "2026-12-02T16:32:22.181220+00:00"
     },
     {
-      "id": "39672415823b29a6",
-      "title": "collective.dms.scanbehavior 2.0.0",
-      "link": "https://pypi.org/project/collective-dms-scanbehavior/2.0.0/",
-      "published": "Tue, 01 Dec 2026 09:32:17 GMT",
-      "collected_at": "2026-12-01T09:41:10.572598+00:00"
+      "id": "2594259f329425cb",
+      "title": "panelist 0.1.1",
+      "link": "https://pypi.org/project/panelist/0.1.1/",
+      "published": "Wed, 02 Dec 2026 16:23:56 GMT",
+      "collected_at": "2026-12-02T16:32:22.181218+00:00"
     }
   ]
 }
