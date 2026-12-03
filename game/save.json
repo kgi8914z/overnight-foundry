@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-02T16:32:26.335195+00:00",
+  "updated_at": "2026-12-03T20:49:52.940554+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 16,
   "title": "사용량의 대마법사",
-  "xp": 18278,
-  "xp_into_level": 278,
+  "xp": 18498,
+  "xp_into_level": 498,
   "xp_for_level": 2400,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 16558,
+    "dataset_records": 16758,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1540
+    "nights": 1560
   },
   "row_gain": 100,
-  "nights": 77,
+  "nights": 78,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 8279,
+      "stack": 8379,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "7eb74ca7962ae16b",
-      "title": "linguatag 0.23.2a1",
-      "link": "https://pypi.org/project/linguatag/0.23.2a1/",
-      "published": "Wed, 02 Dec 2026 16:23:14 GMT",
-      "collected_at": "2026-12-02T16:32:22.181239+00:00"
+      "id": "2115cce1533ac09f",
+      "title": "clangd-bin 18.1.8",
+      "link": "https://pypi.org/project/clangd-bin/18.1.8/",
+      "published": "Thu, 03 Dec 2026 20:37:31 GMT",
+      "collected_at": "2026-12-03T20:49:51.989686+00:00"
     },
     {
-      "id": "be169821d35ea279",
-      "title": "tesmin 0.0.0",
-      "link": "https://pypi.org/project/tesmin/0.0.0/",
-      "published": "Wed, 02 Dec 2026 16:23:22 GMT",
-      "collected_at": "2026-12-02T16:32:22.181237+00:00"
+      "id": "52ae205f0ff2ca6a",
+      "title": "msgraph-sdk 1.67.0",
+      "link": "https://pypi.org/project/msgraph-sdk/1.67.0/",
+      "published": "Thu, 03 Dec 2026 20:37:43 GMT",
+      "collected_at": "2026-12-03T20:49:51.989684+00:00"
     },
     {
-      "id": "2354dbd33909e9b5",
-      "title": "pyrig-pypi 4.2.11",
-      "link": "https://pypi.org/project/pyrig-pypi/4.2.11/",
-      "published": "Wed, 02 Dec 2026 16:23:36 GMT",
-      "collected_at": "2026-12-02T16:32:22.181235+00:00"
+      "id": "aef960f18422702e",
+      "title": "aisignoff 0.29.2",
+      "link": "https://pypi.org/project/aisignoff/0.29.2/",
+      "published": "Thu, 03 Dec 2026 20:37:47 GMT",
+      "collected_at": "2026-12-03T20:49:51.989683+00:00"
     },
     {
-      "id": "35fcf20a6f7049a0",
-      "title": "unifi-controller-api 0.4.0",
-      "link": "https://pypi.org/project/unifi-controller-api/0.4.0/",
-      "published": "Wed, 02 Dec 2026 16:23:37 GMT",
-      "collected_at": "2026-12-02T16:32:22.181233+00:00"
+      "id": "2c15c98f46a77d92",
+      "title": "procyon-worker 0.1.0",
+      "link": "https://pypi.org/project/procyon-worker/0.1.0/",
+      "published": "Thu, 03 Dec 2026 20:37:47 GMT",
+      "collected_at": "2026-12-03T20:49:51.989681+00:00"
     },
     {
-      "id": "3468ff6f7d3b2383",
-      "title": "cerbia 0.8.0",
-      "link": "https://pypi.org/project/cerbia/0.8.0/",
-      "published": "Wed, 02 Dec 2026 16:23:39 GMT",
-      "collected_at": "2026-12-02T16:32:22.181231+00:00"
+      "id": "49a562e83cfecdd1",
+      "title": "clangd-bin 19.1.7",
+      "link": "https://pypi.org/project/clangd-bin/19.1.7/",
+      "published": "Thu, 03 Dec 2026 20:37:51 GMT",
+      "collected_at": "2026-12-03T20:49:51.989680+00:00"
     },
     {
-      "id": "0ab64d94f2c04a1e",
-      "title": "hip-cargo 0.5.0",
-      "link": "https://pypi.org/project/hip-cargo/0.5.0/",
-      "published": "Wed, 02 Dec 2026 16:23:40 GMT",
-      "collected_at": "2026-12-02T16:32:22.181229+00:00"
+      "id": "4da8ceae4d4030a2",
+      "title": "scriptconv 0.0.4a208",
+      "link": "https://pypi.org/project/scriptconv/0.0.4a208/",
+      "published": "Thu, 03 Dec 2026 20:37:52 GMT",
+      "collected_at": "2026-12-03T20:49:51.989678+00:00"
     },
     {
-      "id": "581cde26ecd8ce54",
-      "title": "cerbia-cli 0.8.0",
-      "link": "https://pypi.org/project/cerbia-cli/0.8.0/",
-      "published": "Wed, 02 Dec 2026 16:23:40 GMT",
-      "collected_at": "2026-12-02T16:32:22.181228+00:00"
+      "id": "fb39dad27bc71141",
+      "title": "saltext.boto3 2.1.0",
+      "link": "https://pypi.org/project/saltext-boto3/2.1.0/",
+      "published": "Thu, 03 Dec 2026 20:38:07 GMT",
+      "collected_at": "2026-12-03T20:49:51.989676+00:00"
     },
     {
-      "id": "97b8ce02848ff1f5",
-      "title": "cerbia-core 0.8.0",
-      "link": "https://pypi.org/project/cerbia-core/0.8.0/",
-      "published": "Wed, 02 Dec 2026 16:23:41 GMT",
-      "collected_at": "2026-12-02T16:32:22.181226+00:00"
+      "id": "bcf3a7685e429222",
+      "title": "numtag 1.0.1a1",
+      "link": "https://pypi.org/project/numtag/1.0.1a1/",
+      "published": "Thu, 03 Dec 2026 20:38:17 GMT",
+      "collected_at": "2026-12-03T20:49:51.989675+00:00"
     },
     {
-      "id": "54de9b5ba049ea37",
-      "title": "cerbia-ml 0.8.0",
-      "link": "https://pypi.org/project/cerbia-ml/0.8.0/",
-      "published": "Wed, 02 Dec 2026 16:23:43 GMT",
-      "collected_at": "2026-12-02T16:32:22.181223+00:00"
+      "id": "b008c1a32cf251b3",
+      "title": "clangd-bin 20.1.8",
+      "link": "https://pypi.org/project/clangd-bin/20.1.8/",
+      "published": "Thu, 03 Dec 2026 20:38:17 GMT",
+      "collected_at": "2026-12-03T20:49:51.989673+00:00"
     },
     {
-      "id": "3ac7ab327038100f",
-      "title": "cerbia-presidio 0.8.0",
-      "link": "https://pypi.org/project/cerbia-presidio/0.8.0/",
-      "published": "Wed, 02 Dec 2026 16:23:44 GMT",
-      "collected_at": "2026-12-02T16:32:22.181222+00:00"
+      "id": "9d33f2e3abe40cd4",
+      "title": "seed-protocol-core 0.2.0",
+      "link": "https://pypi.org/project/seed-protocol-core/0.2.0/",
+      "published": "Thu, 03 Dec 2026 20:38:22 GMT",
+      "collected_at": "2026-12-03T20:49:51.989671+00:00"
     },
     {
-      "id": "498c1e4837b6cea2",
-      "title": "cerbia-protectai 0.8.0",
-      "link": "https://pypi.org/project/cerbia-protectai/0.8.0/",
-      "published": "Wed, 02 Dec 2026 16:23:45 GMT",
-      "collected_at": "2026-12-02T16:32:22.181220+00:00"
+      "id": "d57ed2e492ff961c",
+      "title": "craft-dashboard 0.7.3",
+      "link": "https://pypi.org/project/craft-dashboard/0.7.3/",
+      "published": "Thu, 03 Dec 2026 20:38:35 GMT",
+      "collected_at": "2026-12-03T20:49:51.989670+00:00"
     },
     {
-      "id": "2594259f329425cb",
-      "title": "panelist 0.1.1",
-      "link": "https://pypi.org/project/panelist/0.1.1/",
-      "published": "Wed, 02 Dec 2026 16:23:56 GMT",
-      "collected_at": "2026-12-02T16:32:22.181218+00:00"
+      "id": "042c2902e760172f",
+      "title": "litestar-security 0.9.4",
+      "link": "https://pypi.org/project/litestar-security/0.9.4/",
+      "published": "Thu, 03 Dec 2026 20:38:36 GMT",
+      "collected_at": "2026-12-03T20:49:51.989668+00:00"
     }
   ]
 }
