@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-03T20:49:52.940554+00:00",
+  "updated_at": "2026-12-04T10:29:27.138792+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 16,
   "title": "사용량의 대마법사",
-  "xp": 18498,
-  "xp_into_level": 498,
+  "xp": 18718,
+  "xp_into_level": 718,
   "xp_for_level": 2400,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 16758,
+    "dataset_records": 16958,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1560
+    "nights": 1580
   },
   "row_gain": 100,
-  "nights": 78,
+  "nights": 79,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 8379,
+      "stack": 8479,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "2115cce1533ac09f",
-      "title": "clangd-bin 18.1.8",
-      "link": "https://pypi.org/project/clangd-bin/18.1.8/",
-      "published": "Thu, 03 Dec 2026 20:37:31 GMT",
-      "collected_at": "2026-12-03T20:49:51.989686+00:00"
+      "id": "cb82770cd8efb206",
+      "title": "bcf-api-xml 0.4.22",
+      "link": "https://pypi.org/project/bcf-api-xml/0.4.22/",
+      "published": "Fri, 04 Dec 2026 10:15:14 GMT",
+      "collected_at": "2026-12-04T10:29:26.220517+00:00"
     },
     {
-      "id": "52ae205f0ff2ca6a",
-      "title": "msgraph-sdk 1.67.0",
-      "link": "https://pypi.org/project/msgraph-sdk/1.67.0/",
-      "published": "Thu, 03 Dec 2026 20:37:43 GMT",
-      "collected_at": "2026-12-03T20:49:51.989684+00:00"
+      "id": "1c5d0010b7b50b16",
+      "title": "rockmapper 1.0.0b2",
+      "link": "https://pypi.org/project/rockmapper/1.0.0b2/",
+      "published": "Fri, 04 Dec 2026 10:15:26 GMT",
+      "collected_at": "2026-12-04T10:29:26.220514+00:00"
     },
     {
-      "id": "aef960f18422702e",
-      "title": "aisignoff 0.29.2",
-      "link": "https://pypi.org/project/aisignoff/0.29.2/",
-      "published": "Thu, 03 Dec 2026 20:37:47 GMT",
-      "collected_at": "2026-12-03T20:49:51.989683+00:00"
+      "id": "ea7a3647b63a47cf",
+      "title": "rockmapper 1.0.0b3",
+      "link": "https://pypi.org/project/rockmapper/1.0.0b3/",
+      "published": "Fri, 04 Dec 2026 10:15:27 GMT",
+      "collected_at": "2026-12-04T10:29:26.220511+00:00"
     },
     {
-      "id": "2c15c98f46a77d92",
-      "title": "procyon-worker 0.1.0",
-      "link": "https://pypi.org/project/procyon-worker/0.1.0/",
-      "published": "Thu, 03 Dec 2026 20:37:47 GMT",
-      "collected_at": "2026-12-03T20:49:51.989681+00:00"
+      "id": "c3aa6e9a7942eaf6",
+      "title": "pagespool 1.0.7",
+      "link": "https://pypi.org/project/pagespool/1.0.7/",
+      "published": "Fri, 04 Dec 2026 10:15:28 GMT",
+      "collected_at": "2026-12-04T10:29:26.220508+00:00"
     },
     {
-      "id": "49a562e83cfecdd1",
-      "title": "clangd-bin 19.1.7",
-      "link": "https://pypi.org/project/clangd-bin/19.1.7/",
-      "published": "Thu, 03 Dec 2026 20:37:51 GMT",
-      "collected_at": "2026-12-03T20:49:51.989680+00:00"
+      "id": "f586f54ee03b7a3f",
+      "title": "aiperf-nightly 0.14.0.dev20261204",
+      "link": "https://pypi.org/project/aiperf-nightly/0.14.0.dev20261204/",
+      "published": "Fri, 04 Dec 2026 10:15:35 GMT",
+      "collected_at": "2026-12-04T10:29:26.220505+00:00"
     },
     {
-      "id": "4da8ceae4d4030a2",
-      "title": "scriptconv 0.0.4a208",
-      "link": "https://pypi.org/project/scriptconv/0.0.4a208/",
-      "published": "Thu, 03 Dec 2026 20:37:52 GMT",
-      "collected_at": "2026-12-03T20:49:51.989678+00:00"
+      "id": "68759f33828ab74e",
+      "title": "aiperf 0.14.0.dev20261204",
+      "link": "https://pypi.org/project/aiperf/0.14.0.dev20261204/",
+      "published": "Fri, 04 Dec 2026 10:15:39 GMT",
+      "collected_at": "2026-12-04T10:29:26.220502+00:00"
     },
     {
-      "id": "fb39dad27bc71141",
-      "title": "saltext.boto3 2.1.0",
-      "link": "https://pypi.org/project/saltext-boto3/2.1.0/",
-      "published": "Thu, 03 Dec 2026 20:38:07 GMT",
-      "collected_at": "2026-12-03T20:49:51.989676+00:00"
+      "id": "457decdcd7b782cf",
+      "title": "amaranth-stubs 0.5.0.10",
+      "link": "https://pypi.org/project/amaranth-stubs/0.5.0.10/",
+      "published": "Fri, 04 Dec 2026 10:15:53 GMT",
+      "collected_at": "2026-12-04T10:29:26.220499+00:00"
     },
     {
-      "id": "bcf3a7685e429222",
-      "title": "numtag 1.0.1a1",
-      "link": "https://pypi.org/project/numtag/1.0.1a1/",
-      "published": "Thu, 03 Dec 2026 20:38:17 GMT",
-      "collected_at": "2026-12-03T20:49:51.989675+00:00"
+      "id": "19a34102a89d0722",
+      "title": "vcode-analysis 0.24.0",
+      "link": "https://pypi.org/project/vcode-analysis/0.24.0/",
+      "published": "Fri, 04 Dec 2026 10:16:00 GMT",
+      "collected_at": "2026-12-04T10:29:26.220496+00:00"
     },
     {
-      "id": "b008c1a32cf251b3",
-      "title": "clangd-bin 20.1.8",
-      "link": "https://pypi.org/project/clangd-bin/20.1.8/",
-      "published": "Thu, 03 Dec 2026 20:38:17 GMT",
-      "collected_at": "2026-12-03T20:49:51.989673+00:00"
+      "id": "e0690f311c466e07",
+      "title": "cosmosforge 0.7.17",
+      "link": "https://pypi.org/project/cosmosforge/0.7.17/",
+      "published": "Fri, 04 Dec 2026 10:16:03 GMT",
+      "collected_at": "2026-12-04T10:29:26.220493+00:00"
     },
     {
-      "id": "9d33f2e3abe40cd4",
-      "title": "seed-protocol-core 0.2.0",
-      "link": "https://pypi.org/project/seed-protocol-core/0.2.0/",
-      "published": "Thu, 03 Dec 2026 20:38:22 GMT",
-      "collected_at": "2026-12-03T20:49:51.989671+00:00"
+      "id": "078d0f9eb1934e69",
+      "title": "mns-common 1.7.5.9",
+      "link": "https://pypi.org/project/mns-common/1.7.5.9/",
+      "published": "Fri, 04 Dec 2026 10:16:06 GMT",
+      "collected_at": "2026-12-04T10:29:26.220491+00:00"
     },
     {
-      "id": "d57ed2e492ff961c",
-      "title": "craft-dashboard 0.7.3",
-      "link": "https://pypi.org/project/craft-dashboard/0.7.3/",
-      "published": "Thu, 03 Dec 2026 20:38:35 GMT",
-      "collected_at": "2026-12-03T20:49:51.989670+00:00"
+      "id": "fa410a9497f62710",
+      "title": "agent-runtimes 1.13.11",
+      "link": "https://pypi.org/project/agent-runtimes/1.13.11/",
+      "published": "Fri, 04 Dec 2026 10:16:25 GMT",
+      "collected_at": "2026-12-04T10:29:26.220488+00:00"
     },
     {
-      "id": "042c2902e760172f",
-      "title": "litestar-security 0.9.4",
-      "link": "https://pypi.org/project/litestar-security/0.9.4/",
-      "published": "Thu, 03 Dec 2026 20:38:36 GMT",
-      "collected_at": "2026-12-03T20:49:51.989668+00:00"
+      "id": "ab409114a9a1ea53",
+      "title": "bbo-bbo 0.7.0",
+      "link": "https://pypi.org/project/bbo-bbo/0.7.0/",
+      "published": "Fri, 04 Dec 2026 10:16:40 GMT",
+      "collected_at": "2026-12-04T10:29:26.220485+00:00"
     }
   ]
 }
