@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-07T02:12:29.576699+00:00",
+  "updated_at": "2026-12-08T06:57:37.154379+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 16,
   "title": "사용량의 대마법사",
-  "xp": 19378,
-  "xp_into_level": 1378,
+  "xp": 19598,
+  "xp_into_level": 1598,
   "xp_for_level": 2400,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 17558,
+    "dataset_records": 17758,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1640
+    "nights": 1660
   },
   "row_gain": 100,
-  "nights": 82,
+  "nights": 83,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 8779,
+      "stack": 8879,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "ffa0d0f4840ee2dd",
-      "title": "phoonnx 8.0.0a1",
-      "link": "https://pypi.org/project/phoonnx/8.0.0a1/",
-      "published": "Mon, 07 Dec 2026 01:51:30 GMT",
-      "collected_at": "2026-12-07T02:12:28.531303+00:00"
+      "id": "7eb1920416dc5bf2",
+      "title": "taflor-server 0.12.1",
+      "link": "https://pypi.org/project/taflor-server/0.12.1/",
+      "published": "Tue, 08 Dec 2026 05:57:03 GMT",
+      "collected_at": "2026-12-08T06:57:35.937469+00:00"
     },
     {
-      "id": "243a8afff1dee4fc",
-      "title": "floatcsep 0.6.2",
-      "link": "https://pypi.org/project/floatcsep/0.6.2/",
-      "published": "Mon, 07 Dec 2026 01:51:37 GMT",
-      "collected_at": "2026-12-07T02:12:28.531301+00:00"
+      "id": "092afa8ed358990f",
+      "title": "getanyapi 0.223.0",
+      "link": "https://pypi.org/project/getanyapi/0.223.0/",
+      "published": "Tue, 08 Dec 2026 05:57:03 GMT",
+      "collected_at": "2026-12-08T06:57:35.937467+00:00"
     },
     {
-      "id": "2e6f5f76eaa5e90f",
-      "title": "pixelvideo 0.1.0",
-      "link": "https://pypi.org/project/pixelvideo/0.1.0/",
-      "published": "Mon, 07 Dec 2026 01:52:14 GMT",
-      "collected_at": "2026-12-07T02:12:28.531299+00:00"
+      "id": "a3556275bdf35cc0",
+      "title": "gen-message-queue 1.1.9",
+      "link": "https://pypi.org/project/gen-message-queue/1.1.9/",
+      "published": "Tue, 08 Dec 2026 05:57:04 GMT",
+      "collected_at": "2026-12-08T06:57:35.937465+00:00"
     },
     {
-      "id": "46cbd12b46155cfc",
-      "title": "medicafe 0.261207.1",
-      "link": "https://pypi.org/project/medicafe/0.261207.1/",
-      "published": "Mon, 07 Dec 2026 01:52:16 GMT",
-      "collected_at": "2026-12-07T02:12:28.531296+00:00"
+      "id": "0a44b9c08d7f58d8",
+      "title": "cndb 0.7.2",
+      "link": "https://pypi.org/project/cndb/0.7.2/",
+      "published": "Tue, 08 Dec 2026 05:57:08 GMT",
+      "collected_at": "2026-12-08T06:57:35.937462+00:00"
     },
     {
-      "id": "e0999ccaa3c380a2",
-      "title": "sqlbuild 0.312.0",
-      "link": "https://pypi.org/project/sqlbuild/0.312.0/",
-      "published": "Mon, 07 Dec 2026 01:52:40 GMT",
-      "collected_at": "2026-12-07T02:12:28.531294+00:00"
+      "id": "070734d86af3b538",
+      "title": "asyncexchange 0.2.4",
+      "link": "https://pypi.org/project/asyncexchange/0.2.4/",
+      "published": "Tue, 08 Dec 2026 05:57:36 GMT",
+      "collected_at": "2026-12-08T06:57:35.937460+00:00"
     },
     {
-      "id": "7eda177dd4e108ee",
-      "title": "antidetect 2.9.0",
-      "link": "https://pypi.org/project/antidetect/2.9.0/",
-      "published": "Mon, 07 Dec 2026 01:52:43 GMT",
-      "collected_at": "2026-12-07T02:12:28.531292+00:00"
+      "id": "e9851f26994eed87",
+      "title": "livingproof-evaluator 4.2.2",
+      "link": "https://pypi.org/project/livingproof-evaluator/4.2.2/",
+      "published": "Tue, 08 Dec 2026 05:57:44 GMT",
+      "collected_at": "2026-12-08T06:57:35.937458+00:00"
     },
     {
-      "id": "67418ab00e69c9f6",
-      "title": "pydaltoolbox 1.4.737",
-      "link": "https://pypi.org/project/pydaltoolbox/1.4.737/",
-      "published": "Mon, 07 Dec 2026 01:52:52 GMT",
-      "collected_at": "2026-12-07T02:12:28.531290+00:00"
+      "id": "90e39d9ad18d9a2d",
+      "title": "birdeye-py 0.0.14",
+      "link": "https://pypi.org/project/birdeye-py/0.0.14/",
+      "published": "Tue, 08 Dec 2026 05:57:52 GMT",
+      "collected_at": "2026-12-08T06:57:35.937456+00:00"
     },
     {
-      "id": "143638e957bb8c64",
-      "title": "connectonion 1.9.7",
-      "link": "https://pypi.org/project/connectonion/1.9.7/",
-      "published": "Mon, 07 Dec 2026 01:52:53 GMT",
-      "collected_at": "2026-12-07T02:12:28.531288+00:00"
+      "id": "8d90e1a252c48c98",
+      "title": "boring-math-abstract-algebra 5.1.1",
+      "link": "https://pypi.org/project/boring-math-abstract-algebra/5.1.1/",
+      "published": "Tue, 08 Dec 2026 05:57:53 GMT",
+      "collected_at": "2026-12-08T06:57:35.937454+00:00"
     },
     {
-      "id": "a0ff7a4df0839bd5",
-      "title": "pytspredit 2.0.777",
-      "link": "https://pypi.org/project/pytspredit/2.0.777/",
-      "published": "Mon, 07 Dec 2026 01:52:55 GMT",
-      "collected_at": "2026-12-07T02:12:28.531285+00:00"
+      "id": "d66ece45d5a20c9b",
+      "title": "Print3D 0.5.2",
+      "link": "https://pypi.org/project/print3d/0.5.2/",
+      "published": "Tue, 08 Dec 2026 05:58:26 GMT",
+      "collected_at": "2026-12-08T06:57:35.937451+00:00"
     },
     {
-      "id": "cb35024112ab13df",
-      "title": "pydaltoolboxdp 1.10.727",
-      "link": "https://pypi.org/project/pydaltoolboxdp/1.10.727/",
-      "published": "Mon, 07 Dec 2026 01:52:59 GMT",
-      "collected_at": "2026-12-07T02:12:28.531283+00:00"
+      "id": "bbd184047887e1d5",
+      "title": "mcp-gee-sweet 0.9.8.dev6",
+      "link": "https://pypi.org/project/mcp-gee-sweet/0.9.8.dev6/",
+      "published": "Tue, 08 Dec 2026 05:58:27 GMT",
+      "collected_at": "2026-12-08T06:57:35.937449+00:00"
     },
     {
-      "id": "cf104416ad24be7f",
-      "title": "sqlbuild-cli 0.312.0",
-      "link": "https://pypi.org/project/sqlbuild-cli/0.312.0/",
-      "published": "Mon, 07 Dec 2026 01:53:00 GMT",
-      "collected_at": "2026-12-07T02:12:28.531281+00:00"
+      "id": "65307e643e3105f9",
+      "title": "haybale-agents 0.0.9",
+      "link": "https://pypi.org/project/haybale-agents/0.0.9/",
+      "published": "Tue, 08 Dec 2026 05:58:31 GMT",
+      "collected_at": "2026-12-08T06:57:35.937446+00:00"
     },
     {
-      "id": "d7451fe20c7dee6e",
-      "title": "luge-cli 0.80.0",
-      "link": "https://pypi.org/project/luge-cli/0.80.0/",
-      "published": "Mon, 07 Dec 2026 01:53:02 GMT",
-      "collected_at": "2026-12-07T02:12:28.531278+00:00"
+      "id": "86291083de4a79d4",
+      "title": "clud 2.8.78",
+      "link": "https://pypi.org/project/clud/2.8.78/",
+      "published": "Tue, 08 Dec 2026 05:59:15 GMT",
+      "collected_at": "2026-12-08T06:57:35.937444+00:00"
     }
   ]
 }
