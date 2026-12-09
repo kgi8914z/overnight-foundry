@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-08T06:57:37.154379+00:00",
+  "updated_at": "2026-12-09T05:16:08.973043+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 16,
   "title": "사용량의 대마법사",
-  "xp": 19598,
-  "xp_into_level": 1598,
+  "xp": 19818,
+  "xp_into_level": 1818,
   "xp_for_level": 2400,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 17758,
+    "dataset_records": 17958,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1660
+    "nights": 1680
   },
   "row_gain": 100,
-  "nights": 83,
+  "nights": 84,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 8879,
+      "stack": 8979,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "7eb1920416dc5bf2",
-      "title": "taflor-server 0.12.1",
-      "link": "https://pypi.org/project/taflor-server/0.12.1/",
-      "published": "Tue, 08 Dec 2026 05:57:03 GMT",
-      "collected_at": "2026-12-08T06:57:35.937469+00:00"
+      "id": "e914c79a4b6c096b",
+      "title": "tlabel 0.26.1",
+      "link": "https://pypi.org/project/tlabel/0.26.1/",
+      "published": "Wed, 09 Dec 2026 05:00:43 GMT",
+      "collected_at": "2026-12-09T05:16:05.599211+00:00"
     },
     {
-      "id": "092afa8ed358990f",
-      "title": "getanyapi 0.223.0",
-      "link": "https://pypi.org/project/getanyapi/0.223.0/",
-      "published": "Tue, 08 Dec 2026 05:57:03 GMT",
-      "collected_at": "2026-12-08T06:57:35.937467+00:00"
+      "id": "60abfa8aedf7ba39",
+      "title": "dnpsoup 0.5.0",
+      "link": "https://pypi.org/project/dnpsoup/0.5.0/",
+      "published": "Wed, 09 Dec 2026 05:00:49 GMT",
+      "collected_at": "2026-12-09T05:16:05.599210+00:00"
     },
     {
-      "id": "a3556275bdf35cc0",
-      "title": "gen-message-queue 1.1.9",
-      "link": "https://pypi.org/project/gen-message-queue/1.1.9/",
-      "published": "Tue, 08 Dec 2026 05:57:04 GMT",
-      "collected_at": "2026-12-08T06:57:35.937465+00:00"
+      "id": "8412faa57f977857",
+      "title": "vortex-data 0.97.0",
+      "link": "https://pypi.org/project/vortex-data/0.97.0/",
+      "published": "Wed, 09 Dec 2026 05:00:54 GMT",
+      "collected_at": "2026-12-09T05:16:05.599208+00:00"
     },
     {
-      "id": "0a44b9c08d7f58d8",
-      "title": "cndb 0.7.2",
-      "link": "https://pypi.org/project/cndb/0.7.2/",
-      "published": "Tue, 08 Dec 2026 05:57:08 GMT",
-      "collected_at": "2026-12-08T06:57:35.937462+00:00"
+      "id": "ef99f2aac109c8cc",
+      "title": "hugo 0.172.0",
+      "link": "https://pypi.org/project/hugo/0.172.0/",
+      "published": "Wed, 09 Dec 2026 05:01:01 GMT",
+      "collected_at": "2026-12-09T05:16:05.599206+00:00"
     },
     {
-      "id": "070734d86af3b538",
-      "title": "asyncexchange 0.2.4",
-      "link": "https://pypi.org/project/asyncexchange/0.2.4/",
-      "published": "Tue, 08 Dec 2026 05:57:36 GMT",
-      "collected_at": "2026-12-08T06:57:35.937460+00:00"
+      "id": "7e57e6e2efc9b809",
+      "title": "advent-of-code-wim 2026.7",
+      "link": "https://pypi.org/project/advent-of-code-wim/2026.7/",
+      "published": "Wed, 09 Dec 2026 05:01:03 GMT",
+      "collected_at": "2026-12-09T05:16:05.599204+00:00"
     },
     {
-      "id": "e9851f26994eed87",
-      "title": "livingproof-evaluator 4.2.2",
-      "link": "https://pypi.org/project/livingproof-evaluator/4.2.2/",
-      "published": "Tue, 08 Dec 2026 05:57:44 GMT",
-      "collected_at": "2026-12-08T06:57:35.937458+00:00"
+      "id": "ff63e7cdc1ef058f",
+      "title": "wmshare 4.26.0",
+      "link": "https://pypi.org/project/wmshare/4.26.0/",
+      "published": "Wed, 09 Dec 2026 05:01:04 GMT",
+      "collected_at": "2026-12-09T05:16:05.599202+00:00"
     },
     {
-      "id": "90e39d9ad18d9a2d",
-      "title": "birdeye-py 0.0.14",
-      "link": "https://pypi.org/project/birdeye-py/0.0.14/",
-      "published": "Tue, 08 Dec 2026 05:57:52 GMT",
-      "collected_at": "2026-12-08T06:57:35.937456+00:00"
+      "id": "200047d69256c904",
+      "title": "datatables-backend 0.9.7",
+      "link": "https://pypi.org/project/datatables-backend/0.9.7/",
+      "published": "Wed, 09 Dec 2026 05:01:07 GMT",
+      "collected_at": "2026-12-09T05:16:05.599200+00:00"
     },
     {
-      "id": "8d90e1a252c48c98",
-      "title": "boring-math-abstract-algebra 5.1.1",
-      "link": "https://pypi.org/project/boring-math-abstract-algebra/5.1.1/",
-      "published": "Tue, 08 Dec 2026 05:57:53 GMT",
-      "collected_at": "2026-12-08T06:57:35.937454+00:00"
+      "id": "2fbfcaae520d1220",
+      "title": "research-sources 0.3.1",
+      "link": "https://pypi.org/project/research-sources/0.3.1/",
+      "published": "Wed, 09 Dec 2026 05:01:28 GMT",
+      "collected_at": "2026-12-09T05:16:05.599198+00:00"
     },
     {
-      "id": "d66ece45d5a20c9b",
-      "title": "Print3D 0.5.2",
-      "link": "https://pypi.org/project/print3d/0.5.2/",
-      "published": "Tue, 08 Dec 2026 05:58:26 GMT",
-      "collected_at": "2026-12-08T06:57:35.937451+00:00"
+      "id": "ae0b4a3fa0b319c4",
+      "title": "cad 0.11.24",
+      "link": "https://pypi.org/project/cad/0.11.24/",
+      "published": "Wed, 09 Dec 2026 05:01:33 GMT",
+      "collected_at": "2026-12-09T05:16:05.599196+00:00"
     },
     {
-      "id": "bbd184047887e1d5",
-      "title": "mcp-gee-sweet 0.9.8.dev6",
-      "link": "https://pypi.org/project/mcp-gee-sweet/0.9.8.dev6/",
-      "published": "Tue, 08 Dec 2026 05:58:27 GMT",
-      "collected_at": "2026-12-08T06:57:35.937449+00:00"
+      "id": "63059caf7e6ceba2",
+      "title": "advent-of-code-wim 2026.8",
+      "link": "https://pypi.org/project/advent-of-code-wim/2026.8/",
+      "published": "Wed, 09 Dec 2026 05:01:38 GMT",
+      "collected_at": "2026-12-09T05:16:05.599195+00:00"
     },
     {
-      "id": "65307e643e3105f9",
-      "title": "haybale-agents 0.0.9",
-      "link": "https://pypi.org/project/haybale-agents/0.0.9/",
-      "published": "Tue, 08 Dec 2026 05:58:31 GMT",
-      "collected_at": "2026-12-08T06:57:35.937446+00:00"
+      "id": "eb24be5d714ffe42",
+      "title": "barca 0.63.1",
+      "link": "https://pypi.org/project/barca/0.63.1/",
+      "published": "Wed, 09 Dec 2026 05:01:39 GMT",
+      "collected_at": "2026-12-09T05:16:05.599193+00:00"
     },
     {
-      "id": "86291083de4a79d4",
-      "title": "clud 2.8.78",
-      "link": "https://pypi.org/project/clud/2.8.78/",
-      "published": "Tue, 08 Dec 2026 05:59:15 GMT",
-      "collected_at": "2026-12-08T06:57:35.937444+00:00"
+      "id": "bf62f16edeedf8a9",
+      "title": "legit-api-client 1.1.5659",
+      "link": "https://pypi.org/project/legit-api-client/1.1.5659/",
+      "published": "Wed, 09 Dec 2026 05:01:52 GMT",
+      "collected_at": "2026-12-09T05:16:05.599191+00:00"
     }
   ]
 }
