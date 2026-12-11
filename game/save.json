@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-10T09:10:24.748899+00:00",
+  "updated_at": "2026-12-11T10:45:22.058213+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 16,
   "title": "사용량의 대마법사",
-  "xp": 20038,
-  "xp_into_level": 2038,
+  "xp": 20258,
+  "xp_into_level": 2258,
   "xp_for_level": 2400,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 18158,
+    "dataset_records": 18358,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1700
+    "nights": 1720
   },
   "row_gain": 100,
-  "nights": 85,
+  "nights": 86,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 9079,
+      "stack": 9179,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "a89a48264e6222d5",
-      "title": "wallhaven-plasma 0.1.1",
-      "link": "https://pypi.org/project/wallhaven-plasma/0.1.1/",
-      "published": "Thu, 10 Dec 2026 08:39:40 GMT",
-      "collected_at": "2026-12-10T09:10:21.621743+00:00"
+      "id": "5f554846ce08c62f",
+      "title": "smol_k8s_lab 13.10.4",
+      "link": "https://pypi.org/project/smol-k8s-lab/13.10.4/",
+      "published": "Fri, 11 Dec 2026 10:30:18 GMT",
+      "collected_at": "2026-12-11T10:45:19.225753+00:00"
     },
     {
-      "id": "e42eb809cf3c8f4f",
-      "title": "envloop-cli 2.32.0",
-      "link": "https://pypi.org/project/envloop-cli/2.32.0/",
-      "published": "Thu, 10 Dec 2026 08:39:49 GMT",
-      "collected_at": "2026-12-10T09:10:21.621739+00:00"
+      "id": "365fbf932a683e98",
+      "title": "jupyter-gridlook 1.10.0",
+      "link": "https://pypi.org/project/jupyter-gridlook/1.10.0/",
+      "published": "Fri, 11 Dec 2026 10:30:28 GMT",
+      "collected_at": "2026-12-11T10:45:19.225750+00:00"
     },
     {
-      "id": "ed2e9f59d612fe00",
-      "title": "millstone 0.6.19",
-      "link": "https://pypi.org/project/millstone/0.6.19/",
-      "published": "Thu, 10 Dec 2026 08:39:55 GMT",
-      "collected_at": "2026-12-10T09:10:21.621736+00:00"
+      "id": "76f5dd6beb943cea",
+      "title": "tomographia 0.1.2",
+      "link": "https://pypi.org/project/tomographia/0.1.2/",
+      "published": "Fri, 11 Dec 2026 10:30:43 GMT",
+      "collected_at": "2026-12-11T10:45:19.225747+00:00"
     },
     {
-      "id": "650942110eb69dd0",
-      "title": "Appium-Python-Client 6.7.3",
-      "link": "https://pypi.org/project/appium-python-client/6.7.3/",
-      "published": "Thu, 10 Dec 2026 08:40:00 GMT",
-      "collected_at": "2026-12-10T09:10:21.621732+00:00"
+      "id": "22ce474a5487968b",
+      "title": "bitranox-skills 12.8.0",
+      "link": "https://pypi.org/project/bitranox-skills/12.8.0/",
+      "published": "Fri, 11 Dec 2026 10:30:50 GMT",
+      "collected_at": "2026-12-11T10:45:19.225744+00:00"
     },
     {
-      "id": "9d5d0653cc8acf09",
-      "title": "rstx 0.3.5",
-      "link": "https://pypi.org/project/rstx/0.3.5/",
-      "published": "Thu, 10 Dec 2026 08:40:31 GMT",
-      "collected_at": "2026-12-10T09:10:21.621728+00:00"
+      "id": "1737edc067e34bd3",
+      "title": "realornoise 3.8.0",
+      "link": "https://pypi.org/project/realornoise/3.8.0/",
+      "published": "Fri, 11 Dec 2026 10:30:54 GMT",
+      "collected_at": "2026-12-11T10:45:19.225741+00:00"
     },
     {
-      "id": "ce3cf440c46d9c00",
-      "title": "labelint 0.9.0",
-      "link": "https://pypi.org/project/labelint/0.9.0/",
-      "published": "Thu, 10 Dec 2026 08:40:33 GMT",
-      "collected_at": "2026-12-10T09:10:21.621724+00:00"
+      "id": "fd73c2513eb72c6f",
+      "title": "qnbot-sdk-exo 1.9.0",
+      "link": "https://pypi.org/project/qnbot-sdk-exo/1.9.0/",
+      "published": "Fri, 11 Dec 2026 10:30:55 GMT",
+      "collected_at": "2026-12-11T10:45:19.225738+00:00"
     },
     {
-      "id": "fb7f17aac52dc6d8",
-      "title": "lithe 0.4.0",
-      "link": "https://pypi.org/project/lithe/0.4.0/",
-      "published": "Thu, 10 Dec 2026 08:40:52 GMT",
-      "collected_at": "2026-12-10T09:10:21.621720+00:00"
+      "id": "cd4433c7af28de55",
+      "title": "openrouter 1.3.277",
+      "link": "https://pypi.org/project/openrouter/1.3.277/",
+      "published": "Fri, 11 Dec 2026 10:31:00 GMT",
+      "collected_at": "2026-12-11T10:45:19.225735+00:00"
     },
     {
-      "id": "a9c8b5713184969a",
-      "title": "sentry-scm 4.5.0",
-      "link": "https://pypi.org/project/sentry-scm/4.5.0/",
-      "published": "Thu, 10 Dec 2026 08:40:57 GMT",
-      "collected_at": "2026-12-10T09:10:21.621716+00:00"
+      "id": "00e36aeb2b92da38",
+      "title": "visier-platform-sdk 22222222.99201.3332",
+      "link": "https://pypi.org/project/visier-platform-sdk/22222222.99201.3332/",
+      "published": "Fri, 11 Dec 2026 10:31:01 GMT",
+      "collected_at": "2026-12-11T10:45:19.225732+00:00"
     },
     {
-      "id": "a305b64cf1af44ab",
-      "title": "corewsp 0.0.46",
-      "link": "https://pypi.org/project/corewsp/0.0.46/",
-      "published": "Thu, 10 Dec 2026 08:41:16 GMT",
-      "collected_at": "2026-12-10T09:10:21.621712+00:00"
+      "id": "b3a43b7ce8bead59",
+      "title": "deity-informant 0.64.0",
+      "link": "https://pypi.org/project/deity-informant/0.64.0/",
+      "published": "Fri, 11 Dec 2026 10:31:19 GMT",
+      "collected_at": "2026-12-11T10:45:19.225729+00:00"
     },
     {
-      "id": "d8e2fd6b959d8687",
-      "title": "kokua 0.3.0",
-      "link": "https://pypi.org/project/kokua/0.3.0/",
-      "published": "Thu, 10 Dec 2026 08:41:23 GMT",
-      "collected_at": "2026-12-10T09:10:21.621707+00:00"
+      "id": "b755c941ceee25d8",
+      "title": "import-notebook 0.1.0",
+      "link": "https://pypi.org/project/import-notebook/0.1.0/",
+      "published": "Fri, 11 Dec 2026 10:31:21 GMT",
+      "collected_at": "2026-12-11T10:45:19.225727+00:00"
     },
     {
-      "id": "0a61deb4930a3c58",
-      "title": "stochstruct 0.1.2",
-      "link": "https://pypi.org/project/stochstruct/0.1.2/",
-      "published": "Thu, 10 Dec 2026 08:41:40 GMT",
-      "collected_at": "2026-12-10T09:10:21.621703+00:00"
+      "id": "c53479c6e52dbbc0",
+      "title": "jobradar-agent 1.0.0",
+      "link": "https://pypi.org/project/jobradar-agent/1.0.0/",
+      "published": "Fri, 11 Dec 2026 10:31:22 GMT",
+      "collected_at": "2026-12-11T10:45:19.225724+00:00"
     },
     {
-      "id": "24035b9647b25523",
-      "title": "kennis 0.15.0",
-      "link": "https://pypi.org/project/kennis/0.15.0/",
-      "published": "Thu, 10 Dec 2026 08:41:58 GMT",
-      "collected_at": "2026-12-10T09:10:21.621700+00:00"
+      "id": "1020316e6198f9bd",
+      "title": "openml 0.15.2",
+      "link": "https://pypi.org/project/openml/0.15.2/",
+      "published": "Fri, 11 Dec 2026 10:31:40 GMT",
+      "collected_at": "2026-12-11T10:45:19.225720+00:00"
     }
   ]
 }
