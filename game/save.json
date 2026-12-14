@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-13T08:57:55.410971+00:00",
+  "updated_at": "2026-12-14T09:18:25.366551+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 17,
   "title": "사용량의 대마법사",
-  "xp": 20698,
-  "xp_into_level": 298,
+  "xp": 20918,
+  "xp_into_level": 518,
   "xp_for_level": 2550,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 18758,
+    "dataset_records": 18958,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1760
+    "nights": 1780
   },
   "row_gain": 100,
-  "nights": 88,
+  "nights": 89,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 9379,
+      "stack": 9479,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "e1fdbe90720e2bf2",
-      "title": "armoriq-sdk 1.0.1",
-      "link": "https://pypi.org/project/armoriq-sdk/1.0.1/",
-      "published": "Sun, 13 Dec 2026 08:39:47 GMT",
-      "collected_at": "2026-12-13T08:57:54.474049+00:00"
+      "id": "935a49be79ed9937",
+      "title": "vastlint 0.16.11",
+      "link": "https://pypi.org/project/vastlint/0.16.11/",
+      "published": "Mon, 14 Dec 2026 09:08:07 GMT",
+      "collected_at": "2026-12-14T09:18:22.089455+00:00"
     },
     {
-      "id": "b35679a0ecd47457",
-      "title": "konomanoasa-tree-sitter-posix-sed 0.9.0",
-      "link": "https://pypi.org/project/konomanoasa-tree-sitter-posix-sed/0.9.0/",
-      "published": "Sun, 13 Dec 2026 08:39:50 GMT",
-      "collected_at": "2026-12-13T08:57:54.474048+00:00"
+      "id": "931a440a346344e9",
+      "title": "probe-research 0.862.0",
+      "link": "https://pypi.org/project/probe-research/0.862.0/",
+      "published": "Mon, 14 Dec 2026 09:08:07 GMT",
+      "collected_at": "2026-12-14T09:18:22.089453+00:00"
     },
     {
-      "id": "50ed132fcda50063",
-      "title": "cokodo-agent 1.17.3",
-      "link": "https://pypi.org/project/cokodo-agent/1.17.3/",
-      "published": "Sun, 13 Dec 2026 08:40:03 GMT",
-      "collected_at": "2026-12-13T08:57:54.474046+00:00"
+      "id": "a93d834042f46baf",
+      "title": "crit 0.30.0",
+      "link": "https://pypi.org/project/crit/0.30.0/",
+      "published": "Mon, 14 Dec 2026 09:08:08 GMT",
+      "collected_at": "2026-12-14T09:18:22.089451+00:00"
     },
     {
-      "id": "8fc16c38a6266bf6",
-      "title": "foundry-boards-mcp 0.4.1",
-      "link": "https://pypi.org/project/foundry-boards-mcp/0.4.1/",
-      "published": "Sun, 13 Dec 2026 08:40:13 GMT",
-      "collected_at": "2026-12-13T08:57:54.474044+00:00"
+      "id": "99fed3b14f434371",
+      "title": "lpcodec 0.4.1",
+      "link": "https://pypi.org/project/lpcodec/0.4.1/",
+      "published": "Mon, 14 Dec 2026 09:08:14 GMT",
+      "collected_at": "2026-12-14T09:18:22.089449+00:00"
     },
     {
-      "id": "5050f4d8d7204193",
-      "title": "vera-verifier-client 0.1.0",
-      "link": "https://pypi.org/project/vera-verifier-client/0.1.0/",
-      "published": "Sun, 13 Dec 2026 08:40:16 GMT",
-      "collected_at": "2026-12-13T08:57:54.474042+00:00"
+      "id": "dfb113dbf1a11acf",
+      "title": "neuralosd 3.11.20",
+      "link": "https://pypi.org/project/neuralosd/3.11.20/",
+      "published": "Mon, 14 Dec 2026 09:08:17 GMT",
+      "collected_at": "2026-12-14T09:18:22.089447+00:00"
     },
     {
-      "id": "064785e861e04359",
-      "title": "orbitspace-sdk 0.6.0",
-      "link": "https://pypi.org/project/orbitspace-sdk/0.6.0/",
-      "published": "Sun, 13 Dec 2026 08:40:22 GMT",
-      "collected_at": "2026-12-13T08:57:54.474041+00:00"
+      "id": "fba9da49b6f88d48",
+      "title": "public-ai-python 0.0.173",
+      "link": "https://pypi.org/project/public-ai-python/0.0.173/",
+      "published": "Mon, 14 Dec 2026 09:08:25 GMT",
+      "collected_at": "2026-12-14T09:18:22.089445+00:00"
     },
     {
-      "id": "3efa37d0e010180b",
-      "title": "aiplat-core 1.3.1",
-      "link": "https://pypi.org/project/aiplat-core/1.3.1/",
-      "published": "Sun, 13 Dec 2026 08:41:01 GMT",
-      "collected_at": "2026-12-13T08:57:54.474039+00:00"
+      "id": "86f4ab72340e6bfc",
+      "title": "komprez 0.1.5",
+      "link": "https://pypi.org/project/komprez/0.1.5/",
+      "published": "Mon, 14 Dec 2026 09:08:58 GMT",
+      "collected_at": "2026-12-14T09:18:22.089443+00:00"
     },
     {
-      "id": "cc336f61c1dc1fad",
-      "title": "hachi-og 0.2.2",
-      "link": "https://pypi.org/project/hachi-og/0.2.2/",
-      "published": "Sun, 13 Dec 2026 08:41:03 GMT",
-      "collected_at": "2026-12-13T08:57:54.474037+00:00"
+      "id": "17f9c04dc0ebf2ac",
+      "title": "ds-ocr 0.4.0",
+      "link": "https://pypi.org/project/ds-ocr/0.4.0/",
+      "published": "Mon, 14 Dec 2026 09:09:01 GMT",
+      "collected_at": "2026-12-14T09:18:22.089441+00:00"
     },
     {
-      "id": "658566d6b567dcfa",
-      "title": "mindroom 2026.12.415",
-      "link": "https://pypi.org/project/mindroom/2026.12.415/",
-      "published": "Sun, 13 Dec 2026 08:41:05 GMT",
-      "collected_at": "2026-12-13T08:57:54.474035+00:00"
+      "id": "90c0b625d2bd4b11",
+      "title": "stochscape 0.2.0",
+      "link": "https://pypi.org/project/stochscape/0.2.0/",
+      "published": "Mon, 14 Dec 2026 09:09:01 GMT",
+      "collected_at": "2026-12-14T09:18:22.089439+00:00"
     },
     {
-      "id": "e8d24fa89947cff1",
-      "title": "bitranox-skills 12.9.5",
-      "link": "https://pypi.org/project/bitranox-skills/12.9.5/",
-      "published": "Sun, 13 Dec 2026 08:41:05 GMT",
-      "collected_at": "2026-12-13T08:57:54.474034+00:00"
+      "id": "71893613f26f04f0",
+      "title": "ria-lint 0.5.0",
+      "link": "https://pypi.org/project/ria-lint/0.5.0/",
+      "published": "Mon, 14 Dec 2026 09:09:02 GMT",
+      "collected_at": "2026-12-14T09:18:22.089437+00:00"
     },
     {
-      "id": "93176cd98f81ecf9",
-      "title": "tfp-nightly 0.26.0.dev20261213",
-      "link": "https://pypi.org/project/tfp-nightly/0.26.0.dev20261213/",
-      "published": "Sun, 13 Dec 2026 08:41:07 GMT",
-      "collected_at": "2026-12-13T08:57:54.474032+00:00"
+      "id": "4cfa7de0d60848ec",
+      "title": "mainplane 0.6.10",
+      "link": "https://pypi.org/project/mainplane/0.6.10/",
+      "published": "Mon, 14 Dec 2026 09:09:15 GMT",
+      "collected_at": "2026-12-14T09:18:22.089435+00:00"
     },
     {
-      "id": "0464fc0a14ccb665",
-      "title": "firebreak 1.11.0",
-      "link": "https://pypi.org/project/firebreak/1.11.0/",
-      "published": "Sun, 13 Dec 2026 08:41:08 GMT",
-      "collected_at": "2026-12-13T08:57:54.474030+00:00"
+      "id": "4f282322bb278137",
+      "title": "omnidoc-pro 0.3.11",
+      "link": "https://pypi.org/project/omnidoc-pro/0.3.11/",
+      "published": "Mon, 14 Dec 2026 09:09:17 GMT",
+      "collected_at": "2026-12-14T09:18:22.089433+00:00"
     }
   ]
 }
