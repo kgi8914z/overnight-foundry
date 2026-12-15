@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-14T09:18:25.366551+00:00",
+  "updated_at": "2026-12-15T15:12:39.337454+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 17,
   "title": "사용량의 대마법사",
-  "xp": 20918,
-  "xp_into_level": 518,
+  "xp": 21138,
+  "xp_into_level": 738,
   "xp_for_level": 2550,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 18958,
+    "dataset_records": 19158,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1780
+    "nights": 1800
   },
   "row_gain": 100,
-  "nights": 89,
+  "nights": 90,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 9479,
+      "stack": 9579,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "935a49be79ed9937",
-      "title": "vastlint 0.16.11",
-      "link": "https://pypi.org/project/vastlint/0.16.11/",
-      "published": "Mon, 14 Dec 2026 09:08:07 GMT",
-      "collected_at": "2026-12-14T09:18:22.089455+00:00"
+      "id": "3b577eb1d7f9cb4b",
+      "title": "backend.ai-accelerator-cuda-open 26.4.22",
+      "link": "https://pypi.org/project/backend-ai-accelerator-cuda-open/26.4.22/",
+      "published": "Tue, 15 Dec 2026 12:01:04 GMT",
+      "collected_at": "2026-12-15T15:12:38.159662+00:00"
     },
     {
-      "id": "931a440a346344e9",
-      "title": "probe-research 0.862.0",
-      "link": "https://pypi.org/project/probe-research/0.862.0/",
-      "published": "Mon, 14 Dec 2026 09:08:07 GMT",
-      "collected_at": "2026-12-14T09:18:22.089453+00:00"
+      "id": "f743454cd6e61cf5",
+      "title": "backend.ai-accelerator-furiosa 26.4.22",
+      "link": "https://pypi.org/project/backend-ai-accelerator-furiosa/26.4.22/",
+      "published": "Tue, 15 Dec 2026 12:01:05 GMT",
+      "collected_at": "2026-12-15T15:12:38.159659+00:00"
     },
     {
-      "id": "a93d834042f46baf",
-      "title": "crit 0.30.0",
-      "link": "https://pypi.org/project/crit/0.30.0/",
-      "published": "Mon, 14 Dec 2026 09:08:08 GMT",
-      "collected_at": "2026-12-14T09:18:22.089451+00:00"
+      "id": "632621e94edd0128",
+      "title": "backend.ai-accelerator-graphcore-ipu 26.4.22",
+      "link": "https://pypi.org/project/backend-ai-accelerator-graphcore-ipu/26.4.22/",
+      "published": "Tue, 15 Dec 2026 12:01:06 GMT",
+      "collected_at": "2026-12-15T15:12:38.159656+00:00"
     },
     {
-      "id": "99fed3b14f434371",
-      "title": "lpcodec 0.4.1",
-      "link": "https://pypi.org/project/lpcodec/0.4.1/",
-      "published": "Mon, 14 Dec 2026 09:08:14 GMT",
-      "collected_at": "2026-12-14T09:18:22.089449+00:00"
+      "id": "6e88e8e45f48a058",
+      "title": "backend.ai-accelerator-habana 26.4.22",
+      "link": "https://pypi.org/project/backend-ai-accelerator-habana/26.4.22/",
+      "published": "Tue, 15 Dec 2026 12:01:07 GMT",
+      "collected_at": "2026-12-15T15:12:38.159653+00:00"
     },
     {
-      "id": "dfb113dbf1a11acf",
-      "title": "neuralosd 3.11.20",
-      "link": "https://pypi.org/project/neuralosd/3.11.20/",
-      "published": "Mon, 14 Dec 2026 09:08:17 GMT",
-      "collected_at": "2026-12-14T09:18:22.089447+00:00"
+      "id": "4c6aae9e2be10ea3",
+      "title": "backend.ai-accelerator-hyperaccel-lpu 26.4.22",
+      "link": "https://pypi.org/project/backend-ai-accelerator-hyperaccel-lpu/26.4.22/",
+      "published": "Tue, 15 Dec 2026 12:01:08 GMT",
+      "collected_at": "2026-12-15T15:12:38.159650+00:00"
     },
     {
-      "id": "fba9da49b6f88d48",
-      "title": "public-ai-python 0.0.173",
-      "link": "https://pypi.org/project/public-ai-python/0.0.173/",
-      "published": "Mon, 14 Dec 2026 09:08:25 GMT",
-      "collected_at": "2026-12-14T09:18:22.089445+00:00"
+      "id": "183aebe626bf040f",
+      "title": "imandra-uni 0.1.0",
+      "link": "https://pypi.org/project/imandra-uni/0.1.0/",
+      "published": "Tue, 15 Dec 2026 12:01:08 GMT",
+      "collected_at": "2026-12-15T15:12:38.159647+00:00"
     },
     {
-      "id": "86f4ab72340e6bfc",
-      "title": "komprez 0.1.5",
-      "link": "https://pypi.org/project/komprez/0.1.5/",
-      "published": "Mon, 14 Dec 2026 09:08:58 GMT",
-      "collected_at": "2026-12-14T09:18:22.089443+00:00"
+      "id": "96bfc00aa60db699",
+      "title": "backend.ai-accelerator-mock 26.4.22",
+      "link": "https://pypi.org/project/backend-ai-accelerator-mock/26.4.22/",
+      "published": "Tue, 15 Dec 2026 12:01:09 GMT",
+      "collected_at": "2026-12-15T15:12:38.159644+00:00"
     },
     {
-      "id": "17f9c04dc0ebf2ac",
-      "title": "ds-ocr 0.4.0",
-      "link": "https://pypi.org/project/ds-ocr/0.4.0/",
-      "published": "Mon, 14 Dec 2026 09:09:01 GMT",
-      "collected_at": "2026-12-14T09:18:22.089441+00:00"
+      "id": "038c2f56d378a014",
+      "title": "backend.ai-accelerator-rebellions 26.4.22",
+      "link": "https://pypi.org/project/backend-ai-accelerator-rebellions/26.4.22/",
+      "published": "Tue, 15 Dec 2026 12:01:10 GMT",
+      "collected_at": "2026-12-15T15:12:38.159642+00:00"
     },
     {
-      "id": "90c0b625d2bd4b11",
-      "title": "stochscape 0.2.0",
-      "link": "https://pypi.org/project/stochscape/0.2.0/",
-      "published": "Mon, 14 Dec 2026 09:09:01 GMT",
-      "collected_at": "2026-12-14T09:18:22.089439+00:00"
+      "id": "a029f28786a49ba4",
+      "title": "backend.ai-accelerator-rocm 26.4.22",
+      "link": "https://pypi.org/project/backend-ai-accelerator-rocm/26.4.22/",
+      "published": "Tue, 15 Dec 2026 12:01:11 GMT",
+      "collected_at": "2026-12-15T15:12:38.159639+00:00"
     },
     {
-      "id": "71893613f26f04f0",
-      "title": "ria-lint 0.5.0",
-      "link": "https://pypi.org/project/ria-lint/0.5.0/",
-      "published": "Mon, 14 Dec 2026 09:09:02 GMT",
-      "collected_at": "2026-12-14T09:18:22.089437+00:00"
+      "id": "9c17f9fc2e1880fb",
+      "title": "backend.ai-accelerator-tenstorrent 26.4.22",
+      "link": "https://pypi.org/project/backend-ai-accelerator-tenstorrent/26.4.22/",
+      "published": "Tue, 15 Dec 2026 12:01:12 GMT",
+      "collected_at": "2026-12-15T15:12:38.159636+00:00"
     },
     {
-      "id": "4cfa7de0d60848ec",
-      "title": "mainplane 0.6.10",
-      "link": "https://pypi.org/project/mainplane/0.6.10/",
-      "published": "Mon, 14 Dec 2026 09:09:15 GMT",
-      "collected_at": "2026-12-14T09:18:22.089435+00:00"
+      "id": "cedddcd8d1cdc91e",
+      "title": "backend.ai-accelerator-tpu 26.4.22",
+      "link": "https://pypi.org/project/backend-ai-accelerator-tpu/26.4.22/",
+      "published": "Tue, 15 Dec 2026 12:01:13 GMT",
+      "collected_at": "2026-12-15T15:12:38.159633+00:00"
     },
     {
-      "id": "4f282322bb278137",
-      "title": "omnidoc-pro 0.3.11",
-      "link": "https://pypi.org/project/omnidoc-pro/0.3.11/",
-      "published": "Mon, 14 Dec 2026 09:09:17 GMT",
-      "collected_at": "2026-12-14T09:18:22.089433+00:00"
+      "id": "65234ba4bbccea87",
+      "title": "backend.ai-account-manager 26.4.22",
+      "link": "https://pypi.org/project/backend-ai-account-manager/26.4.22/",
+      "published": "Tue, 15 Dec 2026 12:01:14 GMT",
+      "collected_at": "2026-12-15T15:12:38.159630+00:00"
     }
   ]
 }
