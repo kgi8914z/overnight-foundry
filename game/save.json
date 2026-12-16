@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-15T15:12:39.337454+00:00",
+  "updated_at": "2026-12-16T09:24:10.222290+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 17,
   "title": "사용량의 대마법사",
-  "xp": 21138,
-  "xp_into_level": 738,
+  "xp": 21358,
+  "xp_into_level": 958,
   "xp_for_level": 2550,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 19158,
+    "dataset_records": 19358,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1800
+    "nights": 1820
   },
   "row_gain": 100,
-  "nights": 90,
+  "nights": 91,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 9579,
+      "stack": 9679,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "3b577eb1d7f9cb4b",
-      "title": "backend.ai-accelerator-cuda-open 26.4.22",
-      "link": "https://pypi.org/project/backend-ai-accelerator-cuda-open/26.4.22/",
-      "published": "Tue, 15 Dec 2026 12:01:04 GMT",
-      "collected_at": "2026-12-15T15:12:38.159662+00:00"
+      "id": "246999e2afe68f69",
+      "title": "peersync 0.3.0",
+      "link": "https://pypi.org/project/peersync/0.3.0/",
+      "published": "Wed, 16 Dec 2026 09:13:08 GMT",
+      "collected_at": "2026-12-16T09:24:06.735258+00:00"
     },
     {
-      "id": "f743454cd6e61cf5",
-      "title": "backend.ai-accelerator-furiosa 26.4.22",
-      "link": "https://pypi.org/project/backend-ai-accelerator-furiosa/26.4.22/",
-      "published": "Tue, 15 Dec 2026 12:01:05 GMT",
-      "collected_at": "2026-12-15T15:12:38.159659+00:00"
+      "id": "773ce7c7909083b0",
+      "title": "libreflow.extensions.lpc.utilities 1.7.3",
+      "link": "https://pypi.org/project/libreflow-extensions-lpc-utilities/1.7.3/",
+      "published": "Wed, 16 Dec 2026 09:13:16 GMT",
+      "collected_at": "2026-12-16T09:24:06.735256+00:00"
     },
     {
-      "id": "632621e94edd0128",
-      "title": "backend.ai-accelerator-graphcore-ipu 26.4.22",
-      "link": "https://pypi.org/project/backend-ai-accelerator-graphcore-ipu/26.4.22/",
-      "published": "Tue, 15 Dec 2026 12:01:06 GMT",
-      "collected_at": "2026-12-15T15:12:38.159656+00:00"
+      "id": "f8a5a248a9350578",
+      "title": "pymisha 0.32.3",
+      "link": "https://pypi.org/project/pymisha/0.32.3/",
+      "published": "Wed, 16 Dec 2026 09:13:18 GMT",
+      "collected_at": "2026-12-16T09:24:06.735254+00:00"
     },
     {
-      "id": "6e88e8e45f48a058",
-      "title": "backend.ai-accelerator-habana 26.4.22",
-      "link": "https://pypi.org/project/backend-ai-accelerator-habana/26.4.22/",
-      "published": "Tue, 15 Dec 2026 12:01:07 GMT",
-      "collected_at": "2026-12-15T15:12:38.159653+00:00"
+      "id": "a0e2269596d64080",
+      "title": "benchmark-runner 1.0.1080",
+      "link": "https://pypi.org/project/benchmark-runner/1.0.1080/",
+      "published": "Wed, 16 Dec 2026 09:13:29 GMT",
+      "collected_at": "2026-12-16T09:24:06.735252+00:00"
     },
     {
-      "id": "4c6aae9e2be10ea3",
-      "title": "backend.ai-accelerator-hyperaccel-lpu 26.4.22",
-      "link": "https://pypi.org/project/backend-ai-accelerator-hyperaccel-lpu/26.4.22/",
-      "published": "Tue, 15 Dec 2026 12:01:08 GMT",
-      "collected_at": "2026-12-15T15:12:38.159650+00:00"
+      "id": "950c2e92076afe2c",
+      "title": "alpielocal 10.16.2",
+      "link": "https://pypi.org/project/alpielocal/10.16.2/",
+      "published": "Wed, 16 Dec 2026 09:13:37 GMT",
+      "collected_at": "2026-12-16T09:24:06.735250+00:00"
     },
     {
-      "id": "183aebe626bf040f",
-      "title": "imandra-uni 0.1.0",
-      "link": "https://pypi.org/project/imandra-uni/0.1.0/",
-      "published": "Tue, 15 Dec 2026 12:01:08 GMT",
-      "collected_at": "2026-12-15T15:12:38.159647+00:00"
+      "id": "b9032c1d6abc3db5",
+      "title": "granarydb 0.1.17",
+      "link": "https://pypi.org/project/granarydb/0.1.17/",
+      "published": "Wed, 16 Dec 2026 09:13:39 GMT",
+      "collected_at": "2026-12-16T09:24:06.735248+00:00"
     },
     {
-      "id": "96bfc00aa60db699",
-      "title": "backend.ai-accelerator-mock 26.4.22",
-      "link": "https://pypi.org/project/backend-ai-accelerator-mock/26.4.22/",
-      "published": "Tue, 15 Dec 2026 12:01:09 GMT",
-      "collected_at": "2026-12-15T15:12:38.159644+00:00"
+      "id": "d1ebbbc4db59f472",
+      "title": "django-service-specs 0.45.0",
+      "link": "https://pypi.org/project/django-service-specs/0.45.0/",
+      "published": "Wed, 16 Dec 2026 09:13:42 GMT",
+      "collected_at": "2026-12-16T09:24:06.735246+00:00"
     },
     {
-      "id": "038c2f56d378a014",
-      "title": "backend.ai-accelerator-rebellions 26.4.22",
-      "link": "https://pypi.org/project/backend-ai-accelerator-rebellions/26.4.22/",
-      "published": "Tue, 15 Dec 2026 12:01:10 GMT",
-      "collected_at": "2026-12-15T15:12:38.159642+00:00"
+      "id": "351ce99b28d19730",
+      "title": "axon-quant 0.30.0",
+      "link": "https://pypi.org/project/axon-quant/0.30.0/",
+      "published": "Wed, 16 Dec 2026 09:13:43 GMT",
+      "collected_at": "2026-12-16T09:24:06.735244+00:00"
     },
     {
-      "id": "a029f28786a49ba4",
-      "title": "backend.ai-accelerator-rocm 26.4.22",
-      "link": "https://pypi.org/project/backend-ai-accelerator-rocm/26.4.22/",
-      "published": "Tue, 15 Dec 2026 12:01:11 GMT",
-      "collected_at": "2026-12-15T15:12:38.159639+00:00"
+      "id": "350e6947c86a58db",
+      "title": "livingproof-evaluator-scenario 2.1.4",
+      "link": "https://pypi.org/project/livingproof-evaluator-scenario/2.1.4/",
+      "published": "Wed, 16 Dec 2026 09:13:46 GMT",
+      "collected_at": "2026-12-16T09:24:06.735242+00:00"
     },
     {
-      "id": "9c17f9fc2e1880fb",
-      "title": "backend.ai-accelerator-tenstorrent 26.4.22",
-      "link": "https://pypi.org/project/backend-ai-accelerator-tenstorrent/26.4.22/",
-      "published": "Tue, 15 Dec 2026 12:01:12 GMT",
-      "collected_at": "2026-12-15T15:12:38.159636+00:00"
+      "id": "cf36a45d092f3a80",
+      "title": "sbml4humans 0.20.0",
+      "link": "https://pypi.org/project/sbml4humans/0.20.0/",
+      "published": "Wed, 16 Dec 2026 09:13:54 GMT",
+      "collected_at": "2026-12-16T09:24:06.735240+00:00"
     },
     {
-      "id": "cedddcd8d1cdc91e",
-      "title": "backend.ai-accelerator-tpu 26.4.22",
-      "link": "https://pypi.org/project/backend-ai-accelerator-tpu/26.4.22/",
-      "published": "Tue, 15 Dec 2026 12:01:13 GMT",
-      "collected_at": "2026-12-15T15:12:38.159633+00:00"
+      "id": "21a5184a40cdbc91",
+      "title": "pwtop 1.0.7",
+      "link": "https://pypi.org/project/pwtop/1.0.7/",
+      "published": "Wed, 16 Dec 2026 09:14:08 GMT",
+      "collected_at": "2026-12-16T09:24:06.735238+00:00"
     },
     {
-      "id": "65234ba4bbccea87",
-      "title": "backend.ai-account-manager 26.4.22",
-      "link": "https://pypi.org/project/backend-ai-account-manager/26.4.22/",
-      "published": "Tue, 15 Dec 2026 12:01:14 GMT",
-      "collected_at": "2026-12-15T15:12:38.159630+00:00"
+      "id": "2bdf19e28281254a",
+      "title": "labgrid 26.0.2",
+      "link": "https://pypi.org/project/labgrid/26.0.2/",
+      "published": "Wed, 16 Dec 2026 09:14:10 GMT",
+      "collected_at": "2026-12-16T09:24:06.735236+00:00"
     }
   ]
 }
