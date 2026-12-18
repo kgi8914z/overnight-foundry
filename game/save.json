@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-17T01:40:50.616168+00:00",
+  "updated_at": "2026-12-18T00:06:50.902498+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 17,
   "title": "사용량의 대마법사",
-  "xp": 21578,
-  "xp_into_level": 1178,
+  "xp": 21798,
+  "xp_into_level": 1398,
   "xp_for_level": 2550,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 19558,
+    "dataset_records": 19758,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1840
+    "nights": 1860
   },
   "row_gain": 100,
-  "nights": 92,
+  "nights": 93,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 9779,
+      "stack": 9879,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "471de08dfd09422f",
-      "title": "nui-python-shared-utils 4.1.0",
-      "link": "https://pypi.org/project/nui-python-shared-utils/4.1.0/",
-      "published": "Thu, 17 Dec 2026 01:12:02 GMT",
-      "collected_at": "2026-12-17T01:40:49.598462+00:00"
+      "id": "2a6cbeb5c484756d",
+      "title": "anpr2mqtt 1.4.5",
+      "link": "https://pypi.org/project/anpr2mqtt/1.4.5/",
+      "published": "Fri, 18 Dec 2026 00:00:31 GMT",
+      "collected_at": "2026-12-18T00:06:48.093267+00:00"
     },
     {
-      "id": "aa5eba18a4b21d96",
-      "title": "agentenv-framework-protocol 0.1.721",
-      "link": "https://pypi.org/project/agentenv-framework-protocol/0.1.721/",
-      "published": "Thu, 17 Dec 2026 01:12:17 GMT",
-      "collected_at": "2026-12-17T01:40:49.598458+00:00"
+      "id": "460470d2fe96e333",
+      "title": "shadow4-advanced 0.0.33",
+      "link": "https://pypi.org/project/shadow4-advanced/0.0.33/",
+      "published": "Fri, 18 Dec 2026 00:00:40 GMT",
+      "collected_at": "2026-12-18T00:06:48.093264+00:00"
     },
     {
-      "id": "c70dece1e16afc13",
-      "title": "lictor 0.38.1",
-      "link": "https://pypi.org/project/lictor/0.38.1/",
-      "published": "Thu, 17 Dec 2026 01:12:32 GMT",
-      "collected_at": "2026-12-17T01:40:49.598453+00:00"
+      "id": "fd9e1e4338f5eecb",
+      "title": "axor-backend 0.7.100",
+      "link": "https://pypi.org/project/axor-backend/0.7.100/",
+      "published": "Fri, 18 Dec 2026 00:00:44 GMT",
+      "collected_at": "2026-12-18T00:06:48.093261+00:00"
     },
     {
-      "id": "c1b97d3ab3858301",
-      "title": "kizano 1.2.0",
-      "link": "https://pypi.org/project/kizano/1.2.0/",
-      "published": "Thu, 17 Dec 2026 01:12:42 GMT",
-      "collected_at": "2026-12-17T01:40:49.598449+00:00"
+      "id": "4e9f222724036730",
+      "title": "slf-guardian-mcp 2.2.4",
+      "link": "https://pypi.org/project/slf-guardian-mcp/2.2.4/",
+      "published": "Fri, 18 Dec 2026 00:00:45 GMT",
+      "collected_at": "2026-12-18T00:06:48.093258+00:00"
     },
     {
-      "id": "7c7e3dfc50788d34",
-      "title": "postext 1.139.4",
-      "link": "https://pypi.org/project/postext/1.139.4/",
-      "published": "Thu, 17 Dec 2026 01:12:46 GMT",
-      "collected_at": "2026-12-17T01:40:49.598445+00:00"
+      "id": "819e71c9d8a88245",
+      "title": "langchain-slfguardian 0.1.1",
+      "link": "https://pypi.org/project/langchain-slfguardian/0.1.1/",
+      "published": "Fri, 18 Dec 2026 00:00:48 GMT",
+      "collected_at": "2026-12-18T00:06:48.093255+00:00"
     },
     {
-      "id": "e5a1c763ecc3f63e",
-      "title": "interpolant 0.2.4",
-      "link": "https://pypi.org/project/interpolant/0.2.4/",
-      "published": "Thu, 17 Dec 2026 01:12:51 GMT",
-      "collected_at": "2026-12-17T01:40:49.598440+00:00"
+      "id": "f2368251ee673846",
+      "title": "axor-proxy 0.7.100",
+      "link": "https://pypi.org/project/axor-proxy/0.7.100/",
+      "published": "Fri, 18 Dec 2026 00:00:50 GMT",
+      "collected_at": "2026-12-18T00:06:48.093252+00:00"
     },
     {
-      "id": "5afc381c46133d07",
-      "title": "calibrequarry 4.6.0",
-      "link": "https://pypi.org/project/calibrequarry/4.6.0/",
-      "published": "Thu, 17 Dec 2026 01:13:15 GMT",
-      "collected_at": "2026-12-17T01:40:49.598436+00:00"
+      "id": "59632e5e99c70476",
+      "title": "mirrordash 0.22.0rc3",
+      "link": "https://pypi.org/project/mirrordash/0.22.0rc3/",
+      "published": "Fri, 18 Dec 2026 00:01:17 GMT",
+      "collected_at": "2026-12-18T00:06:48.093249+00:00"
     },
     {
-      "id": "4b88c8d4f2426200",
-      "title": "rustylab 0.4.1",
-      "link": "https://pypi.org/project/rustylab/0.4.1/",
-      "published": "Thu, 17 Dec 2026 01:13:21 GMT",
-      "collected_at": "2026-12-17T01:40:49.598431+00:00"
+      "id": "f068a442a1cbdb58",
+      "title": "hair-platform 0.6.1",
+      "link": "https://pypi.org/project/hair-platform/0.6.1/",
+      "published": "Fri, 18 Dec 2026 00:01:28 GMT",
+      "collected_at": "2026-12-18T00:06:48.093246+00:00"
     },
     {
-      "id": "d3fb91efd77c3af4",
-      "title": "actionpack 1.8.0rc1",
-      "link": "https://pypi.org/project/actionpack/1.8.0rc1/",
-      "published": "Thu, 17 Dec 2026 01:13:24 GMT",
-      "collected_at": "2026-12-17T01:40:49.598426+00:00"
+      "id": "6fae6d4efdb09857",
+      "title": "exmergo-dex-core 1.20.0",
+      "link": "https://pypi.org/project/exmergo-dex-core/1.20.0/",
+      "published": "Fri, 18 Dec 2026 00:01:33 GMT",
+      "collected_at": "2026-12-18T00:06:48.093244+00:00"
     },
     {
-      "id": "1377dc8b6f21b8c5",
-      "title": "pygig-harness 0.2.0",
-      "link": "https://pypi.org/project/pygig-harness/0.2.0/",
-      "published": "Thu, 17 Dec 2026 01:13:33 GMT",
-      "collected_at": "2026-12-17T01:40:49.598422+00:00"
+      "id": "d8925d43f9cefbf2",
+      "title": "OASYS2-SHADOW4-Advanced 0.0.35",
+      "link": "https://pypi.org/project/oasys2-shadow4-advanced/0.0.35/",
+      "published": "Fri, 18 Dec 2026 00:01:43 GMT",
+      "collected_at": "2026-12-18T00:06:48.093241+00:00"
     },
     {
-      "id": "8b5353106e72a754",
-      "title": "Geode-Implicit 5.9.0",
-      "link": "https://pypi.org/project/geode-implicit/5.9.0/",
-      "published": "Thu, 17 Dec 2026 01:13:34 GMT",
-      "collected_at": "2026-12-17T01:40:49.598417+00:00"
+      "id": "0df6288c4e2b4792",
+      "title": "bigfix-actionscript-runner 0.3.0",
+      "link": "https://pypi.org/project/bigfix-actionscript-runner/0.3.0/",
+      "published": "Fri, 18 Dec 2026 00:02:07 GMT",
+      "collected_at": "2026-12-18T00:06:48.093238+00:00"
     },
     {
-      "id": "e7d8e37a04bf5c00",
-      "title": "mindroom 2026.12.529",
-      "link": "https://pypi.org/project/mindroom/2026.12.529/",
-      "published": "Thu, 17 Dec 2026 01:13:40 GMT",
-      "collected_at": "2026-12-17T01:40:49.598413+00:00"
+      "id": "128feae9e9fe3d5b",
+      "title": "captchakraken 5.4.0b76",
+      "link": "https://pypi.org/project/captchakraken/5.4.0b76/",
+      "published": "Fri, 18 Dec 2026 00:02:22 GMT",
+      "collected_at": "2026-12-18T00:06:48.093235+00:00"
     }
   ]
 }
