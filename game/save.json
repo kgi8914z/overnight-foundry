@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-19T00:02:48.313761+00:00",
+  "updated_at": "2026-12-19T23:41:10.219632+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 17,
   "title": "사용량의 대마법사",
-  "xp": 22018,
-  "xp_into_level": 1618,
+  "xp": 22218,
+  "xp_into_level": 1818,
   "xp_for_level": 2550,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 19958,
+    "dataset_records": 20158,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 9979,
+      "stack": 10079,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "8bbae9c888496d7b",
-      "title": "filelock 4.7.0",
-      "link": "https://pypi.org/project/filelock/4.7.0/",
-      "published": "Fri, 18 Dec 2026 23:46:03 GMT",
-      "collected_at": "2026-12-19T00:02:47.310279+00:00"
+      "id": "cb2735a78c0bc14f",
+      "title": "livekit-plugins-slng 2.0.0b3",
+      "link": "https://pypi.org/project/livekit-plugins-slng/2.0.0b3/",
+      "published": "Sat, 19 Dec 2026 23:27:03 GMT",
+      "collected_at": "2026-12-19T23:41:09.178840+00:00"
     },
     {
-      "id": "796cc54af2e897ba",
-      "title": "tox 4.71.0",
-      "link": "https://pypi.org/project/tox/4.71.0/",
-      "published": "Fri, 18 Dec 2026 23:46:13 GMT",
-      "collected_at": "2026-12-19T00:02:47.310277+00:00"
+      "id": "9ba74a750bb6ccb0",
+      "title": "livekit-plugins-soniox 2.0.0b3",
+      "link": "https://pypi.org/project/livekit-plugins-soniox/2.0.0b3/",
+      "published": "Sat, 19 Dec 2026 23:27:04 GMT",
+      "collected_at": "2026-12-19T23:41:09.178838+00:00"
     },
     {
-      "id": "bfe50fd8b9f1dfc3",
-      "title": "loopty 0.13.0",
-      "link": "https://pypi.org/project/loopty/0.13.0/",
-      "published": "Fri, 18 Dec 2026 23:46:29 GMT",
-      "collected_at": "2026-12-19T00:02:47.310276+00:00"
+      "id": "e503093d20ae72e3",
+      "title": "livekit-plugins-spatius 2.0.0b3",
+      "link": "https://pypi.org/project/livekit-plugins-spatius/2.0.0b3/",
+      "published": "Sat, 19 Dec 2026 23:27:05 GMT",
+      "collected_at": "2026-12-19T23:41:09.178836+00:00"
     },
     {
-      "id": "c24a464911aa69ed",
-      "title": "amthego 0.2.14",
-      "link": "https://pypi.org/project/amthego/0.2.14/",
-      "published": "Fri, 18 Dec 2026 23:46:44 GMT",
-      "collected_at": "2026-12-19T00:02:47.310274+00:00"
+      "id": "257cb840350a030b",
+      "title": "livekit-plugins-speechify 2.0.0b3",
+      "link": "https://pypi.org/project/livekit-plugins-speechify/2.0.0b3/",
+      "published": "Sat, 19 Dec 2026 23:27:06 GMT",
+      "collected_at": "2026-12-19T23:41:09.178833+00:00"
     },
     {
-      "id": "57aeefede5700f49",
-      "title": "ticksim 0.5.7.dev0",
-      "link": "https://pypi.org/project/ticksim/0.5.7.dev0/",
-      "published": "Fri, 18 Dec 2026 23:46:52 GMT",
-      "collected_at": "2026-12-19T00:02:47.310272+00:00"
+      "id": "e41223762a9abdcb",
+      "title": "livekit-plugins-spitch 2.0.0b3",
+      "link": "https://pypi.org/project/livekit-plugins-spitch/2.0.0b3/",
+      "published": "Sat, 19 Dec 2026 23:27:08 GMT",
+      "collected_at": "2026-12-19T23:41:09.178831+00:00"
     },
     {
-      "id": "5c9225d1c11dfc23",
-      "title": "heracomm-invoice-analyzer 0.8.1",
-      "link": "https://pypi.org/project/heracomm-invoice-analyzer/0.8.1/",
-      "published": "Fri, 18 Dec 2026 23:46:59 GMT",
-      "collected_at": "2026-12-19T00:02:47.310270+00:00"
+      "id": "ec8ae3ba17494d11",
+      "title": "livekit-plugins-speechmatics 2.0.0b3",
+      "link": "https://pypi.org/project/livekit-plugins-speechmatics/2.0.0b3/",
+      "published": "Sat, 19 Dec 2026 23:27:08 GMT",
+      "collected_at": "2026-12-19T23:41:09.178829+00:00"
     },
     {
-      "id": "3dbf85cf1b2a2a56",
-      "title": "dofit 0.1.19",
-      "link": "https://pypi.org/project/dofit/0.1.19/",
-      "published": "Fri, 18 Dec 2026 23:47:09 GMT",
-      "collected_at": "2026-12-19T00:02:47.310269+00:00"
+      "id": "958f3cdbe0a0c947",
+      "title": "livekit-plugins-synthesia 2.0.0b3",
+      "link": "https://pypi.org/project/livekit-plugins-synthesia/2.0.0b3/",
+      "published": "Sat, 19 Dec 2026 23:27:11 GMT",
+      "collected_at": "2026-12-19T23:41:09.178827+00:00"
     },
     {
-      "id": "9ffe16e7bc8ba0e4",
-      "title": "portfolio-xray 0.1.1",
-      "link": "https://pypi.org/project/portfolio-xray/0.1.1/",
-      "published": "Fri, 18 Dec 2026 23:47:28 GMT",
-      "collected_at": "2026-12-19T00:02:47.310267+00:00"
+      "id": "76abcbef971b27b3",
+      "title": "livekit-plugins-tavus 2.0.0b3",
+      "link": "https://pypi.org/project/livekit-plugins-tavus/2.0.0b3/",
+      "published": "Sat, 19 Dec 2026 23:27:11 GMT",
+      "collected_at": "2026-12-19T23:41:09.178824+00:00"
     },
     {
-      "id": "a812fa81b905a5d7",
-      "title": "pyehm 2.3",
-      "link": "https://pypi.org/project/pyehm/2.3/",
-      "published": "Fri, 18 Dec 2026 23:47:37 GMT",
-      "collected_at": "2026-12-19T00:02:47.310265+00:00"
+      "id": "b4194d4d126c670b",
+      "title": "livekit-plugins-telnyx 2.0.0b3",
+      "link": "https://pypi.org/project/livekit-plugins-telnyx/2.0.0b3/",
+      "published": "Sat, 19 Dec 2026 23:27:14 GMT",
+      "collected_at": "2026-12-19T23:41:09.178822+00:00"
     },
     {
-      "id": "7e24885f65f6c14a",
-      "title": "transmute-pdf2docx 0.6.0",
-      "link": "https://pypi.org/project/transmute-pdf2docx/0.6.0/",
-      "published": "Fri, 18 Dec 2026 23:47:48 GMT",
-      "collected_at": "2026-12-19T00:02:47.310264+00:00"
+      "id": "5cd8d5e9203335cd",
+      "title": "livekit-plugins-trugen 2.0.0b3",
+      "link": "https://pypi.org/project/livekit-plugins-trugen/2.0.0b3/",
+      "published": "Sat, 19 Dec 2026 23:27:26 GMT",
+      "collected_at": "2026-12-19T23:41:09.178820+00:00"
     },
     {
-      "id": "f33f29a66b710066",
-      "title": "abx-dl 1.14.65",
-      "link": "https://pypi.org/project/abx-dl/1.14.65/",
-      "published": "Fri, 18 Dec 2026 23:47:49 GMT",
-      "collected_at": "2026-12-19T00:02:47.310262+00:00"
+      "id": "67aefb7136c89d72",
+      "title": "livekit-plugins-ultravox 2.0.0b3",
+      "link": "https://pypi.org/project/livekit-plugins-ultravox/2.0.0b3/",
+      "published": "Sat, 19 Dec 2026 23:27:28 GMT",
+      "collected_at": "2026-12-19T23:41:09.178817+00:00"
     },
     {
-      "id": "19bd9d1087f3d429",
-      "title": "axor-backend 0.7.104",
-      "link": "https://pypi.org/project/axor-backend/0.7.104/",
-      "published": "Fri, 18 Dec 2026 23:48:28 GMT",
-      "collected_at": "2026-12-19T00:02:47.310260+00:00"
+      "id": "f77d8efdd07b25f3",
+      "title": "livekit-plugins-upliftai 2.0.0b3",
+      "link": "https://pypi.org/project/livekit-plugins-upliftai/2.0.0b3/",
+      "published": "Sat, 19 Dec 2026 23:27:30 GMT",
+      "collected_at": "2026-12-19T23:41:09.178815+00:00"
     }
   ]
 }
