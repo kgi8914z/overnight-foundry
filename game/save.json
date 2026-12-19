@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-18T00:06:50.902498+00:00",
+  "updated_at": "2026-12-19T00:02:48.313761+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 17,
   "title": "사용량의 대마법사",
-  "xp": 21798,
-  "xp_into_level": 1398,
+  "xp": 22018,
+  "xp_into_level": 1618,
   "xp_for_level": 2550,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 19758,
+    "dataset_records": 19958,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1860
+    "nights": 1880
   },
   "row_gain": 100,
-  "nights": 93,
+  "nights": 94,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 9879,
+      "stack": 9979,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "2a6cbeb5c484756d",
-      "title": "anpr2mqtt 1.4.5",
-      "link": "https://pypi.org/project/anpr2mqtt/1.4.5/",
-      "published": "Fri, 18 Dec 2026 00:00:31 GMT",
-      "collected_at": "2026-12-18T00:06:48.093267+00:00"
+      "id": "8bbae9c888496d7b",
+      "title": "filelock 4.7.0",
+      "link": "https://pypi.org/project/filelock/4.7.0/",
+      "published": "Fri, 18 Dec 2026 23:46:03 GMT",
+      "collected_at": "2026-12-19T00:02:47.310279+00:00"
     },
     {
-      "id": "460470d2fe96e333",
-      "title": "shadow4-advanced 0.0.33",
-      "link": "https://pypi.org/project/shadow4-advanced/0.0.33/",
-      "published": "Fri, 18 Dec 2026 00:00:40 GMT",
-      "collected_at": "2026-12-18T00:06:48.093264+00:00"
+      "id": "796cc54af2e897ba",
+      "title": "tox 4.71.0",
+      "link": "https://pypi.org/project/tox/4.71.0/",
+      "published": "Fri, 18 Dec 2026 23:46:13 GMT",
+      "collected_at": "2026-12-19T00:02:47.310277+00:00"
     },
     {
-      "id": "fd9e1e4338f5eecb",
-      "title": "axor-backend 0.7.100",
-      "link": "https://pypi.org/project/axor-backend/0.7.100/",
-      "published": "Fri, 18 Dec 2026 00:00:44 GMT",
-      "collected_at": "2026-12-18T00:06:48.093261+00:00"
+      "id": "bfe50fd8b9f1dfc3",
+      "title": "loopty 0.13.0",
+      "link": "https://pypi.org/project/loopty/0.13.0/",
+      "published": "Fri, 18 Dec 2026 23:46:29 GMT",
+      "collected_at": "2026-12-19T00:02:47.310276+00:00"
     },
     {
-      "id": "4e9f222724036730",
-      "title": "slf-guardian-mcp 2.2.4",
-      "link": "https://pypi.org/project/slf-guardian-mcp/2.2.4/",
-      "published": "Fri, 18 Dec 2026 00:00:45 GMT",
-      "collected_at": "2026-12-18T00:06:48.093258+00:00"
+      "id": "c24a464911aa69ed",
+      "title": "amthego 0.2.14",
+      "link": "https://pypi.org/project/amthego/0.2.14/",
+      "published": "Fri, 18 Dec 2026 23:46:44 GMT",
+      "collected_at": "2026-12-19T00:02:47.310274+00:00"
     },
     {
-      "id": "819e71c9d8a88245",
-      "title": "langchain-slfguardian 0.1.1",
-      "link": "https://pypi.org/project/langchain-slfguardian/0.1.1/",
-      "published": "Fri, 18 Dec 2026 00:00:48 GMT",
-      "collected_at": "2026-12-18T00:06:48.093255+00:00"
+      "id": "57aeefede5700f49",
+      "title": "ticksim 0.5.7.dev0",
+      "link": "https://pypi.org/project/ticksim/0.5.7.dev0/",
+      "published": "Fri, 18 Dec 2026 23:46:52 GMT",
+      "collected_at": "2026-12-19T00:02:47.310272+00:00"
     },
     {
-      "id": "f2368251ee673846",
-      "title": "axor-proxy 0.7.100",
-      "link": "https://pypi.org/project/axor-proxy/0.7.100/",
-      "published": "Fri, 18 Dec 2026 00:00:50 GMT",
-      "collected_at": "2026-12-18T00:06:48.093252+00:00"
+      "id": "5c9225d1c11dfc23",
+      "title": "heracomm-invoice-analyzer 0.8.1",
+      "link": "https://pypi.org/project/heracomm-invoice-analyzer/0.8.1/",
+      "published": "Fri, 18 Dec 2026 23:46:59 GMT",
+      "collected_at": "2026-12-19T00:02:47.310270+00:00"
     },
     {
-      "id": "59632e5e99c70476",
-      "title": "mirrordash 0.22.0rc3",
-      "link": "https://pypi.org/project/mirrordash/0.22.0rc3/",
-      "published": "Fri, 18 Dec 2026 00:01:17 GMT",
-      "collected_at": "2026-12-18T00:06:48.093249+00:00"
+      "id": "3dbf85cf1b2a2a56",
+      "title": "dofit 0.1.19",
+      "link": "https://pypi.org/project/dofit/0.1.19/",
+      "published": "Fri, 18 Dec 2026 23:47:09 GMT",
+      "collected_at": "2026-12-19T00:02:47.310269+00:00"
     },
     {
-      "id": "f068a442a1cbdb58",
-      "title": "hair-platform 0.6.1",
-      "link": "https://pypi.org/project/hair-platform/0.6.1/",
-      "published": "Fri, 18 Dec 2026 00:01:28 GMT",
-      "collected_at": "2026-12-18T00:06:48.093246+00:00"
+      "id": "9ffe16e7bc8ba0e4",
+      "title": "portfolio-xray 0.1.1",
+      "link": "https://pypi.org/project/portfolio-xray/0.1.1/",
+      "published": "Fri, 18 Dec 2026 23:47:28 GMT",
+      "collected_at": "2026-12-19T00:02:47.310267+00:00"
     },
     {
-      "id": "6fae6d4efdb09857",
-      "title": "exmergo-dex-core 1.20.0",
-      "link": "https://pypi.org/project/exmergo-dex-core/1.20.0/",
-      "published": "Fri, 18 Dec 2026 00:01:33 GMT",
-      "collected_at": "2026-12-18T00:06:48.093244+00:00"
+      "id": "a812fa81b905a5d7",
+      "title": "pyehm 2.3",
+      "link": "https://pypi.org/project/pyehm/2.3/",
+      "published": "Fri, 18 Dec 2026 23:47:37 GMT",
+      "collected_at": "2026-12-19T00:02:47.310265+00:00"
     },
     {
-      "id": "d8925d43f9cefbf2",
-      "title": "OASYS2-SHADOW4-Advanced 0.0.35",
-      "link": "https://pypi.org/project/oasys2-shadow4-advanced/0.0.35/",
-      "published": "Fri, 18 Dec 2026 00:01:43 GMT",
-      "collected_at": "2026-12-18T00:06:48.093241+00:00"
+      "id": "7e24885f65f6c14a",
+      "title": "transmute-pdf2docx 0.6.0",
+      "link": "https://pypi.org/project/transmute-pdf2docx/0.6.0/",
+      "published": "Fri, 18 Dec 2026 23:47:48 GMT",
+      "collected_at": "2026-12-19T00:02:47.310264+00:00"
     },
     {
-      "id": "0df6288c4e2b4792",
-      "title": "bigfix-actionscript-runner 0.3.0",
-      "link": "https://pypi.org/project/bigfix-actionscript-runner/0.3.0/",
-      "published": "Fri, 18 Dec 2026 00:02:07 GMT",
-      "collected_at": "2026-12-18T00:06:48.093238+00:00"
+      "id": "f33f29a66b710066",
+      "title": "abx-dl 1.14.65",
+      "link": "https://pypi.org/project/abx-dl/1.14.65/",
+      "published": "Fri, 18 Dec 2026 23:47:49 GMT",
+      "collected_at": "2026-12-19T00:02:47.310262+00:00"
     },
     {
-      "id": "128feae9e9fe3d5b",
-      "title": "captchakraken 5.4.0b76",
-      "link": "https://pypi.org/project/captchakraken/5.4.0b76/",
-      "published": "Fri, 18 Dec 2026 00:02:22 GMT",
-      "collected_at": "2026-12-18T00:06:48.093235+00:00"
+      "id": "19bd9d1087f3d429",
+      "title": "axor-backend 0.7.104",
+      "link": "https://pypi.org/project/axor-backend/0.7.104/",
+      "published": "Fri, 18 Dec 2026 23:48:28 GMT",
+      "collected_at": "2026-12-19T00:02:47.310260+00:00"
     }
   ]
 }
