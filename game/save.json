@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-19T23:41:10.219632+00:00",
+  "updated_at": "2026-12-21T00:05:09.708708+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 17,
   "title": "사용량의 대마법사",
-  "xp": 22218,
-  "xp_into_level": 1818,
+  "xp": 22438,
+  "xp_into_level": 2038,
   "xp_for_level": 2550,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 20158,
+    "dataset_records": 20358,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1880
+    "nights": 1900
   },
   "row_gain": 100,
-  "nights": 94,
+  "nights": 95,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 10079,
+      "stack": 10179,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "cb2735a78c0bc14f",
-      "title": "livekit-plugins-slng 2.0.0b3",
-      "link": "https://pypi.org/project/livekit-plugins-slng/2.0.0b3/",
-      "published": "Sat, 19 Dec 2026 23:27:03 GMT",
-      "collected_at": "2026-12-19T23:41:09.178840+00:00"
+      "id": "3de6dd75f717781a",
+      "title": "flet-office 0.3.0a3",
+      "link": "https://pypi.org/project/flet-office/0.3.0a3/",
+      "published": "Sun, 20 Dec 2026 23:46:39 GMT",
+      "collected_at": "2026-12-21T00:05:08.717019+00:00"
     },
     {
-      "id": "9ba74a750bb6ccb0",
-      "title": "livekit-plugins-soniox 2.0.0b3",
-      "link": "https://pypi.org/project/livekit-plugins-soniox/2.0.0b3/",
-      "published": "Sat, 19 Dec 2026 23:27:04 GMT",
-      "collected_at": "2026-12-19T23:41:09.178838+00:00"
+      "id": "c420fcc6385f2924",
+      "title": "nauro 1.23.5",
+      "link": "https://pypi.org/project/nauro/1.23.5/",
+      "published": "Sun, 20 Dec 2026 23:46:43 GMT",
+      "collected_at": "2026-12-21T00:05:08.717017+00:00"
     },
     {
-      "id": "e503093d20ae72e3",
-      "title": "livekit-plugins-spatius 2.0.0b3",
-      "link": "https://pypi.org/project/livekit-plugins-spatius/2.0.0b3/",
-      "published": "Sat, 19 Dec 2026 23:27:05 GMT",
-      "collected_at": "2026-12-19T23:41:09.178836+00:00"
+      "id": "2abbaea4237a95e7",
+      "title": "zinn-sdk 0.1.3659",
+      "link": "https://pypi.org/project/zinn-sdk/0.1.3659/",
+      "published": "Sun, 20 Dec 2026 23:46:47 GMT",
+      "collected_at": "2026-12-21T00:05:08.717015+00:00"
     },
     {
-      "id": "257cb840350a030b",
-      "title": "livekit-plugins-speechify 2.0.0b3",
-      "link": "https://pypi.org/project/livekit-plugins-speechify/2.0.0b3/",
-      "published": "Sat, 19 Dec 2026 23:27:06 GMT",
-      "collected_at": "2026-12-19T23:41:09.178833+00:00"
+      "id": "9fb1188dc7bf1e1d",
+      "title": "ticorates-mcp 1.2.0",
+      "link": "https://pypi.org/project/ticorates-mcp/1.2.0/",
+      "published": "Sun, 20 Dec 2026 23:46:51 GMT",
+      "collected_at": "2026-12-21T00:05:08.717014+00:00"
     },
     {
-      "id": "e41223762a9abdcb",
-      "title": "livekit-plugins-spitch 2.0.0b3",
-      "link": "https://pypi.org/project/livekit-plugins-spitch/2.0.0b3/",
-      "published": "Sat, 19 Dec 2026 23:27:08 GMT",
-      "collected_at": "2026-12-19T23:41:09.178831+00:00"
+      "id": "482e0341507c0dd2",
+      "title": "reflect-mcp 0.10.558",
+      "link": "https://pypi.org/project/reflect-mcp/0.10.558/",
+      "published": "Sun, 20 Dec 2026 23:47:02 GMT",
+      "collected_at": "2026-12-21T00:05:08.717012+00:00"
     },
     {
-      "id": "ec8ae3ba17494d11",
-      "title": "livekit-plugins-speechmatics 2.0.0b3",
-      "link": "https://pypi.org/project/livekit-plugins-speechmatics/2.0.0b3/",
-      "published": "Sat, 19 Dec 2026 23:27:08 GMT",
-      "collected_at": "2026-12-19T23:41:09.178829+00:00"
+      "id": "7e9bb5ad7356f72d",
+      "title": "ag-ui-langgraph 0.2.0",
+      "link": "https://pypi.org/project/ag-ui-langgraph/0.2.0/",
+      "published": "Sun, 20 Dec 2026 23:47:03 GMT",
+      "collected_at": "2026-12-21T00:05:08.717010+00:00"
     },
     {
-      "id": "958f3cdbe0a0c947",
-      "title": "livekit-plugins-synthesia 2.0.0b3",
-      "link": "https://pypi.org/project/livekit-plugins-synthesia/2.0.0b3/",
-      "published": "Sat, 19 Dec 2026 23:27:11 GMT",
-      "collected_at": "2026-12-19T23:41:09.178827+00:00"
+      "id": "d534b0d4ef7f7936",
+      "title": "gpkit-models 0.10.0",
+      "link": "https://pypi.org/project/gpkit-models/0.10.0/",
+      "published": "Sun, 20 Dec 2026 23:47:08 GMT",
+      "collected_at": "2026-12-21T00:05:08.717008+00:00"
     },
     {
-      "id": "76abcbef971b27b3",
-      "title": "livekit-plugins-tavus 2.0.0b3",
-      "link": "https://pypi.org/project/livekit-plugins-tavus/2.0.0b3/",
-      "published": "Sat, 19 Dec 2026 23:27:11 GMT",
-      "collected_at": "2026-12-19T23:41:09.178824+00:00"
+      "id": "434bb076c9d4b822",
+      "title": "physcanvas 0.6.1",
+      "link": "https://pypi.org/project/physcanvas/0.6.1/",
+      "published": "Sun, 20 Dec 2026 23:47:17 GMT",
+      "collected_at": "2026-12-21T00:05:08.717006+00:00"
     },
     {
-      "id": "b4194d4d126c670b",
-      "title": "livekit-plugins-telnyx 2.0.0b3",
-      "link": "https://pypi.org/project/livekit-plugins-telnyx/2.0.0b3/",
-      "published": "Sat, 19 Dec 2026 23:27:14 GMT",
-      "collected_at": "2026-12-19T23:41:09.178822+00:00"
+      "id": "39c39612412cf9ff",
+      "title": "pyovf 0.3.1",
+      "link": "https://pypi.org/project/pyovf/0.3.1/",
+      "published": "Sun, 20 Dec 2026 23:47:19 GMT",
+      "collected_at": "2026-12-21T00:05:08.717005+00:00"
     },
     {
-      "id": "5cd8d5e9203335cd",
-      "title": "livekit-plugins-trugen 2.0.0b3",
-      "link": "https://pypi.org/project/livekit-plugins-trugen/2.0.0b3/",
-      "published": "Sat, 19 Dec 2026 23:27:26 GMT",
-      "collected_at": "2026-12-19T23:41:09.178820+00:00"
+      "id": "f2ebc755a23d4016",
+      "title": "django-slow-bot-visitors 0.5.0",
+      "link": "https://pypi.org/project/django-slow-bot-visitors/0.5.0/",
+      "published": "Sun, 20 Dec 2026 23:47:35 GMT",
+      "collected_at": "2026-12-21T00:05:08.717003+00:00"
     },
     {
-      "id": "67aefb7136c89d72",
-      "title": "livekit-plugins-ultravox 2.0.0b3",
-      "link": "https://pypi.org/project/livekit-plugins-ultravox/2.0.0b3/",
-      "published": "Sat, 19 Dec 2026 23:27:28 GMT",
-      "collected_at": "2026-12-19T23:41:09.178817+00:00"
+      "id": "85f0db86cffde9de",
+      "title": "dejennings 0.7.0",
+      "link": "https://pypi.org/project/dejennings/0.7.0/",
+      "published": "Sun, 20 Dec 2026 23:47:58 GMT",
+      "collected_at": "2026-12-21T00:05:08.717001+00:00"
     },
     {
-      "id": "f77d8efdd07b25f3",
-      "title": "livekit-plugins-upliftai 2.0.0b3",
-      "link": "https://pypi.org/project/livekit-plugins-upliftai/2.0.0b3/",
-      "published": "Sat, 19 Dec 2026 23:27:30 GMT",
-      "collected_at": "2026-12-19T23:41:09.178815+00:00"
+      "id": "144117371902701a",
+      "title": "open-dv-py 2.4.0",
+      "link": "https://pypi.org/project/open-dv-py/2.4.0/",
+      "published": "Sun, 20 Dec 2026 23:48:16 GMT",
+      "collected_at": "2026-12-21T00:05:08.716999+00:00"
     }
   ]
 }
