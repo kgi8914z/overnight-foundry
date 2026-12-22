@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-21T00:05:09.708708+00:00",
+  "updated_at": "2026-12-22T02:31:26.858609+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 17,
   "title": "사용량의 대마법사",
-  "xp": 22438,
-  "xp_into_level": 2038,
+  "xp": 22658,
+  "xp_into_level": 2258,
   "xp_for_level": 2550,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 20358,
+    "dataset_records": 20558,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1900
+    "nights": 1920
   },
   "row_gain": 100,
-  "nights": 95,
+  "nights": 96,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 10179,
+      "stack": 10279,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "3de6dd75f717781a",
-      "title": "flet-office 0.3.0a3",
-      "link": "https://pypi.org/project/flet-office/0.3.0a3/",
-      "published": "Sun, 20 Dec 2026 23:46:39 GMT",
-      "collected_at": "2026-12-21T00:05:08.717019+00:00"
+      "id": "c7071acb3e51146a",
+      "title": "reader-integration-kit 1.9.1",
+      "link": "https://pypi.org/project/reader-integration-kit/1.9.1/",
+      "published": "Tue, 22 Dec 2026 02:18:58 GMT",
+      "collected_at": "2026-12-22T02:31:23.680407+00:00"
     },
     {
-      "id": "c420fcc6385f2924",
-      "title": "nauro 1.23.5",
-      "link": "https://pypi.org/project/nauro/1.23.5/",
-      "published": "Sun, 20 Dec 2026 23:46:43 GMT",
-      "collected_at": "2026-12-21T00:05:08.717017+00:00"
+      "id": "6c2d79a6ef51d0a2",
+      "title": "pylocuszoom 5.7.0",
+      "link": "https://pypi.org/project/pylocuszoom/5.7.0/",
+      "published": "Tue, 22 Dec 2026 02:19:01 GMT",
+      "collected_at": "2026-12-22T02:31:23.680406+00:00"
     },
     {
-      "id": "2abbaea4237a95e7",
-      "title": "zinn-sdk 0.1.3659",
-      "link": "https://pypi.org/project/zinn-sdk/0.1.3659/",
-      "published": "Sun, 20 Dec 2026 23:46:47 GMT",
-      "collected_at": "2026-12-21T00:05:08.717015+00:00"
+      "id": "5f9c7b0ca9ab2f1e",
+      "title": "omnizip 0.21.138",
+      "link": "https://pypi.org/project/omnizip/0.21.138/",
+      "published": "Tue, 22 Dec 2026 02:19:02 GMT",
+      "collected_at": "2026-12-22T02:31:23.680404+00:00"
     },
     {
-      "id": "9fb1188dc7bf1e1d",
-      "title": "ticorates-mcp 1.2.0",
-      "link": "https://pypi.org/project/ticorates-mcp/1.2.0/",
-      "published": "Sun, 20 Dec 2026 23:46:51 GMT",
-      "collected_at": "2026-12-21T00:05:08.717014+00:00"
+      "id": "39e3e75c3756502c",
+      "title": "omnipython 0.10.0rc20",
+      "link": "https://pypi.org/project/omnipython/0.10.0rc20/",
+      "published": "Tue, 22 Dec 2026 02:19:15 GMT",
+      "collected_at": "2026-12-22T02:31:23.680402+00:00"
     },
     {
-      "id": "482e0341507c0dd2",
-      "title": "reflect-mcp 0.10.558",
-      "link": "https://pypi.org/project/reflect-mcp/0.10.558/",
-      "published": "Sun, 20 Dec 2026 23:47:02 GMT",
-      "collected_at": "2026-12-21T00:05:08.717012+00:00"
+      "id": "415559ebf29186bd",
+      "title": "omnipython-desktop 0.10.0rc20",
+      "link": "https://pypi.org/project/omnipython-desktop/0.10.0rc20/",
+      "published": "Tue, 22 Dec 2026 02:19:16 GMT",
+      "collected_at": "2026-12-22T02:31:23.680400+00:00"
     },
     {
-      "id": "7e9bb5ad7356f72d",
-      "title": "ag-ui-langgraph 0.2.0",
-      "link": "https://pypi.org/project/ag-ui-langgraph/0.2.0/",
-      "published": "Sun, 20 Dec 2026 23:47:03 GMT",
-      "collected_at": "2026-12-21T00:05:08.717010+00:00"
+      "id": "851f1ba6016195ed",
+      "title": "agent-runtimes 1.13.77",
+      "link": "https://pypi.org/project/agent-runtimes/1.13.77/",
+      "published": "Tue, 22 Dec 2026 02:19:31 GMT",
+      "collected_at": "2026-12-22T02:31:23.680398+00:00"
     },
     {
-      "id": "d534b0d4ef7f7936",
-      "title": "gpkit-models 0.10.0",
-      "link": "https://pypi.org/project/gpkit-models/0.10.0/",
-      "published": "Sun, 20 Dec 2026 23:47:08 GMT",
-      "collected_at": "2026-12-21T00:05:08.717008+00:00"
+      "id": "dd3b1c82d6c235a5",
+      "title": "agricola 1.7.2",
+      "link": "https://pypi.org/project/agricola/1.7.2/",
+      "published": "Tue, 22 Dec 2026 02:19:38 GMT",
+      "collected_at": "2026-12-22T02:31:23.680396+00:00"
     },
     {
-      "id": "434bb076c9d4b822",
-      "title": "physcanvas 0.6.1",
-      "link": "https://pypi.org/project/physcanvas/0.6.1/",
-      "published": "Sun, 20 Dec 2026 23:47:17 GMT",
-      "collected_at": "2026-12-21T00:05:08.717006+00:00"
+      "id": "ef5160aa1bfffd0b",
+      "title": "rlane-mdview 1.10.0",
+      "link": "https://pypi.org/project/rlane-mdview/1.10.0/",
+      "published": "Tue, 22 Dec 2026 02:19:41 GMT",
+      "collected_at": "2026-12-22T02:31:23.680394+00:00"
     },
     {
-      "id": "39c39612412cf9ff",
-      "title": "pyovf 0.3.1",
-      "link": "https://pypi.org/project/pyovf/0.3.1/",
-      "published": "Sun, 20 Dec 2026 23:47:19 GMT",
-      "collected_at": "2026-12-21T00:05:08.717005+00:00"
+      "id": "3abe7f9dde1b148c",
+      "title": "glyd 0.41.0",
+      "link": "https://pypi.org/project/glyd/0.41.0/",
+      "published": "Tue, 22 Dec 2026 02:19:45 GMT",
+      "collected_at": "2026-12-22T02:31:23.680392+00:00"
     },
     {
-      "id": "f2ebc755a23d4016",
-      "title": "django-slow-bot-visitors 0.5.0",
-      "link": "https://pypi.org/project/django-slow-bot-visitors/0.5.0/",
-      "published": "Sun, 20 Dec 2026 23:47:35 GMT",
-      "collected_at": "2026-12-21T00:05:08.717003+00:00"
+      "id": "158a3739161e5bcb",
+      "title": "memdsl 0.11.0",
+      "link": "https://pypi.org/project/memdsl/0.11.0/",
+      "published": "Tue, 22 Dec 2026 02:19:58 GMT",
+      "collected_at": "2026-12-22T02:31:23.680390+00:00"
     },
     {
-      "id": "85f0db86cffde9de",
-      "title": "dejennings 0.7.0",
-      "link": "https://pypi.org/project/dejennings/0.7.0/",
-      "published": "Sun, 20 Dec 2026 23:47:58 GMT",
-      "collected_at": "2026-12-21T00:05:08.717001+00:00"
+      "id": "d1ac052c4311095a",
+      "title": "autoinvo 0.1.0",
+      "link": "https://pypi.org/project/autoinvo/0.1.0/",
+      "published": "Tue, 22 Dec 2026 02:20:04 GMT",
+      "collected_at": "2026-12-22T02:31:23.680388+00:00"
     },
     {
-      "id": "144117371902701a",
-      "title": "open-dv-py 2.4.0",
-      "link": "https://pypi.org/project/open-dv-py/2.4.0/",
-      "published": "Sun, 20 Dec 2026 23:48:16 GMT",
-      "collected_at": "2026-12-21T00:05:08.716999+00:00"
+      "id": "aece4db076377329",
+      "title": "depfloor 0.4.1",
+      "link": "https://pypi.org/project/depfloor/0.4.1/",
+      "published": "Tue, 22 Dec 2026 02:20:06 GMT",
+      "collected_at": "2026-12-22T02:31:23.680386+00:00"
     }
   ]
 }
