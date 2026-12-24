@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-23T00:57:08.579666+00:00",
+  "updated_at": "2026-12-24T01:04:27.217819+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
-  "level": 17,
+  "level": 18,
   "title": "사용량의 대마법사",
-  "xp": 22878,
-  "xp_into_level": 2478,
-  "xp_for_level": 2550,
+  "xp": 23098,
+  "xp_into_level": 148,
+  "xp_for_level": 2700,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 20758,
+    "dataset_records": 20958,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1940
+    "nights": 1960
   },
   "row_gain": 100,
-  "nights": 97,
+  "nights": 98,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 10379,
+      "stack": 10479,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "72aa6ae3d65bc042",
-      "title": "mcruft-pdfcraft 1.0.3",
-      "link": "https://pypi.org/project/mcruft-pdfcraft/1.0.3/",
-      "published": "Wed, 23 Dec 2026 00:49:40 GMT",
-      "collected_at": "2026-12-23T00:57:07.428571+00:00"
+      "id": "fc008a67f2592241",
+      "title": "log-ctrl 0.0.8",
+      "link": "https://pypi.org/project/log-ctrl/0.0.8/",
+      "published": "Thu, 24 Dec 2026 00:50:24 GMT",
+      "collected_at": "2026-12-24T01:04:26.217176+00:00"
     },
     {
-      "id": "55f96fc0e21d85dc",
-      "title": "mcruft-photocraft 1.0.3",
-      "link": "https://pypi.org/project/mcruft-photocraft/1.0.3/",
-      "published": "Wed, 23 Dec 2026 00:49:41 GMT",
-      "collected_at": "2026-12-23T00:57:07.428570+00:00"
+      "id": "b77badfee624c845",
+      "title": "opentrader 0.1.0",
+      "link": "https://pypi.org/project/opentrader/0.1.0/",
+      "published": "Thu, 24 Dec 2026 00:50:25 GMT",
+      "collected_at": "2026-12-24T01:04:26.217174+00:00"
     },
     {
-      "id": "1a3ccb174c7744e0",
-      "title": "fei2-agent-core 0.1.0",
-      "link": "https://pypi.org/project/fei2-agent-core/0.1.0/",
-      "published": "Wed, 23 Dec 2026 00:49:42 GMT",
-      "collected_at": "2026-12-23T00:57:07.428568+00:00"
+      "id": "063cd9e9a1d07b56",
+      "title": "n10w02 0.0.11",
+      "link": "https://pypi.org/project/n10w02/0.0.11/",
+      "published": "Thu, 24 Dec 2026 00:50:25 GMT",
+      "collected_at": "2026-12-24T01:04:26.217173+00:00"
     },
     {
-      "id": "35db6d5d41371d8a",
-      "title": "mcruft-vectorcraft 1.0.3",
-      "link": "https://pypi.org/project/mcruft-vectorcraft/1.0.3/",
-      "published": "Wed, 23 Dec 2026 00:49:42 GMT",
-      "collected_at": "2026-12-23T00:57:07.428567+00:00"
+      "id": "cfe61146950b0abb",
+      "title": "opentrader-alpaca 0.1.0",
+      "link": "https://pypi.org/project/opentrader-alpaca/0.1.0/",
+      "published": "Thu, 24 Dec 2026 00:50:26 GMT",
+      "collected_at": "2026-12-24T01:04:26.217171+00:00"
     },
     {
-      "id": "dea21a06dee84961",
-      "title": "git-surface 0.6.0",
-      "link": "https://pypi.org/project/git-surface/0.6.0/",
-      "published": "Wed, 23 Dec 2026 00:50:06 GMT",
-      "collected_at": "2026-12-23T00:57:07.428565+00:00"
+      "id": "32d8aeb70493bc74",
+      "title": "opentrader-core 0.1.0",
+      "link": "https://pypi.org/project/opentrader-core/0.1.0/",
+      "published": "Thu, 24 Dec 2026 00:50:27 GMT",
+      "collected_at": "2026-12-24T01:04:26.217169+00:00"
     },
     {
-      "id": "18526f77883ab0f3",
-      "title": "pygpkg 0.15.0",
-      "link": "https://pypi.org/project/pygpkg/0.15.0/",
-      "published": "Wed, 23 Dec 2026 00:50:13 GMT",
-      "collected_at": "2026-12-23T00:57:07.428563+00:00"
+      "id": "6504d279d826be6c",
+      "title": "mini-pix 0.1.10",
+      "link": "https://pypi.org/project/mini-pix/0.1.10/",
+      "published": "Thu, 24 Dec 2026 00:50:27 GMT",
+      "collected_at": "2026-12-24T01:04:26.217167+00:00"
     },
     {
-      "id": "1cfef172f8d2130f",
-      "title": "OpenGeode-Stochastic 2.7.0",
-      "link": "https://pypi.org/project/opengeode-stochastic/2.7.0/",
-      "published": "Wed, 23 Dec 2026 00:50:22 GMT",
-      "collected_at": "2026-12-23T00:57:07.428562+00:00"
+      "id": "80128192c2432fe4",
+      "title": "structure-analysis-environment 0.1.6",
+      "link": "https://pypi.org/project/structure-analysis-environment/0.1.6/",
+      "published": "Thu, 24 Dec 2026 00:50:28 GMT",
+      "collected_at": "2026-12-24T01:04:26.217166+00:00"
     },
     {
-      "id": "4729f1b9faff6a85",
-      "title": "listo-delivery 0.29.0",
-      "link": "https://pypi.org/project/listo-delivery/0.29.0/",
-      "published": "Wed, 23 Dec 2026 00:50:22 GMT",
-      "collected_at": "2026-12-23T00:57:07.428560+00:00"
+      "id": "f926e70a287b61e3",
+      "title": "opentrader-discord 0.1.0",
+      "link": "https://pypi.org/project/opentrader-discord/0.1.0/",
+      "published": "Thu, 24 Dec 2026 00:50:28 GMT",
+      "collected_at": "2026-12-24T01:04:26.217164+00:00"
     },
     {
-      "id": "337cd8f8c1fcb967",
-      "title": "tba-capability-platform-administrator 0.1.0.dev3",
-      "link": "https://pypi.org/project/tba-capability-platform-administrator/0.1.0.dev3/",
-      "published": "Wed, 23 Dec 2026 00:50:28 GMT",
-      "collected_at": "2026-12-23T00:57:07.428558+00:00"
+      "id": "74ef605adaa93885",
+      "title": "packmol-util 0.2.15",
+      "link": "https://pypi.org/project/packmol-util/0.2.15/",
+      "published": "Thu, 24 Dec 2026 00:50:31 GMT",
+      "collected_at": "2026-12-24T01:04:26.217162+00:00"
     },
     {
-      "id": "f8d230c2e580c2c2",
-      "title": "fers-calculations 0.2.159",
-      "link": "https://pypi.org/project/fers-calculations/0.2.159/",
-      "published": "Wed, 23 Dec 2026 00:50:29 GMT",
-      "collected_at": "2026-12-23T00:57:07.428556+00:00"
+      "id": "6d8eb26a2c892a89",
+      "title": "fermion-research 0.3.21",
+      "link": "https://pypi.org/project/fermion-research/0.3.21/",
+      "published": "Thu, 24 Dec 2026 00:50:33 GMT",
+      "collected_at": "2026-12-24T01:04:26.217160+00:00"
     },
     {
-      "id": "fff329605116cc74",
-      "title": "tai42-contract 40.0.0",
-      "link": "https://pypi.org/project/tai42-contract/40.0.0/",
-      "published": "Wed, 23 Dec 2026 00:50:38 GMT",
-      "collected_at": "2026-12-23T00:57:07.428555+00:00"
+      "id": "f84e901491013a16",
+      "title": "fs-ocr 1.1.1",
+      "link": "https://pypi.org/project/fs-ocr/1.1.1/",
+      "published": "Thu, 24 Dec 2026 00:50:40 GMT",
+      "collected_at": "2026-12-24T01:04:26.217158+00:00"
     },
     {
-      "id": "91effb447736b87c",
-      "title": "kibo-fwk 0.3.1",
-      "link": "https://pypi.org/project/kibo-fwk/0.3.1/",
-      "published": "Wed, 23 Dec 2026 00:50:41 GMT",
-      "collected_at": "2026-12-23T00:57:07.428553+00:00"
+      "id": "7dcb6ddd4f61c5dd",
+      "title": "ctxlen 2026.12.24.1",
+      "link": "https://pypi.org/project/ctxlen/2026.12.24.1/",
+      "published": "Thu, 24 Dec 2026 00:50:44 GMT",
+      "collected_at": "2026-12-24T01:04:26.217156+00:00"
     }
   ]
 }
