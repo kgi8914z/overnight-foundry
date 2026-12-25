@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-24T01:04:27.217819+00:00",
+  "updated_at": "2026-12-25T01:00:24.954166+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 18,
   "title": "사용량의 대마법사",
-  "xp": 23098,
-  "xp_into_level": 148,
+  "xp": 23318,
+  "xp_into_level": 368,
   "xp_for_level": 2700,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 20958,
+    "dataset_records": 21158,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1960
+    "nights": 1980
   },
   "row_gain": 100,
-  "nights": 98,
+  "nights": 99,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 10479,
+      "stack": 10579,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "fc008a67f2592241",
-      "title": "log-ctrl 0.0.8",
-      "link": "https://pypi.org/project/log-ctrl/0.0.8/",
-      "published": "Thu, 24 Dec 2026 00:50:24 GMT",
-      "collected_at": "2026-12-24T01:04:26.217176+00:00"
+      "id": "fc15a0ab3c8a6f31",
+      "title": "mastodon-mock 0.9.0",
+      "link": "https://pypi.org/project/mastodon-mock/0.9.0/",
+      "published": "Fri, 25 Dec 2026 00:48:31 GMT",
+      "collected_at": "2026-12-25T01:00:23.954142+00:00"
     },
     {
-      "id": "b77badfee624c845",
-      "title": "opentrader 0.1.0",
-      "link": "https://pypi.org/project/opentrader/0.1.0/",
-      "published": "Thu, 24 Dec 2026 00:50:25 GMT",
-      "collected_at": "2026-12-24T01:04:26.217174+00:00"
+      "id": "5e095fc381b0478f",
+      "title": "marin-core 0.2.547.dev51696533935",
+      "link": "https://pypi.org/project/marin-core/0.2.547.dev51696533935/",
+      "published": "Fri, 25 Dec 2026 00:48:34 GMT",
+      "collected_at": "2026-12-25T01:00:23.954136+00:00"
     },
     {
-      "id": "063cd9e9a1d07b56",
-      "title": "n10w02 0.0.11",
-      "link": "https://pypi.org/project/n10w02/0.0.11/",
-      "published": "Thu, 24 Dec 2026 00:50:25 GMT",
-      "collected_at": "2026-12-24T01:04:26.217173+00:00"
+      "id": "ca035e1e244d196f",
+      "title": "marin-evalrecords 0.2.547.dev51696533935",
+      "link": "https://pypi.org/project/marin-evalrecords/0.2.547.dev51696533935/",
+      "published": "Fri, 25 Dec 2026 00:48:37 GMT",
+      "collected_at": "2026-12-25T01:00:23.954130+00:00"
     },
     {
-      "id": "cfe61146950b0abb",
-      "title": "opentrader-alpaca 0.1.0",
-      "link": "https://pypi.org/project/opentrader-alpaca/0.1.0/",
-      "published": "Thu, 24 Dec 2026 00:50:26 GMT",
-      "collected_at": "2026-12-24T01:04:26.217171+00:00"
+      "id": "eae551a639a40eda",
+      "title": "marin-finestore 0.2.547.dev51696533935",
+      "link": "https://pypi.org/project/marin-finestore/0.2.547.dev51696533935/",
+      "published": "Fri, 25 Dec 2026 00:48:38 GMT",
+      "collected_at": "2026-12-25T01:00:23.954123+00:00"
     },
     {
-      "id": "32d8aeb70493bc74",
-      "title": "opentrader-core 0.1.0",
-      "link": "https://pypi.org/project/opentrader-core/0.1.0/",
-      "published": "Thu, 24 Dec 2026 00:50:27 GMT",
-      "collected_at": "2026-12-24T01:04:26.217169+00:00"
+      "id": "9d2c1ac504625796",
+      "title": "marin-fray 0.2.547.dev51696533935",
+      "link": "https://pypi.org/project/marin-fray/0.2.547.dev51696533935/",
+      "published": "Fri, 25 Dec 2026 00:48:39 GMT",
+      "collected_at": "2026-12-25T01:00:23.954116+00:00"
     },
     {
-      "id": "6504d279d826be6c",
-      "title": "mini-pix 0.1.10",
-      "link": "https://pypi.org/project/mini-pix/0.1.10/",
-      "published": "Thu, 24 Dec 2026 00:50:27 GMT",
-      "collected_at": "2026-12-24T01:04:26.217167+00:00"
+      "id": "f8899ea8996963a8",
+      "title": "marin-haliax 0.2.547.dev51696533935",
+      "link": "https://pypi.org/project/marin-haliax/0.2.547.dev51696533935/",
+      "published": "Fri, 25 Dec 2026 00:48:40 GMT",
+      "collected_at": "2026-12-25T01:00:23.954110+00:00"
     },
     {
-      "id": "80128192c2432fe4",
-      "title": "structure-analysis-environment 0.1.6",
-      "link": "https://pypi.org/project/structure-analysis-environment/0.1.6/",
-      "published": "Thu, 24 Dec 2026 00:50:28 GMT",
-      "collected_at": "2026-12-24T01:04:26.217166+00:00"
+      "id": "ba11019d08e0a0dd",
+      "title": "marin-iris 0.2.547.dev51696533935",
+      "link": "https://pypi.org/project/marin-iris/0.2.547.dev51696533935/",
+      "published": "Fri, 25 Dec 2026 00:48:42 GMT",
+      "collected_at": "2026-12-25T01:00:23.954103+00:00"
     },
     {
-      "id": "f926e70a287b61e3",
-      "title": "opentrader-discord 0.1.0",
-      "link": "https://pypi.org/project/opentrader-discord/0.1.0/",
-      "published": "Thu, 24 Dec 2026 00:50:28 GMT",
-      "collected_at": "2026-12-24T01:04:26.217164+00:00"
+      "id": "3aa1610f505adc88",
+      "title": "marin-levanter 0.2.547.dev51696533935",
+      "link": "https://pypi.org/project/marin-levanter/0.2.547.dev51696533935/",
+      "published": "Fri, 25 Dec 2026 00:48:44 GMT",
+      "collected_at": "2026-12-25T01:00:23.954096+00:00"
     },
     {
-      "id": "74ef605adaa93885",
-      "title": "packmol-util 0.2.15",
-      "link": "https://pypi.org/project/packmol-util/0.2.15/",
-      "published": "Thu, 24 Dec 2026 00:50:31 GMT",
-      "collected_at": "2026-12-24T01:04:26.217162+00:00"
+      "id": "a7c29bebc8644489",
+      "title": "marin-rigging 0.2.547.dev51696533935",
+      "link": "https://pypi.org/project/marin-rigging/0.2.547.dev51696533935/",
+      "published": "Fri, 25 Dec 2026 00:48:45 GMT",
+      "collected_at": "2026-12-25T01:00:23.954089+00:00"
     },
     {
-      "id": "6d8eb26a2c892a89",
-      "title": "fermion-research 0.3.21",
-      "link": "https://pypi.org/project/fermion-research/0.3.21/",
-      "published": "Thu, 24 Dec 2026 00:50:33 GMT",
-      "collected_at": "2026-12-24T01:04:26.217160+00:00"
+      "id": "b72142b64ecec7d5",
+      "title": "marin-rolloutengine 0.2.547.dev51696533935",
+      "link": "https://pypi.org/project/marin-rolloutengine/0.2.547.dev51696533935/",
+      "published": "Fri, 25 Dec 2026 00:48:47 GMT",
+      "collected_at": "2026-12-25T01:00:23.954082+00:00"
     },
     {
-      "id": "f84e901491013a16",
-      "title": "fs-ocr 1.1.1",
-      "link": "https://pypi.org/project/fs-ocr/1.1.1/",
-      "published": "Thu, 24 Dec 2026 00:50:40 GMT",
-      "collected_at": "2026-12-24T01:04:26.217158+00:00"
+      "id": "a55a00cd19a7b2f0",
+      "title": "marin-shellbox 0.2.547.dev51696533935",
+      "link": "https://pypi.org/project/marin-shellbox/0.2.547.dev51696533935/",
+      "published": "Fri, 25 Dec 2026 00:48:48 GMT",
+      "collected_at": "2026-12-25T01:00:23.954076+00:00"
     },
     {
-      "id": "7dcb6ddd4f61c5dd",
-      "title": "ctxlen 2026.12.24.1",
-      "link": "https://pypi.org/project/ctxlen/2026.12.24.1/",
-      "published": "Thu, 24 Dec 2026 00:50:44 GMT",
-      "collected_at": "2026-12-24T01:04:26.217156+00:00"
+      "id": "ce20daf48b38a3d4",
+      "title": "marin-taskcompendium 0.2.547.dev51696533935",
+      "link": "https://pypi.org/project/marin-taskcompendium/0.2.547.dev51696533935/",
+      "published": "Fri, 25 Dec 2026 00:48:50 GMT",
+      "collected_at": "2026-12-25T01:00:23.954070+00:00"
     }
   ]
 }
