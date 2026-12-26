@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-25T01:00:24.954166+00:00",
+  "updated_at": "2026-12-26T00:49:27.327577+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 18,
   "title": "사용량의 대마법사",
-  "xp": 23318,
-  "xp_into_level": 368,
+  "xp": 23538,
+  "xp_into_level": 588,
   "xp_for_level": 2700,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 21158,
+    "dataset_records": 21358,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 1980
+    "nights": 2000
   },
   "row_gain": 100,
-  "nights": 99,
+  "nights": 100,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 10579,
+      "stack": 10679,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "fc15a0ab3c8a6f31",
-      "title": "mastodon-mock 0.9.0",
-      "link": "https://pypi.org/project/mastodon-mock/0.9.0/",
-      "published": "Fri, 25 Dec 2026 00:48:31 GMT",
-      "collected_at": "2026-12-25T01:00:23.954142+00:00"
+      "id": "6ef1abea271341af",
+      "title": "tepochcalli 0.1.0b26",
+      "link": "https://pypi.org/project/tepochcalli/0.1.0b26/",
+      "published": "Sat, 26 Dec 2026 00:40:53 GMT",
+      "collected_at": "2026-12-26T00:49:24.768311+00:00"
     },
     {
-      "id": "5e095fc381b0478f",
-      "title": "marin-core 0.2.547.dev51696533935",
-      "link": "https://pypi.org/project/marin-core/0.2.547.dev51696533935/",
-      "published": "Fri, 25 Dec 2026 00:48:34 GMT",
-      "collected_at": "2026-12-25T01:00:23.954136+00:00"
+      "id": "b7075e4ed94d724e",
+      "title": "paa 0.0.3",
+      "link": "https://pypi.org/project/paa/0.0.3/",
+      "published": "Sat, 26 Dec 2026 00:40:59 GMT",
+      "collected_at": "2026-12-26T00:49:24.768309+00:00"
     },
     {
-      "id": "ca035e1e244d196f",
-      "title": "marin-evalrecords 0.2.547.dev51696533935",
-      "link": "https://pypi.org/project/marin-evalrecords/0.2.547.dev51696533935/",
-      "published": "Fri, 25 Dec 2026 00:48:37 GMT",
-      "collected_at": "2026-12-25T01:00:23.954130+00:00"
+      "id": "90174300d86b1836",
+      "title": "tatolab-sdk 0.73.120",
+      "link": "https://pypi.org/project/tatolab-sdk/0.73.120/",
+      "published": "Sat, 26 Dec 2026 00:41:11 GMT",
+      "collected_at": "2026-12-26T00:49:24.768307+00:00"
     },
     {
-      "id": "eae551a639a40eda",
-      "title": "marin-finestore 0.2.547.dev51696533935",
-      "link": "https://pypi.org/project/marin-finestore/0.2.547.dev51696533935/",
-      "published": "Fri, 25 Dec 2026 00:48:38 GMT",
-      "collected_at": "2026-12-25T01:00:23.954123+00:00"
+      "id": "9e97f0b9379956fc",
+      "title": "multiCMD 1.85",
+      "link": "https://pypi.org/project/multicmd/1.85/",
+      "published": "Sat, 26 Dec 2026 00:41:14 GMT",
+      "collected_at": "2026-12-26T00:49:24.768305+00:00"
     },
     {
-      "id": "9d2c1ac504625796",
-      "title": "marin-fray 0.2.547.dev51696533935",
-      "link": "https://pypi.org/project/marin-fray/0.2.547.dev51696533935/",
-      "published": "Fri, 25 Dec 2026 00:48:39 GMT",
-      "collected_at": "2026-12-25T01:00:23.954116+00:00"
+      "id": "68c17193c469c467",
+      "title": "rule0 1.5.2",
+      "link": "https://pypi.org/project/rule0/1.5.2/",
+      "published": "Sat, 26 Dec 2026 00:41:21 GMT",
+      "collected_at": "2026-12-26T00:49:24.768303+00:00"
     },
     {
-      "id": "f8899ea8996963a8",
-      "title": "marin-haliax 0.2.547.dev51696533935",
-      "link": "https://pypi.org/project/marin-haliax/0.2.547.dev51696533935/",
-      "published": "Fri, 25 Dec 2026 00:48:40 GMT",
-      "collected_at": "2026-12-25T01:00:23.954110+00:00"
+      "id": "592a771673e013ef",
+      "title": "sqlmetric 0.29.2",
+      "link": "https://pypi.org/project/sqlmetric/0.29.2/",
+      "published": "Sat, 26 Dec 2026 00:41:33 GMT",
+      "collected_at": "2026-12-26T00:49:24.768301+00:00"
     },
     {
-      "id": "ba11019d08e0a0dd",
-      "title": "marin-iris 0.2.547.dev51696533935",
-      "link": "https://pypi.org/project/marin-iris/0.2.547.dev51696533935/",
-      "published": "Fri, 25 Dec 2026 00:48:42 GMT",
-      "collected_at": "2026-12-25T01:00:23.954103+00:00"
+      "id": "4bc3cf91aae6c400",
+      "title": "Unified-python-sdk 0.61.53",
+      "link": "https://pypi.org/project/unified-python-sdk/0.61.53/",
+      "published": "Sat, 26 Dec 2026 00:41:40 GMT",
+      "collected_at": "2026-12-26T00:49:24.768299+00:00"
     },
     {
-      "id": "3aa1610f505adc88",
-      "title": "marin-levanter 0.2.547.dev51696533935",
-      "link": "https://pypi.org/project/marin-levanter/0.2.547.dev51696533935/",
-      "published": "Fri, 25 Dec 2026 00:48:44 GMT",
-      "collected_at": "2026-12-25T01:00:23.954096+00:00"
+      "id": "0dbc06aebf0f7108",
+      "title": "sqlmetric-cli 0.29.2",
+      "link": "https://pypi.org/project/sqlmetric-cli/0.29.2/",
+      "published": "Sat, 26 Dec 2026 00:41:52 GMT",
+      "collected_at": "2026-12-26T00:49:24.768297+00:00"
     },
     {
-      "id": "a7c29bebc8644489",
-      "title": "marin-rigging 0.2.547.dev51696533935",
-      "link": "https://pypi.org/project/marin-rigging/0.2.547.dev51696533935/",
-      "published": "Fri, 25 Dec 2026 00:48:45 GMT",
-      "collected_at": "2026-12-25T01:00:23.954089+00:00"
+      "id": "6c78c83f71d75a54",
+      "title": "mutatest2 5.1.14",
+      "link": "https://pypi.org/project/mutatest2/5.1.14/",
+      "published": "Sat, 26 Dec 2026 00:42:01 GMT",
+      "collected_at": "2026-12-26T00:49:24.768295+00:00"
     },
     {
-      "id": "b72142b64ecec7d5",
-      "title": "marin-rolloutengine 0.2.547.dev51696533935",
-      "link": "https://pypi.org/project/marin-rolloutengine/0.2.547.dev51696533935/",
-      "published": "Fri, 25 Dec 2026 00:48:47 GMT",
-      "collected_at": "2026-12-25T01:00:23.954082+00:00"
+      "id": "f086558f3f754436",
+      "title": "mcp-proxy-adapter 12.1.1",
+      "link": "https://pypi.org/project/mcp-proxy-adapter/12.1.1/",
+      "published": "Sat, 26 Dec 2026 00:42:05 GMT",
+      "collected_at": "2026-12-26T00:49:24.768293+00:00"
     },
     {
-      "id": "a55a00cd19a7b2f0",
-      "title": "marin-shellbox 0.2.547.dev51696533935",
-      "link": "https://pypi.org/project/marin-shellbox/0.2.547.dev51696533935/",
-      "published": "Fri, 25 Dec 2026 00:48:48 GMT",
-      "collected_at": "2026-12-25T01:00:23.954076+00:00"
+      "id": "42e76b5a3c92d204",
+      "title": "cembedding 0.10.0",
+      "link": "https://pypi.org/project/cembedding/0.10.0/",
+      "published": "Sat, 26 Dec 2026 00:42:19 GMT",
+      "collected_at": "2026-12-26T00:49:24.768291+00:00"
     },
     {
-      "id": "ce20daf48b38a3d4",
-      "title": "marin-taskcompendium 0.2.547.dev51696533935",
-      "link": "https://pypi.org/project/marin-taskcompendium/0.2.547.dev51696533935/",
-      "published": "Fri, 25 Dec 2026 00:48:50 GMT",
-      "collected_at": "2026-12-25T01:00:23.954070+00:00"
+      "id": "fb2b5933c13f7066",
+      "title": "perftrackerlib 0.13.0",
+      "link": "https://pypi.org/project/perftrackerlib/0.13.0/",
+      "published": "Sat, 26 Dec 2026 00:42:30 GMT",
+      "collected_at": "2026-12-26T00:49:24.768289+00:00"
     }
   ]
 }
