@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-26T00:49:27.327577+00:00",
+  "updated_at": "2026-12-27T00:18:20.246102+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 18,
   "title": "사용량의 대마법사",
-  "xp": 23538,
-  "xp_into_level": 588,
+  "xp": 23758,
+  "xp_into_level": 808,
   "xp_for_level": 2700,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 21358,
+    "dataset_records": 21558,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 2000
+    "nights": 2020
   },
   "row_gain": 100,
-  "nights": 100,
+  "nights": 101,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 10679,
+      "stack": 10779,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "6ef1abea271341af",
-      "title": "tepochcalli 0.1.0b26",
-      "link": "https://pypi.org/project/tepochcalli/0.1.0b26/",
-      "published": "Sat, 26 Dec 2026 00:40:53 GMT",
-      "collected_at": "2026-12-26T00:49:24.768311+00:00"
+      "id": "b84f6eca08f4213a",
+      "title": "mostlyright-data 0.76.0",
+      "link": "https://pypi.org/project/mostlyright-data/0.76.0/",
+      "published": "Sun, 27 Dec 2026 00:04:42 GMT",
+      "collected_at": "2026-12-27T00:18:17.156182+00:00"
     },
     {
-      "id": "b7075e4ed94d724e",
-      "title": "paa 0.0.3",
-      "link": "https://pypi.org/project/paa/0.0.3/",
-      "published": "Sat, 26 Dec 2026 00:40:59 GMT",
-      "collected_at": "2026-12-26T00:49:24.768309+00:00"
+      "id": "3350828009d3e856",
+      "title": "mcpforunityserver 10.3.1b20261227000434",
+      "link": "https://pypi.org/project/mcpforunityserver/10.3.1b20261227000434/",
+      "published": "Sun, 27 Dec 2026 00:04:46 GMT",
+      "collected_at": "2026-12-27T00:18:17.156179+00:00"
     },
     {
-      "id": "90174300d86b1836",
-      "title": "tatolab-sdk 0.73.120",
-      "link": "https://pypi.org/project/tatolab-sdk/0.73.120/",
-      "published": "Sat, 26 Dec 2026 00:41:11 GMT",
-      "collected_at": "2026-12-26T00:49:24.768307+00:00"
+      "id": "fbc29cc71eb7a2c2",
+      "title": "mihrab-methods 1.40.1",
+      "link": "https://pypi.org/project/mihrab-methods/1.40.1/",
+      "published": "Sun, 27 Dec 2026 00:05:20 GMT",
+      "collected_at": "2026-12-27T00:18:17.156176+00:00"
     },
     {
-      "id": "9e97f0b9379956fc",
-      "title": "multiCMD 1.85",
-      "link": "https://pypi.org/project/multicmd/1.85/",
-      "published": "Sat, 26 Dec 2026 00:41:14 GMT",
-      "collected_at": "2026-12-26T00:49:24.768305+00:00"
+      "id": "e6578e4a891cc067",
+      "title": "agentpool 2.48.1",
+      "link": "https://pypi.org/project/agentpool/2.48.1/",
+      "published": "Sun, 27 Dec 2026 00:05:41 GMT",
+      "collected_at": "2026-12-27T00:18:17.156174+00:00"
     },
     {
-      "id": "68c17193c469c467",
-      "title": "rule0 1.5.2",
-      "link": "https://pypi.org/project/rule0/1.5.2/",
-      "published": "Sat, 26 Dec 2026 00:41:21 GMT",
-      "collected_at": "2026-12-26T00:49:24.768303+00:00"
+      "id": "0086e5a7cbbd3d14",
+      "title": "hassette-wire 0.72.0",
+      "link": "https://pypi.org/project/hassette-wire/0.72.0/",
+      "published": "Sun, 27 Dec 2026 00:05:45 GMT",
+      "collected_at": "2026-12-27T00:18:17.156171+00:00"
     },
     {
-      "id": "592a771673e013ef",
-      "title": "sqlmetric 0.29.2",
-      "link": "https://pypi.org/project/sqlmetric/0.29.2/",
-      "published": "Sat, 26 Dec 2026 00:41:33 GMT",
-      "collected_at": "2026-12-26T00:49:24.768301+00:00"
+      "id": "c1a3253c5a562a15",
+      "title": "pyfigures 0.2.35",
+      "link": "https://pypi.org/project/pyfigures/0.2.35/",
+      "published": "Sun, 27 Dec 2026 00:05:46 GMT",
+      "collected_at": "2026-12-27T00:18:17.156169+00:00"
     },
     {
-      "id": "4bc3cf91aae6c400",
-      "title": "Unified-python-sdk 0.61.53",
-      "link": "https://pypi.org/project/unified-python-sdk/0.61.53/",
-      "published": "Sat, 26 Dec 2026 00:41:40 GMT",
-      "collected_at": "2026-12-26T00:49:24.768299+00:00"
+      "id": "925e12f01bbab152",
+      "title": "webgrep-tool 1.22",
+      "link": "https://pypi.org/project/webgrep-tool/1.22/",
+      "published": "Sun, 27 Dec 2026 00:06:02 GMT",
+      "collected_at": "2026-12-27T00:18:17.156166+00:00"
     },
     {
-      "id": "0dbc06aebf0f7108",
-      "title": "sqlmetric-cli 0.29.2",
-      "link": "https://pypi.org/project/sqlmetric-cli/0.29.2/",
-      "published": "Sat, 26 Dec 2026 00:41:52 GMT",
-      "collected_at": "2026-12-26T00:49:24.768297+00:00"
+      "id": "385708f7ad24e672",
+      "title": "shade-sdk 0.22.46",
+      "link": "https://pypi.org/project/shade-sdk/0.22.46/",
+      "published": "Sun, 27 Dec 2026 00:06:05 GMT",
+      "collected_at": "2026-12-27T00:18:17.156163+00:00"
     },
     {
-      "id": "6c78c83f71d75a54",
-      "title": "mutatest2 5.1.14",
-      "link": "https://pypi.org/project/mutatest2/5.1.14/",
-      "published": "Sat, 26 Dec 2026 00:42:01 GMT",
-      "collected_at": "2026-12-26T00:49:24.768295+00:00"
+      "id": "92e433978cf15c9e",
+      "title": "hassette-client 0.72.0",
+      "link": "https://pypi.org/project/hassette-client/0.72.0/",
+      "published": "Sun, 27 Dec 2026 00:06:13 GMT",
+      "collected_at": "2026-12-27T00:18:17.156160+00:00"
     },
     {
-      "id": "f086558f3f754436",
-      "title": "mcp-proxy-adapter 12.1.1",
-      "link": "https://pypi.org/project/mcp-proxy-adapter/12.1.1/",
-      "published": "Sat, 26 Dec 2026 00:42:05 GMT",
-      "collected_at": "2026-12-26T00:49:24.768293+00:00"
+      "id": "173004a1f0aa0dbd",
+      "title": "playwright-stepper-framework 0.5.0",
+      "link": "https://pypi.org/project/playwright-stepper-framework/0.5.0/",
+      "published": "Sun, 27 Dec 2026 00:06:28 GMT",
+      "collected_at": "2026-12-27T00:18:17.156158+00:00"
     },
     {
-      "id": "42e76b5a3c92d204",
-      "title": "cembedding 0.10.0",
-      "link": "https://pypi.org/project/cembedding/0.10.0/",
-      "published": "Sat, 26 Dec 2026 00:42:19 GMT",
-      "collected_at": "2026-12-26T00:49:24.768291+00:00"
+      "id": "5a106c3cb06a8e91",
+      "title": "maisecrets 0.9.68",
+      "link": "https://pypi.org/project/maisecrets/0.9.68/",
+      "published": "Sun, 27 Dec 2026 00:06:29 GMT",
+      "collected_at": "2026-12-27T00:18:17.156155+00:00"
     },
     {
-      "id": "fb2b5933c13f7066",
-      "title": "perftrackerlib 0.13.0",
-      "link": "https://pypi.org/project/perftrackerlib/0.13.0/",
-      "published": "Sat, 26 Dec 2026 00:42:30 GMT",
-      "collected_at": "2026-12-26T00:49:24.768289+00:00"
+      "id": "22e1ce7ea1150884",
+      "title": "calck-auth 0.3.1",
+      "link": "https://pypi.org/project/calck-auth/0.3.1/",
+      "published": "Sun, 27 Dec 2026 00:06:30 GMT",
+      "collected_at": "2026-12-27T00:18:17.156152+00:00"
     }
   ]
 }
