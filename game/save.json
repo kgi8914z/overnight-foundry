@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-27T00:18:20.246102+00:00",
+  "updated_at": "2026-12-28T00:29:59.802855+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 18,
   "title": "사용량의 대마법사",
-  "xp": 23758,
-  "xp_into_level": 808,
+  "xp": 23978,
+  "xp_into_level": 1028,
   "xp_for_level": 2700,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 21558,
+    "dataset_records": 21758,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 2020
+    "nights": 2040
   },
   "row_gain": 100,
-  "nights": 101,
+  "nights": 102,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 10779,
+      "stack": 10879,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "b84f6eca08f4213a",
-      "title": "mostlyright-data 0.76.0",
-      "link": "https://pypi.org/project/mostlyright-data/0.76.0/",
-      "published": "Sun, 27 Dec 2026 00:04:42 GMT",
-      "collected_at": "2026-12-27T00:18:17.156182+00:00"
+      "id": "cb64d33fbbd209db",
+      "title": "numtag 5.4.23a1",
+      "link": "https://pypi.org/project/numtag/5.4.23a1/",
+      "published": "Mon, 28 Dec 2026 00:20:37 GMT",
+      "collected_at": "2026-12-28T00:29:58.667265+00:00"
     },
     {
-      "id": "3350828009d3e856",
-      "title": "mcpforunityserver 10.3.1b20261227000434",
-      "link": "https://pypi.org/project/mcpforunityserver/10.3.1b20261227000434/",
-      "published": "Sun, 27 Dec 2026 00:04:46 GMT",
-      "collected_at": "2026-12-27T00:18:17.156179+00:00"
+      "id": "43b6c2ac8ec79ad8",
+      "title": "apparmor-profile-drift-auditor 1.0.0",
+      "link": "https://pypi.org/project/apparmor-profile-drift-auditor/1.0.0/",
+      "published": "Mon, 28 Dec 2026 00:20:46 GMT",
+      "collected_at": "2026-12-28T00:29:58.667262+00:00"
     },
     {
-      "id": "fbc29cc71eb7a2c2",
-      "title": "mihrab-methods 1.40.1",
-      "link": "https://pypi.org/project/mihrab-methods/1.40.1/",
-      "published": "Sun, 27 Dec 2026 00:05:20 GMT",
-      "collected_at": "2026-12-27T00:18:17.156176+00:00"
+      "id": "a9ad8dc69675ac06",
+      "title": "chrony-ntp-stratum-watchdog 1.0.0",
+      "link": "https://pypi.org/project/chrony-ntp-stratum-watchdog/1.0.0/",
+      "published": "Mon, 28 Dec 2026 00:20:53 GMT",
+      "collected_at": "2026-12-28T00:29:58.667259+00:00"
     },
     {
-      "id": "e6578e4a891cc067",
-      "title": "agentpool 2.48.1",
-      "link": "https://pypi.org/project/agentpool/2.48.1/",
-      "published": "Sun, 27 Dec 2026 00:05:41 GMT",
-      "collected_at": "2026-12-27T00:18:17.156174+00:00"
+      "id": "9e22b6d52358261f",
+      "title": "systemd-timer-jitter-auditor 1.0.0",
+      "link": "https://pypi.org/project/systemd-timer-jitter-auditor/1.0.0/",
+      "published": "Mon, 28 Dec 2026 00:20:55 GMT",
+      "collected_at": "2026-12-28T00:29:58.667256+00:00"
     },
     {
-      "id": "0086e5a7cbbd3d14",
-      "title": "hassette-wire 0.72.0",
-      "link": "https://pypi.org/project/hassette-wire/0.72.0/",
-      "published": "Sun, 27 Dec 2026 00:05:45 GMT",
-      "collected_at": "2026-12-27T00:18:17.156171+00:00"
+      "id": "232d9ec5022b6c73",
+      "title": "nexional 0.3.1",
+      "link": "https://pypi.org/project/nexional/0.3.1/",
+      "published": "Mon, 28 Dec 2026 00:21:01 GMT",
+      "collected_at": "2026-12-28T00:29:58.667254+00:00"
     },
     {
-      "id": "c1a3253c5a562a15",
-      "title": "pyfigures 0.2.35",
-      "link": "https://pypi.org/project/pyfigures/0.2.35/",
-      "published": "Sun, 27 Dec 2026 00:05:46 GMT",
-      "collected_at": "2026-12-27T00:18:17.156169+00:00"
+      "id": "6b97c7a52ba24c6b",
+      "title": "vega-compute 0.2.0",
+      "link": "https://pypi.org/project/vega-compute/0.2.0/",
+      "published": "Mon, 28 Dec 2026 00:21:04 GMT",
+      "collected_at": "2026-12-28T00:29:58.667251+00:00"
     },
     {
-      "id": "925e12f01bbab152",
-      "title": "webgrep-tool 1.22",
-      "link": "https://pypi.org/project/webgrep-tool/1.22/",
-      "published": "Sun, 27 Dec 2026 00:06:02 GMT",
-      "collected_at": "2026-12-27T00:18:17.156166+00:00"
+      "id": "66d7a9dbd0c6de37",
+      "title": "siglint 0.4.0",
+      "link": "https://pypi.org/project/siglint/0.4.0/",
+      "published": "Mon, 28 Dec 2026 00:21:12 GMT",
+      "collected_at": "2026-12-28T00:29:58.667248+00:00"
     },
     {
-      "id": "385708f7ad24e672",
-      "title": "shade-sdk 0.22.46",
-      "link": "https://pypi.org/project/shade-sdk/0.22.46/",
-      "published": "Sun, 27 Dec 2026 00:06:05 GMT",
-      "collected_at": "2026-12-27T00:18:17.156163+00:00"
+      "id": "f3033ca5335ba72d",
+      "title": "pictograph-local-engine 0.1.10",
+      "link": "https://pypi.org/project/pictograph-local-engine/0.1.10/",
+      "published": "Mon, 28 Dec 2026 00:21:18 GMT",
+      "collected_at": "2026-12-28T00:29:58.667245+00:00"
     },
     {
-      "id": "92e433978cf15c9e",
-      "title": "hassette-client 0.72.0",
-      "link": "https://pypi.org/project/hassette-client/0.72.0/",
-      "published": "Sun, 27 Dec 2026 00:06:13 GMT",
-      "collected_at": "2026-12-27T00:18:17.156160+00:00"
+      "id": "a5f02517e5f0165d",
+      "title": "sleipnirgroup-jormungandr 0.6.7.dev305",
+      "link": "https://pypi.org/project/sleipnirgroup-jormungandr/0.6.7.dev305/",
+      "published": "Mon, 28 Dec 2026 00:21:34 GMT",
+      "collected_at": "2026-12-28T00:29:58.667242+00:00"
     },
     {
-      "id": "173004a1f0aa0dbd",
-      "title": "playwright-stepper-framework 0.5.0",
-      "link": "https://pypi.org/project/playwright-stepper-framework/0.5.0/",
-      "published": "Sun, 27 Dec 2026 00:06:28 GMT",
-      "collected_at": "2026-12-27T00:18:17.156158+00:00"
+      "id": "fd32eb11dd67baa0",
+      "title": "comex-worker 0.4.0",
+      "link": "https://pypi.org/project/comex-worker/0.4.0/",
+      "published": "Mon, 28 Dec 2026 00:21:37 GMT",
+      "collected_at": "2026-12-28T00:29:58.667239+00:00"
     },
     {
-      "id": "5a106c3cb06a8e91",
-      "title": "maisecrets 0.9.68",
-      "link": "https://pypi.org/project/maisecrets/0.9.68/",
-      "published": "Sun, 27 Dec 2026 00:06:29 GMT",
-      "collected_at": "2026-12-27T00:18:17.156155+00:00"
+      "id": "a25fa872dd10f2d6",
+      "title": "insbench 1.0.1",
+      "link": "https://pypi.org/project/insbench/1.0.1/",
+      "published": "Mon, 28 Dec 2026 00:21:40 GMT",
+      "collected_at": "2026-12-28T00:29:58.667236+00:00"
     },
     {
-      "id": "22e1ce7ea1150884",
-      "title": "calck-auth 0.3.1",
-      "link": "https://pypi.org/project/calck-auth/0.3.1/",
-      "published": "Sun, 27 Dec 2026 00:06:30 GMT",
-      "collected_at": "2026-12-27T00:18:17.156152+00:00"
+      "id": "e632365c26067174",
+      "title": "pictograph 1.70.31",
+      "link": "https://pypi.org/project/pictograph/1.70.31/",
+      "published": "Mon, 28 Dec 2026 00:21:44 GMT",
+      "collected_at": "2026-12-28T00:29:58.667234+00:00"
     }
   ]
 }
