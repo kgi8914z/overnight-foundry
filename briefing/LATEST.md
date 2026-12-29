@@ -1,10 +1,10 @@
-# OVERNIGHT REPORT 2026-12-28
+# OVERNIGHT REPORT 2026-12-29
 
-사용량의 대마법사 Lv 18 · XP 23978 · 다음 레벨까지 1672
+사용량의 대마법사 Lv 18 · XP 24198 · 다음 레벨까지 1452
 
 ## Completed
 - foundry: lifecycle=incubator records=0
-- watch-pypi-updates: lifecycle=incubator records=10879
+- watch-pypi-updates: lifecycle=incubator records=10979
 
 ## Waiting for approval
 - Merge PR #4: feat: guild hall dashboard and delta XP — https://github.com/kgi8914z/overnight-foundry/pull/4
@@ -14,10 +14,10 @@
 - Slots incubator/growing/maintenance: {'incubator': 1, 'growing': 0, 'maintenance': 0}
 - Unique users: 1
 - Repeat users: 0
-- Dataset records: 10879 (+100)
+- Dataset records: 10979 (+100)
 - Stars (vanity): 0
 - MRR: $0
-- XP: 23978
+- XP: 24198
 - Level: 18
 
 ## Scout seeds

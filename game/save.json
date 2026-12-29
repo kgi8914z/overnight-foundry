@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-28T00:29:59.802855+00:00",
+  "updated_at": "2026-12-29T03:24:40.243912+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 18,
   "title": "사용량의 대마법사",
-  "xp": 23978,
-  "xp_into_level": 1028,
+  "xp": 24198,
+  "xp_into_level": 1248,
   "xp_for_level": 2700,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 21758,
+    "dataset_records": 21958,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 2040
+    "nights": 2060
   },
   "row_gain": 100,
-  "nights": 102,
+  "nights": 103,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 10879,
+      "stack": 10979,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "cb64d33fbbd209db",
-      "title": "numtag 5.4.23a1",
-      "link": "https://pypi.org/project/numtag/5.4.23a1/",
-      "published": "Mon, 28 Dec 2026 00:20:37 GMT",
-      "collected_at": "2026-12-28T00:29:58.667265+00:00"
+      "id": "90975fbfbbfaa6d0",
+      "title": "qdash-plugin-sdk 1.12.5b2010",
+      "link": "https://pypi.org/project/qdash-plugin-sdk/1.12.5b2010/",
+      "published": "Tue, 29 Dec 2026 03:08:18 GMT",
+      "collected_at": "2026-12-29T03:24:39.011849+00:00"
     },
     {
-      "id": "43b6c2ac8ec79ad8",
-      "title": "apparmor-profile-drift-auditor 1.0.0",
-      "link": "https://pypi.org/project/apparmor-profile-drift-auditor/1.0.0/",
-      "published": "Mon, 28 Dec 2026 00:20:46 GMT",
-      "collected_at": "2026-12-28T00:29:58.667262+00:00"
+      "id": "6215057409605fb8",
+      "title": "probe-research-cli 0.1032.0",
+      "link": "https://pypi.org/project/probe-research-cli/0.1032.0/",
+      "published": "Tue, 29 Dec 2026 03:08:28 GMT",
+      "collected_at": "2026-12-29T03:24:39.011846+00:00"
     },
     {
-      "id": "a9ad8dc69675ac06",
-      "title": "chrony-ntp-stratum-watchdog 1.0.0",
-      "link": "https://pypi.org/project/chrony-ntp-stratum-watchdog/1.0.0/",
-      "published": "Mon, 28 Dec 2026 00:20:53 GMT",
-      "collected_at": "2026-12-28T00:29:58.667259+00:00"
+      "id": "394f861c436c0420",
+      "title": "webposture 0.13.0",
+      "link": "https://pypi.org/project/webposture/0.13.0/",
+      "published": "Tue, 29 Dec 2026 03:08:33 GMT",
+      "collected_at": "2026-12-29T03:24:39.011843+00:00"
     },
     {
-      "id": "9e22b6d52358261f",
-      "title": "systemd-timer-jitter-auditor 1.0.0",
-      "link": "https://pypi.org/project/systemd-timer-jitter-auditor/1.0.0/",
-      "published": "Mon, 28 Dec 2026 00:20:55 GMT",
-      "collected_at": "2026-12-28T00:29:58.667256+00:00"
+      "id": "44c16582d7e534fa",
+      "title": "ai-automation-toolkit 3.1670.0",
+      "link": "https://pypi.org/project/ai-automation-toolkit/3.1670.0/",
+      "published": "Tue, 29 Dec 2026 03:08:33 GMT",
+      "collected_at": "2026-12-29T03:24:39.011841+00:00"
     },
     {
-      "id": "232d9ec5022b6c73",
-      "title": "nexional 0.3.1",
-      "link": "https://pypi.org/project/nexional/0.3.1/",
-      "published": "Mon, 28 Dec 2026 00:21:01 GMT",
-      "collected_at": "2026-12-28T00:29:58.667254+00:00"
+      "id": "543141ff85f376e4",
+      "title": "withruntime 1.65.0",
+      "link": "https://pypi.org/project/withruntime/1.65.0/",
+      "published": "Tue, 29 Dec 2026 03:08:43 GMT",
+      "collected_at": "2026-12-29T03:24:39.011839+00:00"
     },
     {
-      "id": "6b97c7a52ba24c6b",
-      "title": "vega-compute 0.2.0",
-      "link": "https://pypi.org/project/vega-compute/0.2.0/",
-      "published": "Mon, 28 Dec 2026 00:21:04 GMT",
-      "collected_at": "2026-12-28T00:29:58.667251+00:00"
+      "id": "410f4a1a43eae65f",
+      "title": "dep-logic 0.9.0",
+      "link": "https://pypi.org/project/dep-logic/0.9.0/",
+      "published": "Tue, 29 Dec 2026 03:08:54 GMT",
+      "collected_at": "2026-12-29T03:24:39.011837+00:00"
     },
     {
-      "id": "66d7a9dbd0c6de37",
-      "title": "siglint 0.4.0",
-      "link": "https://pypi.org/project/siglint/0.4.0/",
-      "published": "Mon, 28 Dec 2026 00:21:12 GMT",
-      "collected_at": "2026-12-28T00:29:58.667248+00:00"
+      "id": "45e4d6d8a9052275",
+      "title": "probe-research 0.1032.0",
+      "link": "https://pypi.org/project/probe-research/0.1032.0/",
+      "published": "Tue, 29 Dec 2026 03:08:56 GMT",
+      "collected_at": "2026-12-29T03:24:39.011835+00:00"
     },
     {
-      "id": "f3033ca5335ba72d",
-      "title": "pictograph-local-engine 0.1.10",
-      "link": "https://pypi.org/project/pictograph-local-engine/0.1.10/",
-      "published": "Mon, 28 Dec 2026 00:21:18 GMT",
-      "collected_at": "2026-12-28T00:29:58.667245+00:00"
+      "id": "f4677b084d2840c5",
+      "title": "pylda-topic 0.2.40",
+      "link": "https://pypi.org/project/pylda-topic/0.2.40/",
+      "published": "Tue, 29 Dec 2026 03:09:07 GMT",
+      "collected_at": "2026-12-29T03:24:39.011832+00:00"
     },
     {
-      "id": "a5f02517e5f0165d",
-      "title": "sleipnirgroup-jormungandr 0.6.7.dev305",
-      "link": "https://pypi.org/project/sleipnirgroup-jormungandr/0.6.7.dev305/",
-      "published": "Mon, 28 Dec 2026 00:21:34 GMT",
-      "collected_at": "2026-12-28T00:29:58.667242+00:00"
+      "id": "66ee857f965ed732",
+      "title": "tidaltolabs-safe-sql 1.3.0rc1",
+      "link": "https://pypi.org/project/tidaltolabs-safe-sql/1.3.0rc1/",
+      "published": "Tue, 29 Dec 2026 03:09:10 GMT",
+      "collected_at": "2026-12-29T03:24:39.011830+00:00"
     },
     {
-      "id": "fd32eb11dd67baa0",
-      "title": "comex-worker 0.4.0",
-      "link": "https://pypi.org/project/comex-worker/0.4.0/",
-      "published": "Mon, 28 Dec 2026 00:21:37 GMT",
-      "collected_at": "2026-12-28T00:29:58.667239+00:00"
+      "id": "f98b06fa49722865",
+      "title": "duho 0.7.10",
+      "link": "https://pypi.org/project/duho/0.7.10/",
+      "published": "Tue, 29 Dec 2026 03:09:11 GMT",
+      "collected_at": "2026-12-29T03:24:39.011828+00:00"
     },
     {
-      "id": "a25fa872dd10f2d6",
-      "title": "insbench 1.0.1",
-      "link": "https://pypi.org/project/insbench/1.0.1/",
-      "published": "Mon, 28 Dec 2026 00:21:40 GMT",
-      "collected_at": "2026-12-28T00:29:58.667236+00:00"
+      "id": "db6777ebb92c2a32",
+      "title": "osa-cosyvoice3 0.1.1",
+      "link": "https://pypi.org/project/osa-cosyvoice3/0.1.1/",
+      "published": "Tue, 29 Dec 2026 03:09:15 GMT",
+      "collected_at": "2026-12-29T03:24:39.011826+00:00"
     },
     {
-      "id": "e632365c26067174",
-      "title": "pictograph 1.70.31",
-      "link": "https://pypi.org/project/pictograph/1.70.31/",
-      "published": "Mon, 28 Dec 2026 00:21:44 GMT",
-      "collected_at": "2026-12-28T00:29:58.667234+00:00"
+      "id": "10c21e05c4f43013",
+      "title": "aiwb-tools 1.0.0",
+      "link": "https://pypi.org/project/aiwb-tools/1.0.0/",
+      "published": "Tue, 29 Dec 2026 03:09:21 GMT",
+      "collected_at": "2026-12-29T03:24:39.011824+00:00"
     }
   ]
 }
