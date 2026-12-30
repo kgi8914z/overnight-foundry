@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-29T03:24:40.243912+00:00",
+  "updated_at": "2026-12-30T01:44:46.664309+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 18,
   "title": "사용량의 대마법사",
-  "xp": 24198,
-  "xp_into_level": 1248,
+  "xp": 24418,
+  "xp_into_level": 1468,
   "xp_for_level": 2700,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 21958,
+    "dataset_records": 22158,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 2060
+    "nights": 2080
   },
   "row_gain": 100,
-  "nights": 103,
+  "nights": 104,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 10979,
+      "stack": 11079,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "90975fbfbbfaa6d0",
-      "title": "qdash-plugin-sdk 1.12.5b2010",
-      "link": "https://pypi.org/project/qdash-plugin-sdk/1.12.5b2010/",
-      "published": "Tue, 29 Dec 2026 03:08:18 GMT",
-      "collected_at": "2026-12-29T03:24:39.011849+00:00"
+      "id": "254eb5c5dde1e714",
+      "title": "eva-shell 0.2.50",
+      "link": "https://pypi.org/project/eva-shell/0.2.50/",
+      "published": "Wed, 30 Dec 2026 01:26:34 GMT",
+      "collected_at": "2026-12-30T01:44:45.435079+00:00"
     },
     {
-      "id": "6215057409605fb8",
-      "title": "probe-research-cli 0.1032.0",
-      "link": "https://pypi.org/project/probe-research-cli/0.1032.0/",
-      "published": "Tue, 29 Dec 2026 03:08:28 GMT",
-      "collected_at": "2026-12-29T03:24:39.011846+00:00"
+      "id": "425e316bc20ff501",
+      "title": "pluginspector 1.4.1",
+      "link": "https://pypi.org/project/pluginspector/1.4.1/",
+      "published": "Wed, 30 Dec 2026 01:26:42 GMT",
+      "collected_at": "2026-12-30T01:44:45.435076+00:00"
     },
     {
-      "id": "394f861c436c0420",
-      "title": "webposture 0.13.0",
-      "link": "https://pypi.org/project/webposture/0.13.0/",
-      "published": "Tue, 29 Dec 2026 03:08:33 GMT",
-      "collected_at": "2026-12-29T03:24:39.011843+00:00"
+      "id": "9f29ffd4fa231bff",
+      "title": "pywar 0.0.2",
+      "link": "https://pypi.org/project/pywar/0.0.2/",
+      "published": "Wed, 30 Dec 2026 01:26:50 GMT",
+      "collected_at": "2026-12-30T01:44:45.435073+00:00"
     },
     {
-      "id": "44c16582d7e534fa",
-      "title": "ai-automation-toolkit 3.1670.0",
-      "link": "https://pypi.org/project/ai-automation-toolkit/3.1670.0/",
-      "published": "Tue, 29 Dec 2026 03:08:33 GMT",
-      "collected_at": "2026-12-29T03:24:39.011841+00:00"
+      "id": "6149072adc7112a3",
+      "title": "ai-parrot-advisors 3.1.4",
+      "link": "https://pypi.org/project/ai-parrot-advisors/3.1.4/",
+      "published": "Wed, 30 Dec 2026 01:26:53 GMT",
+      "collected_at": "2026-12-30T01:44:45.435070+00:00"
     },
     {
-      "id": "543141ff85f376e4",
-      "title": "withruntime 1.65.0",
-      "link": "https://pypi.org/project/withruntime/1.65.0/",
-      "published": "Tue, 29 Dec 2026 03:08:43 GMT",
-      "collected_at": "2026-12-29T03:24:39.011839+00:00"
+      "id": "41c28682f6ee5d23",
+      "title": "ai-parrot-client-amazon 2.1.4",
+      "link": "https://pypi.org/project/ai-parrot-client-amazon/2.1.4/",
+      "published": "Wed, 30 Dec 2026 01:26:54 GMT",
+      "collected_at": "2026-12-30T01:44:45.435067+00:00"
     },
     {
-      "id": "410f4a1a43eae65f",
-      "title": "dep-logic 0.9.0",
-      "link": "https://pypi.org/project/dep-logic/0.9.0/",
-      "published": "Tue, 29 Dec 2026 03:08:54 GMT",
-      "collected_at": "2026-12-29T03:24:39.011837+00:00"
+      "id": "96f04b0a7bdec9b1",
+      "title": "ai-parrot-client-anthropic 2.1.4",
+      "link": "https://pypi.org/project/ai-parrot-client-anthropic/2.1.4/",
+      "published": "Wed, 30 Dec 2026 01:26:55 GMT",
+      "collected_at": "2026-12-30T01:44:45.435064+00:00"
     },
     {
-      "id": "45e4d6d8a9052275",
-      "title": "probe-research 0.1032.0",
-      "link": "https://pypi.org/project/probe-research/0.1032.0/",
-      "published": "Tue, 29 Dec 2026 03:08:56 GMT",
-      "collected_at": "2026-12-29T03:24:39.011835+00:00"
+      "id": "787a05de55da4694",
+      "title": "septum 0.26.0",
+      "link": "https://pypi.org/project/septum/0.26.0/",
+      "published": "Wed, 30 Dec 2026 01:26:56 GMT",
+      "collected_at": "2026-12-30T01:44:45.435061+00:00"
     },
     {
-      "id": "f4677b084d2840c5",
-      "title": "pylda-topic 0.2.40",
-      "link": "https://pypi.org/project/pylda-topic/0.2.40/",
-      "published": "Tue, 29 Dec 2026 03:09:07 GMT",
-      "collected_at": "2026-12-29T03:24:39.011832+00:00"
+      "id": "bfacd0ac9889e8b8",
+      "title": "ai-parrot-client-gemma4 2.1.4",
+      "link": "https://pypi.org/project/ai-parrot-client-gemma4/2.1.4/",
+      "published": "Wed, 30 Dec 2026 01:26:56 GMT",
+      "collected_at": "2026-12-30T01:44:45.435059+00:00"
     },
     {
-      "id": "66ee857f965ed732",
-      "title": "tidaltolabs-safe-sql 1.3.0rc1",
-      "link": "https://pypi.org/project/tidaltolabs-safe-sql/1.3.0rc1/",
-      "published": "Tue, 29 Dec 2026 03:09:10 GMT",
-      "collected_at": "2026-12-29T03:24:39.011830+00:00"
+      "id": "166aabb2e62fe8da",
+      "title": "ai-parrot-client-google 2.1.4",
+      "link": "https://pypi.org/project/ai-parrot-client-google/2.1.4/",
+      "published": "Wed, 30 Dec 2026 01:26:57 GMT",
+      "collected_at": "2026-12-30T01:44:45.435056+00:00"
     },
     {
-      "id": "f98b06fa49722865",
-      "title": "duho 0.7.10",
-      "link": "https://pypi.org/project/duho/0.7.10/",
-      "published": "Tue, 29 Dec 2026 03:09:11 GMT",
-      "collected_at": "2026-12-29T03:24:39.011828+00:00"
+      "id": "7bb806f12ffc093e",
+      "title": "ai-parrot-client-grok 2.1.4",
+      "link": "https://pypi.org/project/ai-parrot-client-grok/2.1.4/",
+      "published": "Wed, 30 Dec 2026 01:26:59 GMT",
+      "collected_at": "2026-12-30T01:44:45.435053+00:00"
     },
     {
-      "id": "db6777ebb92c2a32",
-      "title": "osa-cosyvoice3 0.1.1",
-      "link": "https://pypi.org/project/osa-cosyvoice3/0.1.1/",
-      "published": "Tue, 29 Dec 2026 03:09:15 GMT",
-      "collected_at": "2026-12-29T03:24:39.011826+00:00"
+      "id": "bd9162ea13ea03d5",
+      "title": "ai-parrot-client-groq 2.1.4",
+      "link": "https://pypi.org/project/ai-parrot-client-groq/2.1.4/",
+      "published": "Wed, 30 Dec 2026 01:27:00 GMT",
+      "collected_at": "2026-12-30T01:44:45.435050+00:00"
     },
     {
-      "id": "10c21e05c4f43013",
-      "title": "aiwb-tools 1.0.0",
-      "link": "https://pypi.org/project/aiwb-tools/1.0.0/",
-      "published": "Tue, 29 Dec 2026 03:09:21 GMT",
-      "collected_at": "2026-12-29T03:24:39.011824+00:00"
+      "id": "614f5e81435c3f34",
+      "title": "ai-parrot-client-hf 2.1.4",
+      "link": "https://pypi.org/project/ai-parrot-client-hf/2.1.4/",
+      "published": "Wed, 30 Dec 2026 01:27:01 GMT",
+      "collected_at": "2026-12-30T01:44:45.435047+00:00"
     }
   ]
 }
