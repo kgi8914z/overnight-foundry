@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-30T01:44:46.664309+00:00",
+  "updated_at": "2026-12-31T01:28:03.948855+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 18,
   "title": "사용량의 대마법사",
-  "xp": 24418,
-  "xp_into_level": 1468,
+  "xp": 24638,
+  "xp_into_level": 1688,
   "xp_for_level": 2700,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 22158,
+    "dataset_records": 22358,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 2080
+    "nights": 2100
   },
   "row_gain": 100,
-  "nights": 104,
+  "nights": 105,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 11079,
+      "stack": 11179,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "254eb5c5dde1e714",
-      "title": "eva-shell 0.2.50",
-      "link": "https://pypi.org/project/eva-shell/0.2.50/",
-      "published": "Wed, 30 Dec 2026 01:26:34 GMT",
-      "collected_at": "2026-12-30T01:44:45.435079+00:00"
+      "id": "170c722ecefd90ce",
+      "title": "meetkai-mka1 0.31.11",
+      "link": "https://pypi.org/project/meetkai-mka1/0.31.11/",
+      "published": "Thu, 31 Dec 2026 01:10:58 GMT",
+      "collected_at": "2026-12-31T01:28:02.664856+00:00"
     },
     {
-      "id": "425e316bc20ff501",
-      "title": "pluginspector 1.4.1",
-      "link": "https://pypi.org/project/pluginspector/1.4.1/",
-      "published": "Wed, 30 Dec 2026 01:26:42 GMT",
-      "collected_at": "2026-12-30T01:44:45.435076+00:00"
+      "id": "74975e62277bbfe4",
+      "title": "magoo-pr 0.32.0",
+      "link": "https://pypi.org/project/magoo-pr/0.32.0/",
+      "published": "Thu, 31 Dec 2026 01:10:58 GMT",
+      "collected_at": "2026-12-31T01:28:02.664853+00:00"
     },
     {
-      "id": "9f29ffd4fa231bff",
-      "title": "pywar 0.0.2",
-      "link": "https://pypi.org/project/pywar/0.0.2/",
-      "published": "Wed, 30 Dec 2026 01:26:50 GMT",
-      "collected_at": "2026-12-30T01:44:45.435073+00:00"
+      "id": "d040ffc8fa50bd52",
+      "title": "phoonnx 15.3.5a2",
+      "link": "https://pypi.org/project/phoonnx/15.3.5a2/",
+      "published": "Thu, 31 Dec 2026 01:11:03 GMT",
+      "collected_at": "2026-12-31T01:28:02.664851+00:00"
     },
     {
-      "id": "6149072adc7112a3",
-      "title": "ai-parrot-advisors 3.1.4",
-      "link": "https://pypi.org/project/ai-parrot-advisors/3.1.4/",
-      "published": "Wed, 30 Dec 2026 01:26:53 GMT",
-      "collected_at": "2026-12-30T01:44:45.435070+00:00"
+      "id": "5975267ea884dee5",
+      "title": "sugarai-erp-connector-epicor 1.81",
+      "link": "https://pypi.org/project/sugarai-erp-connector-epicor/1.81/",
+      "published": "Thu, 31 Dec 2026 01:11:16 GMT",
+      "collected_at": "2026-12-31T01:28:02.664849+00:00"
     },
     {
-      "id": "41c28682f6ee5d23",
-      "title": "ai-parrot-client-amazon 2.1.4",
-      "link": "https://pypi.org/project/ai-parrot-client-amazon/2.1.4/",
-      "published": "Wed, 30 Dec 2026 01:26:54 GMT",
-      "collected_at": "2026-12-30T01:44:45.435067+00:00"
+      "id": "8bb088dbdf225eff",
+      "title": "sugarai-erp-connector-ext-sdk 1.81",
+      "link": "https://pypi.org/project/sugarai-erp-connector-ext-sdk/1.81/",
+      "published": "Thu, 31 Dec 2026 01:11:20 GMT",
+      "collected_at": "2026-12-31T01:28:02.664847+00:00"
     },
     {
-      "id": "96f04b0a7bdec9b1",
-      "title": "ai-parrot-client-anthropic 2.1.4",
-      "link": "https://pypi.org/project/ai-parrot-client-anthropic/2.1.4/",
-      "published": "Wed, 30 Dec 2026 01:26:55 GMT",
-      "collected_at": "2026-12-30T01:44:45.435064+00:00"
+      "id": "33c5f54a22f5b918",
+      "title": "sugarai-erp-connector-base 1.81",
+      "link": "https://pypi.org/project/sugarai-erp-connector-base/1.81/",
+      "published": "Thu, 31 Dec 2026 01:11:22 GMT",
+      "collected_at": "2026-12-31T01:28:02.664845+00:00"
     },
     {
-      "id": "787a05de55da4694",
-      "title": "septum 0.26.0",
-      "link": "https://pypi.org/project/septum/0.26.0/",
-      "published": "Wed, 30 Dec 2026 01:26:56 GMT",
-      "collected_at": "2026-12-30T01:44:45.435061+00:00"
+      "id": "fce5377a7ff1e39b",
+      "title": "doconda 0.10.0",
+      "link": "https://pypi.org/project/doconda/0.10.0/",
+      "published": "Thu, 31 Dec 2026 01:11:23 GMT",
+      "collected_at": "2026-12-31T01:28:02.664842+00:00"
     },
     {
-      "id": "bfacd0ac9889e8b8",
-      "title": "ai-parrot-client-gemma4 2.1.4",
-      "link": "https://pypi.org/project/ai-parrot-client-gemma4/2.1.4/",
-      "published": "Wed, 30 Dec 2026 01:26:56 GMT",
-      "collected_at": "2026-12-30T01:44:45.435059+00:00"
+      "id": "74c9a6a933d40993",
+      "title": "flake8-tmo 0.5.0",
+      "link": "https://pypi.org/project/flake8-tmo/0.5.0/",
+      "published": "Thu, 31 Dec 2026 01:11:47 GMT",
+      "collected_at": "2026-12-31T01:28:02.664840+00:00"
     },
     {
-      "id": "166aabb2e62fe8da",
-      "title": "ai-parrot-client-google 2.1.4",
-      "link": "https://pypi.org/project/ai-parrot-client-google/2.1.4/",
-      "published": "Wed, 30 Dec 2026 01:26:57 GMT",
-      "collected_at": "2026-12-30T01:44:45.435056+00:00"
+      "id": "75464143770a77f8",
+      "title": "softably-assay 1.3.0",
+      "link": "https://pypi.org/project/softably-assay/1.3.0/",
+      "published": "Thu, 31 Dec 2026 01:11:47 GMT",
+      "collected_at": "2026-12-31T01:28:02.664838+00:00"
     },
     {
-      "id": "7bb806f12ffc093e",
-      "title": "ai-parrot-client-grok 2.1.4",
-      "link": "https://pypi.org/project/ai-parrot-client-grok/2.1.4/",
-      "published": "Wed, 30 Dec 2026 01:26:59 GMT",
-      "collected_at": "2026-12-30T01:44:45.435053+00:00"
+      "id": "ad37aad110691463",
+      "title": "treegov 1.0.0rc14",
+      "link": "https://pypi.org/project/treegov/1.0.0rc14/",
+      "published": "Thu, 31 Dec 2026 01:11:48 GMT",
+      "collected_at": "2026-12-31T01:28:02.664836+00:00"
     },
     {
-      "id": "bd9162ea13ea03d5",
-      "title": "ai-parrot-client-groq 2.1.4",
-      "link": "https://pypi.org/project/ai-parrot-client-groq/2.1.4/",
-      "published": "Wed, 30 Dec 2026 01:27:00 GMT",
-      "collected_at": "2026-12-30T01:44:45.435050+00:00"
+      "id": "d5fd9bbda5d13b75",
+      "title": "rulekeep 0.3.0",
+      "link": "https://pypi.org/project/rulekeep/0.3.0/",
+      "published": "Thu, 31 Dec 2026 01:11:53 GMT",
+      "collected_at": "2026-12-31T01:28:02.664833+00:00"
     },
     {
-      "id": "614f5e81435c3f34",
-      "title": "ai-parrot-client-hf 2.1.4",
-      "link": "https://pypi.org/project/ai-parrot-client-hf/2.1.4/",
-      "published": "Wed, 30 Dec 2026 01:27:01 GMT",
-      "collected_at": "2026-12-30T01:44:45.435047+00:00"
+      "id": "1f8f3c5b6533a572",
+      "title": "json-tricks 3.33.0",
+      "link": "https://pypi.org/project/json-tricks/3.33.0/",
+      "published": "Thu, 31 Dec 2026 01:12:09 GMT",
+      "collected_at": "2026-12-31T01:28:02.664831+00:00"
     }
   ]
 }
