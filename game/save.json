@@ -1,26 +1,26 @@
 {
-  "updated_at": "2027-01-01T01:46:07.929530+00:00",
+  "updated_at": "2027-01-02T01:47:30.727848+00:00",
   "hero": "kgi8914z",
   "guild": "Overnight Foundry",
   "level": 18,
   "title": "사용량의 대마법사",
-  "xp": 24858,
-  "xp_into_level": 1908,
+  "xp": 25078,
+  "xp_into_level": 2128,
   "xp_for_level": 2700,
   "xp_parts": {
     "unique_users": 40,
     "repeat_users": 0,
     "active_users_1d": 80,
     "api_calls": 0,
-    "dataset_records": 22558,
+    "dataset_records": 22758,
     "paying_users": 0,
     "self_uses_weekly": 60,
     "backlinks": 0,
     "stars": 0,
-    "nights": 2120
+    "nights": 2140
   },
   "row_gain": 100,
-  "nights": 106,
+  "nights": 107,
   "active_assets": 2,
   "inventory": [
     {
@@ -38,94 +38,94 @@
       "lane": "watch",
       "status": "incubator",
       "rarity": "희귀",
-      "stack": 11279,
+      "stack": 11379,
       "notes": "오늘 무엇이 패키지 세계에 나타났는지 한곳에서 못 본다"
     }
   ],
   "loot": [
     {
-      "id": "c1ec16490e322880",
-      "title": "pixtreme-transport-ffmpeg 0.22.0",
-      "link": "https://pypi.org/project/pixtreme-transport-ffmpeg/0.22.0/",
-      "published": "Fri, 01 Jan 2027 00:38:22 GMT",
-      "collected_at": "2027-01-01T01:46:06.659653+00:00"
+      "id": "2a2247365eee37e6",
+      "title": "pycascadeui 4.5.0",
+      "link": "https://pypi.org/project/pycascadeui/4.5.0/",
+      "published": "Sat, 02 Jan 2027 01:39:57 GMT",
+      "collected_at": "2027-01-02T01:47:29.725056+00:00"
     },
     {
-      "id": "68c104572f77a22d",
-      "title": "gflow-cli 0.126.0",
-      "link": "https://pypi.org/project/gflow-cli/0.126.0/",
-      "published": "Fri, 01 Jan 2027 00:38:30 GMT",
-      "collected_at": "2027-01-01T01:46:06.659651+00:00"
+      "id": "4e524de9b0f155dc",
+      "title": "phoonnx 15.9.0a1",
+      "link": "https://pypi.org/project/phoonnx/15.9.0a1/",
+      "published": "Sat, 02 Jan 2027 01:39:59 GMT",
+      "collected_at": "2027-01-02T01:47:29.725054+00:00"
     },
     {
-      "id": "0c242f17a8a9acde",
-      "title": "petsc 3.26.3",
-      "link": "https://pypi.org/project/petsc/3.26.3/",
-      "published": "Fri, 01 Jan 2027 00:38:33 GMT",
-      "collected_at": "2027-01-01T01:46:06.659649+00:00"
+      "id": "5d29c89e6f9c2b3f",
+      "title": "adobepy 0.25.0",
+      "link": "https://pypi.org/project/adobepy/0.25.0/",
+      "published": "Sat, 02 Jan 2027 01:40:00 GMT",
+      "collected_at": "2027-01-02T01:47:29.725051+00:00"
     },
     {
-      "id": "47f9b5483440c27e",
-      "title": "petsc4py 3.26.3",
-      "link": "https://pypi.org/project/petsc4py/3.26.3/",
-      "published": "Fri, 01 Jan 2027 00:38:36 GMT",
-      "collected_at": "2027-01-01T01:46:06.659646+00:00"
+      "id": "ae5bfefaf804be45",
+      "title": "lfx 1.15.0.dev22",
+      "link": "https://pypi.org/project/lfx/1.15.0.dev22/",
+      "published": "Sat, 02 Jan 2027 01:40:00 GMT",
+      "collected_at": "2027-01-02T01:47:29.725048+00:00"
     },
     {
-      "id": "7ef68ec332c5e6ac",
-      "title": "pytest-leela 0.26.6",
-      "link": "https://pypi.org/project/pytest-leela/0.26.6/",
-      "published": "Fri, 01 Jan 2027 00:38:36 GMT",
-      "collected_at": "2027-01-01T01:46:06.659644+00:00"
+      "id": "9133545b0d64a01e",
+      "title": "vulnerability-exposure-mcp 1.3.2",
+      "link": "https://pypi.org/project/vulnerability-exposure-mcp/1.3.2/",
+      "published": "Sat, 02 Jan 2027 01:40:32 GMT",
+      "collected_at": "2027-01-02T01:47:29.725045+00:00"
     },
     {
-      "id": "a713a88da600b918",
-      "title": "cannonball-eos 0.3.1",
-      "link": "https://pypi.org/project/cannonball-eos/0.3.1/",
-      "published": "Fri, 01 Jan 2027 00:38:38 GMT",
-      "collected_at": "2027-01-01T01:46:06.659642+00:00"
+      "id": "9c4672ced26ced0f",
+      "title": "context-vault-mcp 0.24.2",
+      "link": "https://pypi.org/project/context-vault-mcp/0.24.2/",
+      "published": "Sat, 02 Jan 2027 01:40:36 GMT",
+      "collected_at": "2027-01-02T01:47:29.725042+00:00"
     },
     {
-      "id": "9906d7644678a026",
-      "title": "any-lattigo 0.1.2",
-      "link": "https://pypi.org/project/any-lattigo/0.1.2/",
-      "published": "Fri, 01 Jan 2027 00:38:55 GMT",
-      "collected_at": "2027-01-01T01:46:06.659640+00:00"
+      "id": "d418140ee799888a",
+      "title": "langflow-base 1.15.0.dev22",
+      "link": "https://pypi.org/project/langflow-base/1.15.0.dev22/",
+      "published": "Sat, 02 Jan 2027 01:40:36 GMT",
+      "collected_at": "2027-01-02T01:47:29.725039+00:00"
     },
     {
-      "id": "1c4f38409c02596b",
-      "title": "agentfellows 0.6.5",
-      "link": "https://pypi.org/project/agentfellows/0.6.5/",
-      "published": "Fri, 01 Jan 2027 00:39:06 GMT",
-      "collected_at": "2027-01-01T01:46:06.659638+00:00"
+      "id": "4825579fd3ec5e61",
+      "title": "kickstreamer 1.2.0",
+      "link": "https://pypi.org/project/kickstreamer/1.2.0/",
+      "published": "Sat, 02 Jan 2027 01:40:38 GMT",
+      "collected_at": "2027-01-02T01:47:29.725036+00:00"
     },
     {
-      "id": "f88e1069d56cdb94",
-      "title": "alt-pytest-asyncio 0.9.8",
-      "link": "https://pypi.org/project/alt-pytest-asyncio/0.9.8/",
-      "published": "Fri, 01 Jan 2027 00:39:24 GMT",
-      "collected_at": "2027-01-01T01:46:06.659635+00:00"
+      "id": "fe6049f2448f50bd",
+      "title": "nodus-mcp-server 0.2.5",
+      "link": "https://pypi.org/project/nodus-mcp-server/0.2.5/",
+      "published": "Sat, 02 Jan 2027 01:40:43 GMT",
+      "collected_at": "2027-01-02T01:47:29.725033+00:00"
     },
     {
-      "id": "68fb1e480725e815",
-      "title": "zpl-printer-client 6.17.3",
-      "link": "https://pypi.org/project/zpl-printer-client/6.17.3/",
-      "published": "Fri, 01 Jan 2027 00:40:02 GMT",
-      "collected_at": "2027-01-01T01:46:06.659633+00:00"
+      "id": "d9cccf91c28bdb02",
+      "title": "everyinfra-haystack 0.1.8",
+      "link": "https://pypi.org/project/everyinfra-haystack/0.1.8/",
+      "published": "Sat, 02 Jan 2027 01:40:56 GMT",
+      "collected_at": "2027-01-02T01:47:29.725030+00:00"
     },
     {
-      "id": "b7ed85f6f8f1ea1d",
-      "title": "tracebloc 7.5.2",
-      "link": "https://pypi.org/project/tracebloc/7.5.2/",
-      "published": "Fri, 01 Jan 2027 00:40:47 GMT",
-      "collected_at": "2027-01-01T01:46:06.659631+00:00"
+      "id": "4a6292f0000a0598",
+      "title": "pydantic-ai-everyinfra 0.1.7",
+      "link": "https://pypi.org/project/pydantic-ai-everyinfra/0.1.7/",
+      "published": "Sat, 02 Jan 2027 01:41:01 GMT",
+      "collected_at": "2027-01-02T01:47:29.725027+00:00"
     },
     {
-      "id": "c3d7d7089dd0bffc",
-      "title": "orb-billing 4.116.0",
-      "link": "https://pypi.org/project/orb-billing/4.116.0/",
-      "published": "Fri, 01 Jan 2027 00:40:56 GMT",
-      "collected_at": "2027-01-01T01:46:06.659629+00:00"
+      "id": "925c5699694f9492",
+      "title": "zensical-ui 0.0.48",
+      "link": "https://pypi.org/project/zensical-ui/0.0.48/",
+      "published": "Sat, 02 Jan 2027 01:41:01 GMT",
+      "collected_at": "2027-01-02T01:47:29.725024+00:00"
     }
   ]
 }
